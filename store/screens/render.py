@@ -16,7 +16,7 @@ OUT = HERE / "out"
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 W, H = 1320, 2868
 # Store order -> raw screenshot from the UI test. Captions in frame.html follow this order.
-ORDER = ["01-cheats", "04-secrets", "03-input", "05-guide", "02-cheat", "06-plan", "07-more"]
+ORDER = ["01-console", "02-cheats", "05-map", "06-faq", "03-cheat", "04-input", "07-secrets", "08-guide", "09-plan"]
 # Caption language -> app language folder of the raw screenshots.
 LANGS = {"en": "en", "es": "es", "pt": "pt-BR", "de": "de", "fr": "fr", "it": "it",
          "ru": "ru", "ja": "ja", "ko": "ko"}

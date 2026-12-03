@@ -13,6 +13,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 
 NEON = {
     "background": (10, 20, 34),
+    "shelf": (13, 32, 52),
     "shallows": (17, 48, 72),
     "land": (30, 44, 38),
     "fields": (38, 58, 44),
@@ -33,6 +34,7 @@ NEON = {
 # Daylight game-map look: green land, light towns, dark highways.
 GAME = {
     "background": (62, 128, 142),
+    "shelf": (74, 142, 154),
     "shallows": (92, 160, 168),
     "land": (118, 168, 78),
     "fields": (134, 182, 90),
@@ -78,8 +80,10 @@ def main():
     layers = {l["kind"]: l["shapes"] for l in m.get("layers", [])}
     d = ImageDraw.Draw(im)
     # Shallow water first, then land (lakes cut out by drawing holes in water colour).
-    for s in layers.get("shallows", []):
-        d.polygon(pts(s["points"]), fill=PALETTE["background"] if s["hole"] else PALETTE["shallows"])
+    for kind in ("shelf", "shallows"):
+        for s in layers.get(kind, []):
+            if not s["hole"]:
+                d.polygon(pts(s["points"]), fill=PALETTE[kind])
     land = Image.new("L", (W, H), 0)
     ld = ImageDraw.Draw(land)
     for s in m["shapes"]:
@@ -135,33 +139,56 @@ def main():
     styles = {"county": (big, (190, 200, 215)), "city": (mid, (255, 255, 255)),
               "area": (small, (225, 230, 236)), "poi": (small, (235, 225, 200)),
               "water": (water, (110, 200, 225))}
-    for lab in m["labels"]:
-        x, y = lab["x"] * k, lab["y"] * k
-        if lab["kind"] == "route":
-            w = (len(lab["name"]) * 6 + 8) * ss * out_w / 1000
-            h = 11 * ss * out_w / 1000
-            d.rounded_rectangle((x - w / 2, y - h / 2, x + w / 2, y + h / 2), radius=h / 3,
-                                fill=(250, 250, 250), outline=(40, 40, 48), width=ss)
-            d.text((x, y), lab["name"], font=small, fill=(30, 30, 36), anchor="mm")
-            continue
-        if lab["kind"] not in styles:
-            continue
-        font, colour = styles[lab["kind"]]
-        text = lab["name"].upper() if lab["kind"] == "county" else lab["name"]
-        d.text((x, y), text, font=font, fill=colour, anchor="mm",
-               stroke_width=int(2 * ss), stroke_fill=(8, 14, 22))
+    # Same rules as the app: pins first, then names by importance; a name never covers a pin
+    # (it moves below, above or beside it) or another name (then it is left out).
+    pin_r = 6 * ss * out_w / 1000
+    spots = []
     pins_file = HERE / "pins.json"
     if pins_file.exists():
-        pins = json.loads(pins_file.read_text(encoding="utf-8"))
         seen = set()
-        for pin in pins:
-            if pin["guide"] in seen:
+        for pin in json.loads(pins_file.read_text(encoding="utf-8")):
+            if pin["guide"] not in seen:
+                seen.add(pin["guide"])
+                spots.append((pin["x"] * k, pin["y"] * k))
+    pin_boxes = [(x - pin_r * 1.3, y - pin_r * 1.3, x + pin_r * 1.3, y + pin_r * 1.3) for x, y in spots]
+    taken = list(pin_boxes)
+
+    def hits(box, boxes):
+        return any(box[0] < o[2] and o[0] < box[2] and box[1] < o[3] and o[1] < box[3] for o in boxes)
+
+    order = ["city", "county", "route", "water", "area", "poi"]
+    for kind in order:
+        for lab in (l for l in m["labels"] if l["kind"] == kind):
+            x, y = lab["x"] * k, lab["y"] * k
+            if kind == "route":
+                w = (len(lab["name"]) * 6 + 8) * ss * out_w / 1000
+                h = 11 * ss * out_w / 1000
+                box = (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+                if hits(box, taken):
+                    continue
+                taken.append(box)
+                d.rounded_rectangle(box, radius=h / 3, fill=(250, 250, 250), outline=(40, 40, 48), width=ss)
+                d.text((x, y), lab["name"], font=small, fill=(30, 30, 36), anchor="mm")
                 continue
-            seen.add(pin["guide"])
-            if True:
-                x, y = pin["x"] * k, pin["y"] * k
-                r = 6 * ss * out_w / 1000
-                d.ellipse((x - r, y - r, x + r, y + r), fill=PALETTE["pin"], outline=(255, 255, 255), width=ss * 2)
+            if kind not in styles:
+                continue
+            font, colour = styles[kind]
+            text = lab["name"].upper() if kind == "county" else lab["name"]
+            l, t, r, bt = d.textbbox((0, 0), text, font=font, anchor="mm")
+            w, h = r - l, bt - t
+            own = (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+            gap = pin_r * 1.4
+            shifts = [(0, gap + h / 2), (0, -gap - h / 2), (gap + w / 2, 0), (-gap - w / 2, 0)] if hits(own, pin_boxes) else [(0, 0)]
+            for dx, dy in shifts:
+                box = (x + dx - w / 2, y + dy - h / 2, x + dx + w / 2, y + dy + h / 2)
+                if hits(box, taken):
+                    continue
+                taken.append(box)
+                d.text((x + dx, y + dy), text, font=font, fill=colour, anchor="mm",
+                       stroke_width=int(2 * ss), stroke_fill=(8, 14, 22))
+                break
+    for x, y in spots:
+        d.ellipse((x - pin_r, y - pin_r, x + pin_r, y + pin_r), fill=PALETTE["pin"], outline=(255, 255, 255), width=ss * 2)
     im = im.resize((W // ss, H // ss), Image.LANCZOS)
     im.save(HERE / ("preview.png" if style == "neon" else f"preview-{style}.png"))
     print("preview.png", im.size)

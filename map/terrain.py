@@ -21,7 +21,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 # Colour classes of the reference (RGB centres from k-means). Several centres can share a kind.
 CENTRES = [
     ("deep", (1, 174, 202)), ("deep", (4, 162, 187)),
-    ("shallows", (34, 182, 206)), ("shallows", (64, 188, 209)), ("shallows", (102, 195, 210)),
+    ("shelf", (34, 182, 206)), ("shallows", (64, 188, 209)), ("shallows", (102, 195, 210)),
     ("forest", (61, 134, 109)), ("forest", (83, 151, 134)),
     ("fields", (102, 161, 151)), ("fields", (136, 166, 161)),
     ("urban", (162, 177, 184)), ("urban", (198, 212, 213)),
@@ -31,6 +31,7 @@ CENTRES = [
 ]
 # Drawing order, bottom to top; minimum patch area (reference px) and smoothing per kind.
 LAYERS = [
+    ("shelf", 1500, 11),
     ("shallows", 900, 9),
     ("fields", 500, 7),
     ("forest", 500, 7),
@@ -199,10 +200,8 @@ def main():
     # Highways and main roads: pure white lines (minor roads are a softer, greener white).
     # In towns every street is white, so there they count as streets.
     white = (darkest > 212) & ~big_text & ~town
-    # In towns, highways are the wide white bands (streets are narrower).
-    wide_white = ((darkest > 225) & town & ~big_text).astype(np.uint8)
-    wide_white = cv2.morphologyEx(wide_white, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (K(4), K(4))))
-    white |= cv2.dilate(wide_white, np.ones((K(3), K(3)), np.uint8)) > 0
+    # In towns, highways are the brightest white lines (streets are a light grey).
+    white |= (darkest > 236) & town & ~text
     # The poster's grid: long straight light lines across the whole sheet. Find and drop them.
     thin = tophat > 10
     grid = np.zeros_like(thin)

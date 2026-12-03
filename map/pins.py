@@ -49,6 +49,11 @@ PINS = {
     "ninja-turtles": [dict(x=915, y=422, r=16)],
     "ufo-house": [dict(x=762, y=690, r=14)],
     "michaels-boat": [dict(x=830, y=1540, r=35)],
+    "four-horsemen-room": [dict(x=850, y=385, r=22)],
+    "undead-nightmare-painting": [dict(x=1075, y=885, r=10)],
+    "kalaga-firewatch-shed": [dict(x=640, y=430, r=45)],
+    "vault-radio": [dict(x=982, y=1025, r=12)],
+    "sniper-la-perle-playlist": [dict(x=951, y=890, r=16, n="1"), dict(x=976, y=950, r=12, n="2")],
 }
 
 

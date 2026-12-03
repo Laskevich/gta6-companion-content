@@ -133,13 +133,22 @@ def main():
     except OSError:
         big = mid = small = water = ImageFont.load_default()
     styles = {"county": (big, (190, 200, 215)), "city": (mid, (255, 255, 255)),
-              "area": (small, (170, 180, 195)), "water": (water, (110, 200, 225))}
+              "area": (small, (225, 230, 236)), "poi": (small, (235, 225, 200)),
+              "water": (water, (110, 200, 225))}
     for lab in m["labels"]:
+        x, y = lab["x"] * k, lab["y"] * k
+        if lab["kind"] == "route":
+            w = (len(lab["name"]) * 6 + 8) * ss * out_w / 1000
+            h = 11 * ss * out_w / 1000
+            d.rounded_rectangle((x - w / 2, y - h / 2, x + w / 2, y + h / 2), radius=h / 3,
+                                fill=(250, 250, 250), outline=(40, 40, 48), width=ss)
+            d.text((x, y), lab["name"], font=small, fill=(30, 30, 36), anchor="mm")
+            continue
         if lab["kind"] not in styles:
             continue
         font, colour = styles[lab["kind"]]
         text = lab["name"].upper() if lab["kind"] == "county" else lab["name"]
-        d.text((lab["x"] * k, lab["y"] * k), text, font=font, fill=colour, anchor="mm",
+        d.text((x, y), text, font=font, fill=colour, anchor="mm",
                stroke_width=int(2 * ss), stroke_fill=(8, 14, 22))
     pins_file = HERE / "pins.json"
     if pins_file.exists():

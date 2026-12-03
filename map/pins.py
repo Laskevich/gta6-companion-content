@@ -54,6 +54,16 @@ PINS = {
     "kalaga-firewatch-shed": [dict(x=640, y=430, r=45)],
     "vault-radio": [dict(x=982, y=1025, r=12)],
     "sniper-la-perle-playlist": [dict(x=951, y=890, r=16, n="1"), dict(x=976, y=950, r=12, n="2")],
+    "charred-toros": [dict(x=948, y=872, r=16)],
+    "gold-bourbon-windsor": [dict(x=1011, y=861, r=20)],
+    "purple-drank-emerus": [dict(x=1079, y=1021, r=18)],
+    "infernus-police-garage": [dict(x=952, y=946, r=22)],
+    "hellfire-junkyard": [dict(x=790, y=1310, r=35)],
+    "pink-growler-garage": [dict(x=1032, y=904, r=14, n="1"), dict(x=930, y=895, r=22, n="2")],
+    "gold-rush-tempesta": [dict(x=1205, y=999, r=25)],
+    "big-cat-furia": [dict(x=1112, y=984, r=16)],
+    "port-gellhorn-drift-car": [dict(x=420, y=690, r=30)],
+    "nightlight-schafter": [dict(x=915, y=1018, r=20)],
 }
 
 

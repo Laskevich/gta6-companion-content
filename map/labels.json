@@ -200,8 +200,8 @@
  {
   "kind": "area",
   "name": "Southside",
-  "x": 632.3,
-  "y": 916.9
+  "x": 622,
+  "y": 917
  },
  {
   "kind": "area",
@@ -272,8 +272,8 @@
  {
   "kind": "area",
   "name": "VCIA",
-  "x": 571.1,
-  "y": 799.9
+  "x": 578,
+  "y": 800
  },
  {
   "kind": "area",
@@ -284,14 +284,14 @@
  {
   "kind": "area",
   "name": "Buckskin Swamp",
-  "x": 478.6,
-  "y": 656.8
+  "x": 467,
+  "y": 659
  },
  {
   "kind": "area",
   "name": "Breakwater Quarry",
-  "x": 406.7,
-  "y": 818.2
+  "x": 428,
+  "y": 820
  },
  {
   "kind": "area",
@@ -344,8 +344,8 @@
  {
   "kind": "water",
   "name": "Lake Leonida",
-  "x": 612.5,
-  "y": 423.5
+  "x": 630,
+  "y": 415
  },
  {
   "kind": "water",
@@ -358,5 +358,665 @@
   "name": "Gulf of Leonida",
   "x": 102.2,
   "y": 901.6
+ },
+ {
+  "kind": "area",
+  "name": "Zephyr Islands",
+  "x": 232,
+  "y": 338
+ },
+ {
+  "kind": "area",
+  "name": "Hyde Island",
+  "x": 556,
+  "y": 133
+ },
+ {
+  "kind": "area",
+  "name": "Saint Attaway Islands",
+  "x": 515,
+  "y": 158
+ },
+ {
+  "kind": "area",
+  "name": "Featherstone Islands",
+  "x": 370,
+  "y": 193
+ },
+ {
+  "kind": "area",
+  "name": "Frampton Islands",
+  "x": 655,
+  "y": 180
+ },
+ {
+  "kind": "area",
+  "name": "East Lummox County",
+  "x": 642,
+  "y": 222
+ },
+ {
+  "kind": "area",
+  "name": "South West Lummox County",
+  "x": 375,
+  "y": 315
+ },
+ {
+  "kind": "area",
+  "name": "North Leonard County",
+  "x": 606,
+  "y": 333
+ },
+ {
+  "kind": "area",
+  "name": "Little Hardin Island",
+  "x": 782,
+  "y": 328
+ },
+ {
+  "kind": "area",
+  "name": "Wild Hog Point",
+  "x": 225,
+  "y": 535
+ },
+ {
+  "kind": "area",
+  "name": "Sandbars",
+  "x": 115,
+  "y": 559
+ },
+ {
+  "kind": "area",
+  "name": "Crude Islands",
+  "x": 165,
+  "y": 606
+ },
+ {
+  "kind": "area",
+  "name": "Gellhorn",
+  "x": 341,
+  "y": 620
+ },
+ {
+  "kind": "area",
+  "name": "North Kelly County",
+  "x": 490,
+  "y": 374
+ },
+ {
+  "kind": "area",
+  "name": "Manifest Canyon",
+  "x": 380,
+  "y": 393
+ },
+ {
+  "kind": "area",
+  "name": "Frogswater",
+  "x": 434,
+  "y": 469
+ },
+ {
+  "kind": "area",
+  "name": "Emerald Springs",
+  "x": 456,
+  "y": 581
+ },
+ {
+  "kind": "area",
+  "name": "South Leonard County",
+  "x": 612,
+  "y": 606
+ },
+ {
+  "kind": "area",
+  "name": "Richard Barebone State Park",
+  "x": 730,
+  "y": 357
+ },
+ {
+  "kind": "area",
+  "name": "Vinewood Beach",
+  "x": 790,
+  "y": 455
+ },
+ {
+  "kind": "area",
+  "name": "Washington Island",
+  "x": 853,
+  "y": 597
+ },
+ {
+  "kind": "area",
+  "name": "Penmarch Isle",
+  "x": 818,
+  "y": 613
+ },
+ {
+  "kind": "area",
+  "name": "Oldby Island",
+  "x": 860,
+  "y": 640
+ },
+ {
+  "kind": "area",
+  "name": "Rialto Islands",
+  "x": 785,
+  "y": 651
+ },
+ {
+  "kind": "area",
+  "name": "Casanova Island",
+  "x": 816,
+  "y": 660
+ },
+ {
+  "kind": "area",
+  "name": "Catalan Island",
+  "x": 764,
+  "y": 671
+ },
+ {
+  "kind": "area",
+  "name": "Vespucci Island",
+  "x": 794,
+  "y": 676
+ },
+ {
+  "kind": "area",
+  "name": "Flam",
+  "x": 720,
+  "y": 702
+ },
+ {
+  "kind": "area",
+  "name": "Belpoint",
+  "x": 147,
+  "y": 769
+ },
+ {
+  "kind": "area",
+  "name": "Bobcat Key",
+  "x": 316,
+  "y": 906
+ },
+ {
+  "kind": "area",
+  "name": "South Kelly County",
+  "x": 376,
+  "y": 707
+ },
+ {
+  "kind": "area",
+  "name": "West Vice-Dale County",
+  "x": 450,
+  "y": 750
+ },
+ {
+  "kind": "area",
+  "name": "Big Pine",
+  "x": 377,
+  "y": 878
+ },
+ {
+  "kind": "area",
+  "name": "Bluegrass",
+  "x": 556,
+  "y": 893
+ },
+ {
+  "kind": "area",
+  "name": "Gullet Marsh",
+  "x": 500,
+  "y": 1008
+ },
+ {
+  "kind": "area",
+  "name": "Tequesta Retreat",
+  "x": 744,
+  "y": 834
+ },
+ {
+  "kind": "area",
+  "name": "Goose Key",
+  "x": 262,
+  "y": 1206
+ },
+ {
+  "kind": "poi",
+  "name": "MacAlister Gold Mine",
+  "x": 456,
+  "y": 213
+ },
+ {
+  "kind": "poi",
+  "name": "Tallaloko Lakeside Resort",
+  "x": 605,
+  "y": 225
+ },
+ {
+  "kind": "poi",
+  "name": "Wild Hog Airfield",
+  "x": 249,
+  "y": 517
+ },
+ {
+  "kind": "poi",
+  "name": "Gellhorn Raceway",
+  "x": 288,
+  "y": 603
+ },
+ {
+  "kind": "poi",
+  "name": "Father Scrumpy's Red Apple Orchard",
+  "x": 335,
+  "y": 393
+ },
+ {
+  "kind": "poi",
+  "name": "Ambrosia Raceway Park",
+  "x": 537,
+  "y": 412
+ },
+ {
+  "kind": "poi",
+  "name": "Thrillbilly Mud Club",
+  "x": 478,
+  "y": 424
+ },
+ {
+  "kind": "poi",
+  "name": "Ambrosia Rodeo Association",
+  "x": 534,
+  "y": 448
+ },
+ {
+  "kind": "poi",
+  "name": "Allied Crystal",
+  "x": 550,
+  "y": 513
+ },
+ {
+  "kind": "poi",
+  "name": "Chateau Cellerica",
+  "x": 643,
+  "y": 523
+ },
+ {
+  "kind": "poi",
+  "name": "Howe Dairy",
+  "x": 420,
+  "y": 517
+ },
+ {
+  "kind": "poi",
+  "name": "Tucker's Citrus Farms",
+  "x": 470,
+  "y": 525
+ },
+ {
+  "kind": "poi",
+  "name": "Leonida State Prison",
+  "x": 395,
+  "y": 640
+ },
+ {
+  "kind": "poi",
+  "name": "Fleeca Field",
+  "x": 650,
+  "y": 683
+ },
+ {
+  "kind": "poi",
+  "name": "Mount Hailes Country Club",
+  "x": 672,
+  "y": 365
+ },
+ {
+  "kind": "poi",
+  "name": "Sabal Palms",
+  "x": 712,
+  "y": 438
+ },
+ {
+  "kind": "poi",
+  "name": "Evergreen Mall of Waning Sands",
+  "x": 712,
+  "y": 471
+ },
+ {
+  "kind": "poi",
+  "name": "Salton Memorial Island",
+  "x": 800,
+  "y": 693
+ },
+ {
+  "kind": "poi",
+  "name": "Sahara Arena",
+  "x": 718,
+  "y": 718
+ },
+ {
+  "kind": "poi",
+  "name": "Sahara Network Data Center",
+  "x": 447,
+  "y": 877
+ },
+ {
+  "kind": "poi",
+  "name": "Henry J Edwards Airport",
+  "x": 360,
+  "y": 925
+ },
+ {
+  "kind": "poi",
+  "name": "Hamlet Correctional Institution",
+  "x": 558,
+  "y": 950
+ },
+ {
+  "kind": "poi",
+  "name": "Paradise RV Park",
+  "x": 469,
+  "y": 960
+ },
+ {
+  "kind": "poi",
+  "name": "Boone Speedway",
+  "x": 548,
+  "y": 989
+ },
+ {
+  "kind": "poi",
+  "name": "T.H. Power Station",
+  "x": 633,
+  "y": 1010
+ },
+ {
+  "kind": "poi",
+  "name": "Vice City Oceanarium",
+  "x": 742,
+  "y": 864
+ },
+ {
+  "kind": "poi",
+  "name": "Courtland Park",
+  "x": 718,
+  "y": 885
+ },
+ {
+  "kind": "poi",
+  "name": "Peacock Estates",
+  "x": 676,
+  "y": 933
+ },
+ {
+  "kind": "water",
+  "name": "San Malo Bay",
+  "x": 318,
+  "y": 279
+ },
+ {
+  "kind": "water",
+  "name": "Okchiloha Bay",
+  "x": 432,
+  "y": 153
+ },
+ {
+  "kind": "water",
+  "name": "Partridge Bay",
+  "x": 620,
+  "y": 135
+ },
+ {
+  "kind": "water",
+  "name": "Moreau River",
+  "x": 565,
+  "y": 177
+ },
+ {
+  "kind": "water",
+  "name": "Lake Tallaloko",
+  "x": 642,
+  "y": 260
+ },
+ {
+  "kind": "water",
+  "name": "Millport Basin",
+  "x": 725,
+  "y": 296
+ },
+ {
+  "kind": "water",
+  "name": "Draper Bay",
+  "x": 237,
+  "y": 470
+ },
+ {
+  "kind": "water",
+  "name": "Borrachero Sound",
+  "x": 207,
+  "y": 566
+ },
+ {
+  "kind": "water",
+  "name": "Capri Sound",
+  "x": 197,
+  "y": 706
+ },
+ {
+  "kind": "water",
+  "name": "Tortoise Lake",
+  "x": 299,
+  "y": 728
+ },
+ {
+  "kind": "water",
+  "name": "Bobcat Bight",
+  "x": 261,
+  "y": 835
+ },
+ {
+  "kind": "water",
+  "name": "Nehrling River",
+  "x": 370,
+  "y": 778
+ },
+ {
+  "kind": "water",
+  "name": "Three Toe Lake",
+  "x": 477,
+  "y": 780
+ },
+ {
+  "kind": "water",
+  "name": "Pelican River",
+  "x": 462,
+  "y": 990
+ },
+ {
+  "kind": "water",
+  "name": "Peregrine Bay",
+  "x": 645,
+  "y": 1043
+ },
+ {
+  "kind": "water",
+  "name": "Catalan Bay",
+  "x": 826,
+  "y": 805
+ },
+ {
+  "kind": "water",
+  "name": "Leonida Bay",
+  "x": 363,
+  "y": 1081
+ },
+ {
+  "kind": "water",
+  "name": "Wetman Bay",
+  "x": 452,
+  "y": 1065
+ },
+ {
+  "kind": "water",
+  "name": "Cottonmouth Lake",
+  "x": 510,
+  "y": 1088
+ },
+ {
+  "kind": "water",
+  "name": "Gambit Bay",
+  "x": 563,
+  "y": 1119
+ },
+ {
+  "kind": "water",
+  "name": "Leonida Straits",
+  "x": 284,
+  "y": 1341
+ },
+ {
+  "kind": "route",
+  "name": "628",
+  "x": 590,
+  "y": 210
+ },
+ {
+  "kind": "route",
+  "name": "628",
+  "x": 408,
+  "y": 291
+ },
+ {
+  "kind": "route",
+  "name": "297",
+  "x": 412,
+  "y": 361
+ },
+ {
+  "kind": "route",
+  "name": "297",
+  "x": 568,
+  "y": 355
+ },
+ {
+  "kind": "route",
+  "name": "35",
+  "x": 560,
+  "y": 393
+ },
+ {
+  "kind": "route",
+  "name": "35",
+  "x": 553,
+  "y": 541
+ },
+ {
+  "kind": "route",
+  "name": "35",
+  "x": 553,
+  "y": 715
+ },
+ {
+  "kind": "route",
+  "name": "35",
+  "x": 622,
+  "y": 936
+ },
+ {
+  "kind": "route",
+  "name": "62",
+  "x": 338,
+  "y": 568
+ },
+ {
+  "kind": "route",
+  "name": "62",
+  "x": 594,
+  "y": 559
+ },
+ {
+  "kind": "route",
+  "name": "183",
+  "x": 412,
+  "y": 623
+ },
+ {
+  "kind": "route",
+  "name": "183",
+  "x": 302,
+  "y": 749
+ },
+ {
+  "kind": "route",
+  "name": "404",
+  "x": 317,
+  "y": 517
+ },
+ {
+  "kind": "route",
+  "name": "404",
+  "x": 317,
+  "y": 685
+ },
+ {
+  "kind": "route",
+  "name": "404",
+  "x": 502,
+  "y": 727
+ },
+ {
+  "kind": "route",
+  "name": "97",
+  "x": 735,
+  "y": 383
+ },
+ {
+  "kind": "route",
+  "name": "97",
+  "x": 765,
+  "y": 520
+ },
+ {
+  "kind": "route",
+  "name": "97",
+  "x": 690,
+  "y": 672
+ },
+ {
+  "kind": "route",
+  "name": "397",
+  "x": 710,
+  "y": 770
+ },
+ {
+  "kind": "route",
+  "name": "82",
+  "x": 393,
+  "y": 857
+ },
+ {
+  "kind": "route",
+  "name": "1A",
+  "x": 706,
+  "y": 980
+ },
+ {
+  "kind": "route",
+  "name": "1A",
+  "x": 627,
+  "y": 1112
+ },
+ {
+  "kind": "route",
+  "name": "1A",
+  "x": 494,
+  "y": 1238
+ },
+ {
+  "kind": "route",
+  "name": "1A",
+  "x": 369,
+  "y": 1240
  }
 ]

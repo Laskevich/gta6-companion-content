@@ -1,5 +1,6 @@
 """Guide pins for the map, read off the official 'Visit Leonida' map (1400 px view coordinates).
 
+Pins with `mu=True` are already in map units (read off our own map / labels.json).
 A pin without `r` is an exact spot; with `r` (view px) it is a search area. `n` is an
 optional number or letter drawn on the pin (steps of a chain). Writes map/pins.json
 (for the preview) and is imported by the guide build to attach `map` to each guide.
@@ -64,6 +65,23 @@ PINS = {
     "big-cat-furia": [dict(x=1112, y=984, r=16)],
     "port-gellhorn-drift-car": [dict(x=420, y=690, r=30)],
     "nightlight-schafter": [dict(x=915, y=1018, r=20)],
+    # Crowex watches, in map units: 1-4 Rialto Islands / Ocean Beach / port, 5-9 west Vice City,
+    # 10-13 outside the city. Radius = how sure we are of the building.
+    "crowex-kaleidoscope": [dict(x=816, y=655, r=6, mu=True)],
+    "crowex-watches": [
+        dict(x=816, y=655, r=6, n="1", mu=True), dict(x=794, y=671, r=6, n="2", mu=True),
+        dict(x=882, y=726, r=12, n="3", mu=True), dict(x=827, y=779, r=9, n="4", mu=True),
+        dict(x=710.4, y=700.4, r=5, n="5", mu=True), dict(x=664.5, y=743, r=8, n="6", mu=True),
+        dict(x=592, y=697, r=9, n="7", mu=True), dict(x=596, y=712, r=9, n="8", mu=True),
+        dict(x=582, y=790, r=14, n="9", mu=True), dict(x=292, y=505, r=12, n="10", mu=True),
+        dict(x=382, y=962, r=22, n="11", mu=True), dict(x=615, y=258, r=14, n="12", mu=True),
+        dict(x=273, y=737, r=14, n="13", mu=True),
+    ],
+    "alien-rescue": [dict(x=578, y=1012, r=18, mu=True)],
+    "presidents-bunker": [
+        dict(x=728, y=760, r=8, n="1", mu=True), dict(x=661, y=740, r=8, n="2", mu=True),
+        dict(x=772, y=408, r=16, n="3", mu=True), dict(x=380, y=890, r=16, n="4", mu=True),
+    ],
 }
 
 
@@ -72,10 +90,11 @@ def map_pins():
     for gid, pins in PINS.items():
         conv = []
         for p in pins:
-            x, y = to_map(p["x"], p["y"])
+            mu = p.get("mu", False)
+            x, y = (p["x"], p["y"]) if mu else to_map(p["x"], p["y"])
             q = {"x": x, "y": y}
             if "r" in p:
-                q["r"] = round(p["r"] * SCALE, 1)
+                q["r"] = p["r"] if mu else round(p["r"] * SCALE, 1)
             if "n" in p:
                 q["n"] = p["n"]
             conv.append(q)

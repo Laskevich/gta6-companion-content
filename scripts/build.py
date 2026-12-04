@@ -3,6 +3,7 @@
 Drops red items and internal fields (evidence, notes) so sources and
 internal reasoning never ship. Adds a content hash for cheap update checks.
 """
+import datetime
 import hashlib
 import json
 import pathlib
@@ -22,6 +23,16 @@ def public_items(file_name):
         if it["status"] != "red"
     ]
     return data
+
+
+def latest_date(manifest, files):
+    dates = [manifest.get("updated", "")]
+    for obj in files.values():
+        dates.append(obj.get("updated", ""))
+        for item in obj.get("items", []):
+            dates += [item.get("added", ""), item.get("last_checked", "")]
+    today = datetime.date.today().isoformat()
+    return max(d for d in dates if isinstance(d, str) and len(d) == 10 and d <= today)
 
 
 def main():
@@ -48,6 +59,9 @@ def main():
         hashes[name] = hashlib.sha256(raw).hexdigest()[:16]
 
     manifest["hashes"] = hashes
+    # "Data updated" in the app follows the newest change in what is published:
+    # a new or re-checked item, or an edited map, moves it forward on its own.
+    manifest["updated"] = latest_date(manifest, files)
     (DIST / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (ROOT / "dist" / ".nojekyll").write_text("")
     # Static pages (privacy policy) are served from the site root.

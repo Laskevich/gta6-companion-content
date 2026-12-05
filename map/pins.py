@@ -88,6 +88,10 @@ PINS = {
         dict(x=887, y=729, r=10, n="5", mu=True), dict(x=630, y=771, r=8, n="G", mu=True),
     ],
     "la-llorona": [dict(x=498, y=310, r=18, mu=True)],
+    "kitty-litter-labs": [
+        dict(x=705, y=645, r=12, n="1", mu=True), dict(x=375, y=300, r=18, n="F", mu=True),
+    ],
+    "tsunami-zorrusso": [dict(x=676, y=940, r=10, mu=True)],
 }
 
 

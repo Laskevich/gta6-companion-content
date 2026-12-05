@@ -8834,6 +8834,366 @@
       "added": "2026-12-05",
       "last_checked": "2026-12-05",
       "notes": "Game Rant (full read, 24.11) + Happy Gamer + GameBoost (cited by thegta6map): road just north of Bret's Killtelligence Provisions, Lummox County; alone (Split Up), 1-4 AM, drive slowly; car malfunctions, crawling woman, cutscene; Call Out prompt -> cry from radio, jump scare; car becomes haunted. No reward known. Some players report her on other northern roads near Grayson / Mount Kalaga."
+    },
+    {
+      "id": "kitty-litter-labs",
+      "kind": "reward",
+      "mode": "story",
+      "title": {
+        "en": "Kitty Litter labs for Tyrone",
+        "es": "Laboratorios de Kitty Litter para Tyrone",
+        "pt-BR": "Laboratórios de Kitty Litter para Tyrone",
+        "de": "Kitty-Litter-Labore für Tyrone",
+        "it": "Laboratori di Kitty Litter per Tyrone",
+        "fr": "Labos de Kitty Litter pour Tyrone",
+        "ru": "Лаборатории Kitty Litter для Тайрона",
+        "ja": "TyroneのためのKitty Litterラボ",
+        "ko": "Tyrone을 위한 Kitty Litter 연구소"
+      },
+      "summary": {
+        "en": "Tyrone wants the synthetic drug Kitty Litter wiped off the streets. Twenty hidden home labs are scattered around Vice City; burn enough of them and he hands Jason a final job, cash and his own gold SMG.",
+        "es": "Tyrone quiere borrar de las calles la droga sintética Kitty Litter. Hay veinte laboratorios caseros escondidos por Vice City; quema suficientes y le dará a Jason un último encargo, dinero y su propio subfusil dorado.",
+        "pt-BR": "Tyrone quer acabar com a droga sintética Kitty Litter nas ruas. São vinte laboratórios caseiros escondidos por Vice City; destrua o bastante e ele dá a Jason um último trabalho, dinheiro e a própria submetralhadora dourada.",
+        "de": "Tyrone will die synthetische Droge Kitty Litter von der Straße holen. In Vice City verstecken sich zwanzig Heimlabore; zerstör genug davon und er gibt Jason einen letzten Auftrag, Geld und seine eigene goldene MP.",
+        "it": "Tyrone vuole togliere dalle strade la droga sintetica Kitty Litter. In Vice City sono nascosti venti laboratori casalinghi; distruggine abbastanza e darà a Jason un ultimo lavoro, soldi e il suo mitra dorato.",
+        "fr": "Tyrone veut faire disparaître la drogue de synthèse Kitty Litter des rues. Vingt labos clandestins sont cachés dans Vice City ; détruisez-en assez et il confie à Jason une dernière mission, de l'argent et son propre pistolet-mitrailleur doré.",
+        "ru": "Тайрон хочет убрать с улиц синтетический наркотик Kitty Litter. По Vice City спрятаны двадцать подпольных лабораторий; уничтожь достаточно — и он даст Джейсону финальное задание, деньги и свой золотой пистолет-пулемёт.",
+        "ja": "Tyroneは合成ドラッグKitty Litterを街から消したいと考えています。Vice Cityには隠れラボが20か所。十分な数を潰せば、Jasonに最後の仕事と報酬、そして彼の金色のSMGをくれます。",
+        "ko": "Tyrone은 합성 마약 Kitty Litter를 거리에서 없애고 싶어 해요. Vice City 곳곳에 숨은 가정집 연구소가 20곳 있어요. 충분히 없애면 Jason에게 마지막 일거리와 돈, 그리고 자신의 황금 SMG를 줘요."
+      },
+      "location": {
+        "en": "Starts at a trailer park in east La Perle; the other labs are spread over Crosstown, Rockridge, Balsero, Salton and a few other Vice City districts. The final job is at a motel in Grayson, South West Lummox County.",
+        "es": "Empieza en un parque de caravanas al este de La Perle; el resto de laboratorios está repartido por Crosstown, Rockridge, Balsero, Salton y otros barrios de Vice City. El último encargo es en un motel de Grayson, South West Lummox County.",
+        "pt-BR": "Começa num parque de trailers no leste de La Perle; os outros laboratórios ficam em Crosstown, Rockridge, Balsero, Salton e alguns outros bairros de Vice City. O trabalho final é num motel em Grayson, South West Lummox County.",
+        "de": "Beginnt in einem Trailerpark im Osten von La Perle; die übrigen Labore verteilen sich auf Crosstown, Rockridge, Balsero, Salton und einige andere Viertel von Vice City. Der letzte Auftrag spielt in einem Motel in Grayson, South West Lummox County.",
+        "it": "Inizia in un parcheggio per roulotte a est di La Perle; gli altri laboratori sono sparsi tra Crosstown, Rockridge, Balsero, Salton e qualche altro quartiere di Vice City. L'ultimo lavoro è in un motel di Grayson, South West Lummox County.",
+        "fr": "Commence dans un parc de mobil-homes à l'est de La Perle ; les autres labos sont répartis entre Crosstown, Rockridge, Balsero, Salton et quelques autres quartiers de Vice City. La dernière mission a lieu dans un motel de Grayson, South West Lummox County.",
+        "ru": "Начало — трейлерный парк на востоке La Perle; остальные лаборатории разбросаны по Crosstown, Rockridge, Balsero, Salton и ещё нескольким районам Vice City. Финальное задание — в мотеле в Grayson, South West Lummox County.",
+        "ja": "始まりはLa Perle東部のトレーラーパーク。残りのラボはCrosstown、Rockridge、Balsero、Saltonなど Vice Cityの各地区に散らばっています。最後の仕事はSouth West Lummox County、Graysonのモーテル。",
+        "ko": "시작은 La Perle 동쪽 트레일러 공원이에요. 나머지 연구소는 Crosstown, Rockridge, Balsero, Salton 등 Vice City 여러 구역에 흩어져 있어요. 마지막 일은 South West Lummox County, Grayson의 모텔에서 해요."
+      },
+      "reward": {
+        "en": "Cash for each lab, $10,000 and a trophy for Spin On This, Tyrone's gold W-10 SMG and better narcotics prices",
+        "es": "Dinero por cada laboratorio, $10,000 y un trofeo por Spin On This, el subfusil dorado W-10 de Tyrone y mejores precios por narcóticos",
+        "pt-BR": "Dinheiro por laboratório, $10.000 e um troféu por Spin On This, a submetralhadora dourada W-10 de Tyrone e preços melhores por narcóticos",
+        "de": "Geld pro Labor, 10.000 $ und eine Trophäe für Spin On This, Tyrones goldene W-10-MP und bessere Preise für Drogen",
+        "it": "Soldi per ogni laboratorio, 10.000 $ e un trofeo per Spin On This, il mitra dorato W-10 di Tyrone e prezzi migliori per i narcotici",
+        "fr": "De l'argent par labo, 10 000 $ et un trophée pour Spin On This, le pistolet-mitrailleur doré W-10 de Tyrone et de meilleurs prix pour les stupéfiants",
+        "ru": "Деньги за каждую лабораторию, $10 000 и трофей за Spin On This, золотой W-10 Тайрона и выгодные цены на наркотики",
+        "ja": "ラボごとの報酬、Spin On Thisで1万ドルとトロフィー、Tyroneの金色W-10 SMG、麻薬の高値買取",
+        "ko": "연구소마다 돈, Spin On This로 1만 달러와 트로피, Tyrone의 황금 W-10 SMG, 마약 매입가 상승"
+      },
+      "steps": {
+        "en": [
+          "Finish Tyrone's story mission \"Here, Kitty Kitty\" in Chapter 3 as Jason. A \"Destroy Synthetics Lab\" marker appears at the La Perle trailer park.",
+          "Inside a lab, shoot the smoking pink flask on the workbench, then get out before the room catches fire. Cooks may be inside: scare them off or knock them out and carry them outside.",
+          "The rest are not marked. Track them from the phone (Robberies, then Take Out Kitty Litter) to get a search area, then look for pink smoke on roofs, chemical spills, cat graffiti and \"Spin On This\" laundry vans parked outside.",
+          "Check upstairs apartments and garages too; one Balsero garage opens with keypad code 1999.",
+          "After 15 labs Tyrone calls with \"Spin On This\": a shootout at a Grayson motel, where Jason plants explosives on the basement lab.",
+          "Clear all 20 and visit Tyrone for his gold SMG and his best price for narcotics."
+        ],
+        "es": [
+          "Completa la misión de historia de Tyrone \"Here, Kitty Kitty\" en el capítulo 3 con Jason. Aparece un marcador \"Destroy Synthetics Lab\" en el parque de caravanas de La Perle.",
+          "Dentro de un laboratorio, dispara al matraz rosa humeante de la mesa y sal antes de que la habitación arda. Puede haber cocineros: asústalos o déjalos inconscientes y sácalos fuera.",
+          "Los demás no están marcados. Búscalos desde el teléfono (Robberies y luego Take Out Kitty Litter) para obtener una zona de búsqueda, y fíjate en humo rosa en los tejados, manchas químicas, grafitis de gatos y furgonetas de lavandería \"Spin On This\" aparcadas fuera.",
+          "Revisa también pisos altos y garajes; un garaje de Balsero se abre con el código 1999.",
+          "Tras 15 laboratorios, Tyrone llama con \"Spin On This\": un tiroteo en un motel de Grayson donde Jason pone explosivos en el laboratorio del sótano.",
+          "Destruye los 20 y visita a Tyrone para conseguir su subfusil dorado y su mejor precio por narcóticos."
+        ],
+        "pt-BR": [
+          "Conclua a missão de história de Tyrone \"Here, Kitty Kitty\" no capítulo 3 com Jason. Um marcador \"Destroy Synthetics Lab\" aparece no parque de trailers de La Perle.",
+          "Dentro do laboratório, atire no frasco rosa fumegante da bancada e saia antes que o cômodo pegue fogo. Pode haver cozinheiros: assuste-os ou desacorde-os e leve-os para fora.",
+          "Os outros não são marcados. Rastreie pelo celular (Robberies e depois Take Out Kitty Litter) para ver uma área de busca e procure fumaça rosa nos telhados, manchas químicas, grafites de gato e vans de lavanderia \"Spin On This\" estacionadas na frente.",
+          "Confira também apartamentos no andar de cima e garagens; uma garagem em Balsero abre com o código 1999.",
+          "Depois de 15 laboratórios, Tyrone liga com \"Spin On This\": um tiroteio num motel de Grayson, onde Jason coloca explosivos no laboratório do porão.",
+          "Destrua os 20 e visite Tyrone para ganhar a submetralhadora dourada e o melhor preço dele por narcóticos."
+        ],
+        "de": [
+          "Schließ Tyrones Story-Mission \"Here, Kitty Kitty\" in Kapitel 3 als Jason ab. Am Trailerpark in La Perle erscheint eine Markierung \"Destroy Synthetics Lab\".",
+          "Schieß im Labor auf den rauchenden rosa Kolben auf der Werkbank und verschwinde, bevor der Raum brennt. Drinnen können Köche sein: Verjag sie oder schlag sie bewusstlos und trag sie raus.",
+          "Die übrigen sind nicht markiert. Verfolg sie übers Handy (Robberies, dann Take Out Kitty Litter), um ein Suchgebiet zu bekommen, und achte auf rosa Rauch über Dächern, Chemikalienflecken, Katzen-Graffiti und \"Spin On This\"-Wäschereitransporter davor.",
+          "Prüf auch Wohnungen in oberen Stockwerken und Garagen; eine Garage in Balsero öffnet sich mit dem Code 1999.",
+          "Nach 15 Laboren ruft Tyrone mit \"Spin On This\" an: eine Schießerei in einem Motel in Grayson, bei der Jason Sprengstoff am Kellerlabor anbringt.",
+          "Zerstör alle 20 und besuch Tyrone für seine goldene MP und seinen besten Preis für Drogen."
+        ],
+        "it": [
+          "Completa la missione della storia di Tyrone \"Here, Kitty Kitty\" nel capitolo 3 con Jason. Compare un indicatore \"Destroy Synthetics Lab\" al parcheggio per roulotte di La Perle.",
+          "Nel laboratorio spara alla fiaschetta rosa fumante sul banco ed esci prima che la stanza prenda fuoco. Dentro potrebbero esserci dei cuochi: spaventali o stordiscili e portali fuori.",
+          "Gli altri non sono segnati. Tracciali dal telefono (Robberies, poi Take Out Kitty Litter) per avere un'area di ricerca e cerca fumo rosa sui tetti, macchie chimiche, graffiti di gatti e furgoni della lavanderia \"Spin On This\" parcheggiati davanti.",
+          "Controlla anche appartamenti ai piani alti e garage; un garage di Balsero si apre con il codice 1999.",
+          "Dopo 15 laboratori Tyrone chiama con \"Spin On This\": una sparatoria in un motel di Grayson, dove Jason piazza esplosivi nel laboratorio in cantina.",
+          "Distruggili tutti e 20 e vai da Tyrone per il suo mitra dorato e il suo prezzo migliore per i narcotici."
+        ],
+        "fr": [
+          "Terminez la mission principale de Tyrone « Here, Kitty Kitty » au chapitre 3 avec Jason. Un marqueur « Destroy Synthetics Lab » apparaît au parc de mobil-homes de La Perle.",
+          "Dans le labo, tirez sur le flacon rose fumant posé sur l'établi, puis sortez avant que la pièce s'embrase. Des cuisiniers peuvent être là : faites-les fuir ou assommez-les et portez-les dehors.",
+          "Les autres ne sont pas indiqués. Suivez-les depuis le téléphone (Robberies, puis Take Out Kitty Litter) pour obtenir une zone de recherche, puis cherchez de la fumée rose sur les toits, des taches chimiques, des graffitis de chat et des camionnettes de laverie « Spin On This » garées devant.",
+          "Vérifiez aussi les appartements à l'étage et les garages ; un garage de Balsero s'ouvre avec le code 1999.",
+          "Après 15 labos, Tyrone appelle pour « Spin On This » : une fusillade dans un motel de Grayson où Jason pose des explosifs sur le labo du sous-sol.",
+          "Détruisez les 20 et rendez visite à Tyrone pour obtenir son pistolet-mitrailleur doré et son meilleur prix pour les stupéfiants."
+        ],
+        "ru": [
+          "Пройди сюжетную миссию Тайрона «Here, Kitty Kitty» в главе 3 за Джейсона. В трейлерном парке La Perle появится метка «Destroy Synthetics Lab».",
+          "В лаборатории выстрели в дымящуюся розовую колбу на верстаке и выходи, пока комната не загорелась. Внутри могут быть варщики: спугни их или выруби и вынеси наружу.",
+          "Остальные не отмечены. Отслеживай их через телефон (Robberies → Take Out Kitty Litter), чтобы получить зону поиска, и ищи розовый дым над крышами, химические пятна, граффити с котами и фургоны прачечной «Spin On This» у входа.",
+          "Проверяй и квартиры на верхних этажах, и гаражи; один гараж в Balsero открывается кодом 1999.",
+          "После 15 лабораторий Тайрон позвонит с заданием «Spin On This»: перестрелка в мотеле в Grayson, где Джейсон минирует лабораторию в подвале.",
+          "Уничтожь все 20 и зайди к Тайрону за его золотым пистолетом-пулемётом и лучшей ценой на наркотики."
+        ],
+        "ja": [
+          "チャプター3でJasonとしてTyroneのストーリーミッション「Here, Kitty Kitty」をクリア。La Perleのトレーラーパークに「Destroy Synthetics Lab」のマーカーが出ます。",
+          "ラボの中では作業台の煙を上げるピンクのフラスコを撃ち、部屋が燃える前に外へ。調理人がいることもあるので、脅して追い払うか気絶させて外に運びましょう。",
+          "残りはマップに表示されません。スマホ（Robberies → Take Out Kitty Litter）で追跡して捜索エリアを出し、屋根のピンクの煙、薬品のこぼれ跡、猫のグラフィティ、外に停まった「Spin On This」のランドリーバンを探します。",
+          "上階の部屋やガレージも確認を。Balseroのガレージの1つはキーパッドコード1999で開きます。",
+          "15か所潰すとTyroneから「Spin On This」の電話。Graysonのモーテルで銃撃戦になり、Jasonが地下のラボに爆薬を仕掛けます。",
+          "20か所すべて潰してTyroneを訪ねると、金色のSMGと最高の麻薬買取価格が手に入ります。"
+        ],
+        "ko": [
+          "챕터 3에서 Jason으로 Tyrone의 스토리 미션 \"Here, Kitty Kitty\"를 끝내세요. La Perle 트레일러 공원에 \"Destroy Synthetics Lab\" 표시가 생겨요.",
+          "연구소 안에서 작업대 위 연기 나는 분홍색 플라스크를 쏘고, 방에 불이 붙기 전에 나오세요. 안에 요리사가 있을 수 있어요. 겁줘서 쫓아내거나 기절시켜 밖으로 옮기세요.",
+          "나머지는 지도에 표시되지 않아요. 휴대폰(Robberies → Take Out Kitty Litter)으로 추적해 수색 구역을 띄우고, 지붕 위 분홍 연기, 화학물질 얼룩, 고양이 그래피티, 밖에 세워진 \"Spin On This\" 세탁 밴을 찾아보세요.",
+          "위층 아파트와 차고도 확인하세요. Balsero의 한 차고는 키패드 코드 1999로 열려요.",
+          "15곳을 없애면 Tyrone이 \"Spin On This\"로 전화해요. Grayson 모텔에서 총격전이 벌어지고 Jason이 지하 연구소에 폭탄을 설치해요.",
+          "20곳을 모두 없애고 Tyrone을 찾아가면 황금 SMG와 마약 최고 매입가를 받아요."
+        ]
+      },
+      "map": [
+        {
+          "x": 705,
+          "y": 645,
+          "r": 12,
+          "n": "1"
+        },
+        {
+          "x": 375,
+          "y": 300,
+          "r": 18,
+          "n": "F"
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.vice.com/en/article/gta-6-kitty-litter-lab-locations/",
+          "source": "VICE",
+          "source_type": "outlet",
+          "date": "2026-12-05",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://comicbook.com/gaming/feature/how-many-kitty-litter-labs-are-there-in-gta-6-every-location-reward/",
+          "source": "ComicBook",
+          "source_type": "outlet",
+          "date": "2026-12-05",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-kitty-litter-labs/",
+          "source": "GamesRadar",
+          "source_type": "outlet",
+          "date": "2026-12-05",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/",
+          "source": "PC Gamer",
+          "source_type": "outlet",
+          "date": "2026-12-05",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "notes": "VICE (03.12, full read) + ComicBook (04.12, full read) + GamesRadar and PC Gamer guides exist (bodies not readable). 20 labs, 15 needed for Spin On This (motel basement, Grayson / SW Lummox County). Disagreements: VICE says shoot the smoking flask, no enemies, gold W-10 SMG arrives via Jason's phone after the finale; ComicBook says cooks/defenders present, ~$2,000 per lab (estimate), Spin On This pays $10,000 + 'Spin On This!' trophy, gold W-10 for all labs + visiting Tyrone. Balsero lab garage keypad 1999 in both. Do not copy the per-lab location tables."
+    },
+    {
+      "id": "tsunami-zorrusso",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Tsunami Zorrusso in a Peacock Estates mansion",
+        "es": "Tsunami Zorrusso en una mansión de Peacock Estates",
+        "pt-BR": "Tsunami Zorrusso numa mansão de Peacock Estates",
+        "de": "Tsunami Zorrusso in einer Villa in Peacock Estates",
+        "it": "Tsunami Zorrusso in una villa di Peacock Estates",
+        "fr": "Tsunami Zorrusso dans une villa de Peacock Estates",
+        "ru": "Tsunami Zorrusso в особняке Peacock Estates",
+        "ja": "Peacock Estatesの豪邸にあるTsunami Zorrusso",
+        "ko": "Peacock Estates 저택의 Tsunami Zorrusso"
+      },
+      "summary": {
+        "en": "A one-of-a-kind pale blue street-racing build of the Granforma Zorrusso hypercar sits under spotlights in a private mansion garage at the southern tip of Vice City.",
+        "es": "Una versión única de carreras callejeras, en azul claro, del hiperdeportivo Granforma Zorrusso espera bajo los focos en el garaje de una mansión privada en el extremo sur de Vice City.",
+        "pt-BR": "Uma versão única de racha, azul-claro, do hiperesportivo Granforma Zorrusso fica sob os holofotes na garagem de uma mansão no extremo sul de Vice City.",
+        "de": "Eine einzigartige hellblaue Straßenrenn-Version des Hypercars Granforma Zorrusso steht im Scheinwerferlicht in der Garage einer Privatvilla an der Südspitze von Vice City.",
+        "it": "Una versione unica da corse clandestine, azzurra, dell'hypercar Granforma Zorrusso è sotto i riflettori nel garage di una villa privata all'estremo sud di Vice City.",
+        "fr": "Une version unique de course de rue, bleu pâle, de l'hypercar Granforma Zorrusso attend sous les projecteurs dans le garage d'une villa privée à la pointe sud de Vice City.",
+        "ru": "Единственная в своём роде светло-голубая версия гиперкара Granforma Zorrusso для уличных гонок стоит под прожекторами в гараже частного особняка на южной оконечности Vice City.",
+        "ja": "ハイパーカーGranforma Zorrussoのストリートレース仕様、淡いブルーの一点物が、Vice City南端の豪邸ガレージでスポットライトを浴びています。",
+        "ko": "하이퍼카 Granforma Zorrusso의 하나뿐인 하늘색 스트리트 레이싱 버전이 Vice City 남쪽 끝 개인 저택 차고에서 조명을 받고 있어요."
+      },
+      "location": {
+        "en": "South side of Peacock Estates, Peacock Bay: a cream mansion with a bell tower behind a tall iron gate.",
+        "es": "Lado sur de Peacock Estates, Peacock Bay: una mansión color crema con campanario tras una alta verja de hierro.",
+        "pt-BR": "Lado sul de Peacock Estates, Peacock Bay: uma mansão creme com torre de sino atrás de um alto portão de ferro.",
+        "de": "Südseite von Peacock Estates, Peacock Bay: eine cremefarbene Villa mit Glockenturm hinter einem hohen Eisentor.",
+        "it": "Lato sud di Peacock Estates, Peacock Bay: una villa color crema con campanile dietro un alto cancello di ferro.",
+        "fr": "Côté sud de Peacock Estates, Peacock Bay : une villa crème avec un clocher derrière un haut portail en fer.",
+        "ru": "Южная часть Peacock Estates, Peacock Bay: кремовый особняк с колокольней за высокими чугунными воротами.",
+        "ja": "Peacock Bay、Peacock Estatesの南側。高い鉄の門の奥にある、鐘楼付きのクリーム色の豪邸。",
+        "ko": "Peacock Bay, Peacock Estates 남쪽. 높은 철문 뒤 종탑이 있는 크림색 저택."
+      },
+      "reward": {
+        "en": "Unique pale blue Tsunami Zorrusso hypercar",
+        "es": "Hiperdeportivo único Tsunami Zorrusso azul claro",
+        "pt-BR": "Hiperesportivo único Tsunami Zorrusso azul-claro",
+        "de": "Einzigartiges hellblaues Hypercar Tsunami Zorrusso",
+        "it": "Hypercar unica Tsunami Zorrusso azzurra",
+        "fr": "Hypercar unique Tsunami Zorrusso bleu pâle",
+        "ru": "Уникальный светло-голубой гиперкар Tsunami Zorrusso",
+        "ja": "唯一無二の淡いブルーのハイパーカーTsunami Zorrusso",
+        "ko": "하나뿐인 하늘색 하이퍼카 Tsunami Zorrusso"
+      },
+      "steps": {
+        "en": [
+          "Unlock the Key Cloner first: Randy gives it to you in the Chapter 3 story mission \"Clonin' Keys, Makin' GS\".",
+          "Drive to the south side of Peacock Estates and find the cream mansion with a bell tower.",
+          "Climb over the iron gate, walk up the driveway and open the garage on your left.",
+          "At the driver's door choose Clone Key, fill the cloning meter with the stick and start the engine. The car alarm goes off.",
+          "The car has an advanced tracker that reports you to the police whenever you stop or crawl along, so keep moving fast until you lose the heat.",
+          "Moses won't register it while the tracker is fitted; deal with the tracker first if you want to keep it."
+        ],
+        "es": [
+          "Desbloquea antes el Key Cloner: Randy te lo da en la misión de historia del capítulo 3 \"Clonin' Keys, Makin' GS\".",
+          "Ve al lado sur de Peacock Estates y busca la mansión color crema con campanario.",
+          "Salta la verja de hierro, sube por el camino de entrada y abre el garaje de la izquierda.",
+          "En la puerta del conductor elige Clone Key, llena el medidor de clonado con el stick y arranca. Saltará la alarma.",
+          "El coche lleva un rastreador avanzado que avisa a la policía cada vez que te paras o vas muy despacio, así que no dejes de correr hasta perderlos.",
+          "Moses no lo registra mientras tenga el rastreador; quítalo antes si quieres quedártelo."
+        ],
+        "pt-BR": [
+          "Desbloqueie antes o Key Cloner: Randy entrega na missão de história do capítulo 3 \"Clonin' Keys, Makin' GS\".",
+          "Vá ao lado sul de Peacock Estates e encontre a mansão creme com torre de sino.",
+          "Pule o portão de ferro, suba a entrada e abra a garagem à esquerda.",
+          "Na porta do motorista escolha Clone Key, encha o medidor de clonagem com o analógico e ligue o motor. O alarme dispara.",
+          "O carro tem um rastreador avançado que avisa a polícia sempre que você para ou anda devagar, então siga rápido até despistar.",
+          "Moses não registra o carro com o rastreador; resolva isso antes se quiser ficar com ele."
+        ],
+        "de": [
+          "Schalte zuerst den Key Cloner frei: Randy gibt ihn dir in der Story-Mission \"Clonin' Keys, Makin' GS\" in Kapitel 3.",
+          "Fahr zur Südseite von Peacock Estates und such die cremefarbene Villa mit Glockenturm.",
+          "Kletter über das Eisentor, geh die Einfahrt hoch und öffne die Garage links.",
+          "Wähl an der Fahrertür Clone Key, füll die Klonanzeige mit dem Stick und starte den Motor. Die Alarmanlage geht los.",
+          "Das Auto hat einen erweiterten Tracker, der dich bei jedem Halt oder Schleichen der Polizei meldet, also fahr zügig weiter, bis du sie abgeschüttelt hast.",
+          "Moses registriert es nicht, solange der Tracker drin ist; kümmere dich zuerst darum, wenn du es behalten willst."
+        ],
+        "it": [
+          "Sblocca prima il Key Cloner: te lo dà Randy nella missione della storia del capitolo 3 \"Clonin' Keys, Makin' GS\".",
+          "Vai sul lato sud di Peacock Estates e cerca la villa color crema con il campanile.",
+          "Scavalca il cancello di ferro, sali lungo il vialetto e apri il garage a sinistra.",
+          "Alla portiera del guidatore scegli Clone Key, riempi l'indicatore di clonazione con la levetta e avvia il motore. Scatta l'allarme.",
+          "L'auto ha un localizzatore avanzato che ti segnala alla polizia ogni volta che ti fermi o vai piano, quindi continua a correre finché non li semini.",
+          "Moses non la registra finché c'è il localizzatore; occupatene prima se vuoi tenerla."
+        ],
+        "fr": [
+          "Débloquez d'abord le Key Cloner : Randy vous le donne dans la mission principale « Clonin' Keys, Makin' GS » du chapitre 3.",
+          "Rendez-vous côté sud de Peacock Estates et trouvez la villa crème avec un clocher.",
+          "Escaladez le portail en fer, remontez l'allée et ouvrez le garage sur votre gauche.",
+          "À la portière conducteur, choisissez Clone Key, remplissez la jauge de clonage avec le stick et démarrez. L'alarme se déclenche.",
+          "La voiture a un traceur avancé qui vous signale à la police dès que vous vous arrêtez ou roulez au pas : restez rapide jusqu'à semer la police.",
+          "Moses ne l'enregistre pas tant que le traceur est installé ; réglez ce problème d'abord si vous voulez la garder."
+        ],
+        "ru": [
+          "Сначала открой Key Cloner: Рэнди выдаёт его в сюжетной миссии главы 3 «Clonin' Keys, Makin' GS».",
+          "Приезжай в южную часть Peacock Estates и найди кремовый особняк с колокольней.",
+          "Перелезь через чугунные ворота, поднимись по подъездной дорожке и открой гараж слева.",
+          "У водительской двери выбери Clone Key, заполни шкалу клонирования стиком и заводи. Сработает сигнализация.",
+          "В машине продвинутый трекер: стоит остановиться или ползти — он сообщает полиции, где ты. Гони без остановок, пока не оторвёшься.",
+          "Мозес не зарегистрирует машину с трекером; если хочешь оставить её себе, сначала разберись с ним."
+        ],
+        "ja": [
+          "まずKey Clonerを入手。チャプター3のストーリーミッション「Clonin' Keys, Makin' GS」でRandyがくれます。",
+          "Peacock Estatesの南側へ行き、鐘楼のあるクリーム色の豪邸を探します。",
+          "鉄の門を乗り越えて私道を進み、左手のガレージを開けます。",
+          "運転席ドアでClone Keyを選び、スティックで複製ゲージを満たしてエンジンをかけます。アラームが鳴ります。",
+          "高度な追跡装置が付いていて、止まったりノロノロ走ると警察に位置を知らせます。逃げ切るまで速度を落とさないこと。",
+          "追跡装置が付いたままではMosesは登録してくれません。手元に残すなら先に対処しましょう。"
+        ],
+        "ko": [
+          "먼저 Key Cloner를 얻으세요. 챕터 3 스토리 미션 \"Clonin' Keys, Makin' GS\"에서 Randy가 줘요.",
+          "Peacock Estates 남쪽으로 가서 종탑이 있는 크림색 저택을 찾으세요.",
+          "철문을 넘어 진입로를 올라간 뒤 왼쪽 차고를 여세요.",
+          "운전석 문에서 Clone Key를 고르고 스틱으로 복제 게이지를 채운 뒤 시동을 거세요. 경보가 울려요.",
+          "고급 추적기가 달려 있어서 멈추거나 천천히 가면 경찰에 위치가 알려져요. 따돌릴 때까지 계속 빠르게 달리세요.",
+          "추적기가 달린 상태로는 Moses가 등록해 주지 않아요. 계속 갖고 싶다면 먼저 추적기를 처리하세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 676,
+          "y": 940,
+          "r": 10
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://insider-gaming.com/granforma-tsunami-zorrusso-gta-6/",
+          "source": "Insider Gaming",
+          "source_type": "outlet",
+          "date": "2026-12-05",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-car-locations-urus-drift-car-zorrusso/",
+          "source": "games.gg",
+          "source_type": "outlet",
+          "date": "2026-12-05",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/vehicles/tsunami-zorrusso",
+          "source": "GTABase",
+          "source_type": "wiki",
+          "date": "2026-12-05",
+          "claims": [
+            "exists",
+            "unlock"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "notes": "games.gg (23.11, upd 29.11, full read): cream mansion with bell tower behind iron gate, south side of Peacock Estates; climb gate, garage on the left; Key Cloner (Randy, 'Clonin' Keys, Makin' GS', Ch.3); alarm + advanced tracker, so Moses won't register it as is. Insider Gaming + GTABase + IGN (via gigantum aggregator) agree on Peacock Estates / Peacock Bay mansion garage. Metaforge: register $87,400, sell $23,375 (not shown to users). Base car based on Italdesign Zerouno; maker listed as Granforma (some say Pegassi). alcasthq 403."
     }
   ]
 }

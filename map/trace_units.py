@@ -1,0 +1,218 @@
+"""Traces land, terrain and roads from a reference raster that is already on the map grid.
+
+Usage: python map/trace_units.py <units.png> [px_per_unit] [-v]   -> map/land.json + map/terrain.json
+The reference (e.g. store/promo/src/leonida-units-4.png, warped from the gta6map.io mosaic with
+its affine) is only read here and never shipped. Like trace.py / terrain.py, every class is
+smoothed and simplified into our own shapes and centre lines in map units (0..1000 wide), and
+the app draws them in our own colours. Then run build_map.py.
+"""
+import json
+import pathlib
+import sys
+
+import cv2
+import numpy as np
+from PIL import Image
+
+from terrain import long_thin, polygons, prune, skeleton_lines, zhang_suen
+
+HERE = pathlib.Path(__file__).resolve().parent
+Image.MAX_IMAGE_PIXELS = None
+BASE_PX_PER_UNIT = 1.746     # the poster scale the kernel sizes below were tuned at
+
+# Colour classes of the reference (RGB centres from k-means on the warped mosaic).
+CENTRES = [
+    ("deep", (49, 138, 158)), ("deep", (57, 144, 165)),
+    ("shelf", (62, 152, 175)), ("shelf", (66, 158, 181)),
+    ("shallows", (79, 167, 184)), ("shallows", (92, 173, 188)),
+    ("lake", (105, 167, 182)), ("lake", (124, 176, 188)), ("lake", (118, 170, 181)),
+    ("forest", (80, 120, 95)), ("forest", (90, 134, 115)), ("forest", (100, 142, 113)),
+    ("fields", (112, 153, 133)), ("fields", (115, 152, 136)), ("fields", (122, 158, 144)),
+    ("park", (124, 148, 112)), ("park", (137, 166, 153)), ("park", (153, 179, 165)),
+    ("urban", (157, 165, 177)), ("urban", (170, 176, 186)), ("urban", (182, 187, 197)),
+    ("urban", (169, 178, 183)), ("urban", (180, 187, 194)), ("urban", (201, 203, 207)),
+    ("urban", (205, 207, 215)),
+    ("road", (238, 239, 241)),
+    ("sand", (189, 183, 154)),
+]
+LAYERS = [
+    ("shelf", 1500, 11),
+    ("shallows", 900, 9),
+    ("fields", 400, 7),
+    ("forest", 400, 7),
+    ("park", 250, 5),
+    ("sand", 120, 3),
+    ("urban", 250, 5),
+]
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("-")]
+    verbose = "-v" in sys.argv
+    raw = np.array(Image.open(args[0]).convert("RGB"))
+    s = float(args[1]) if len(args) > 1 else 4.0
+    f = s / BASE_PX_PER_UNIT
+    K = lambda n: max(1, int(round(n * f))) | 1   # odd kernel of n base pixels
+    A = lambda n: n * f * f                       # area of n base pixels
+    H, W = raw.shape[:2]
+    scale = 1000 / W
+    r, g, b = (raw[..., i].astype(int) for i in range(3))
+    outside = raw.sum(-1) < 40                    # black border of the warp = open sea
+
+    # ---- land and lakes
+    water = ((b - r > 45) & (g - r > 30)) | outside
+    white = (np.min(raw, -1) > 212)
+    land = (~water & ~white).astype(np.uint8) * 255
+    near = cv2.dilate(land, np.ones((K(25), K(25)), np.uint8)) > 0
+    land[white & near] = 255
+    land = cv2.morphologyEx(land, cv2.MORPH_CLOSE, np.ones((K(5), K(5)), np.uint8))
+    land = cv2.morphologyEx(land, cv2.MORPH_OPEN, np.ones((K(3), K(3)), np.uint8))
+    n, lab, stats, _ = cv2.connectedComponentsWithStats(land, 8)
+    keep = np.zeros_like(land)
+    big = np.nonzero((stats[:, cv2.CC_STAT_AREA] >= A(120))            # drop specks and thin streaks
+                     & (np.minimum(stats[:, cv2.CC_STAT_WIDTH], stats[:, cv2.CC_STAT_HEIGHT]) >= 1.5 * s))[0]
+    keep[np.isin(lab, big[big > 0])] = 255
+    contours, hier = cv2.findContours(keep, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_NONE)
+    shapes = []
+    for i, c in enumerate(contours):
+        is_hole = hier[0][i][3] != -1
+        if cv2.contourArea(c) < A(250 if is_hole else 120):
+            continue
+        approx = cv2.approxPolyDP(c, 0.9 * f, True)
+        if len(approx) >= 3:
+            shapes.append({"hole": bool(is_hole), "points": [[round(float(p[0][0]) * scale, 1),
+                                                              round(float(p[0][1]) * scale, 1)] for p in approx]})
+    land_out = {"width": 1000, "height": round(H * scale, 1), "shapes": shapes}
+    (HERE / "land.json").write_text(json.dumps(land_out, separators=(",", ":")), encoding="utf-8")
+    print("land", len(shapes), "shapes", sum(len(x["points"]) for x in shapes), "points")
+    on_land = keep > 0
+
+    # ---- place names (white text with a dark halo): boxes from labels.json plus compact white blobs
+    text = np.zeros((H, W), bool)
+    for lb in json.loads((HERE / "labels.json").read_text(encoding="utf-8")):
+        per_char, bh = {"county": (7, 12), "city": (5, 9), "route": (4, 9)}.get(lb["kind"], (3, 6))
+        bw, bh = int(max(min(len(lb["name"]), 22) * per_char, 14) * f), int(bh * f)
+        cx, cy = int(lb["x"] / scale), int(lb["y"] / scale)
+        text[max(cy - bh, 0):cy + bh, max(cx - bw, 0):cx + bw] = True
+    pure = (np.min(raw, -1) > 228).astype(np.uint8)
+    pure = cv2.dilate(pure, np.ones((K(3), K(3)), np.uint8))
+    blob = pure.astype(bool) & ~long_thin(pure, 40, f)
+    text |= cv2.dilate(blob.astype(np.uint8), np.ones((K(5), K(5)), np.uint8)) > 0
+
+    # ---- towns: grey-lavender (blue above green) once thin lines are blurred away
+    blur = cv2.medianBlur(raw, K(15)).astype(int)
+    town = ((blur[..., 2] >= blur[..., 0] + 4) & (blur[..., 2] >= blur[..., 1] + 3)
+            & (blur.max(-1) - blur.min(-1) < 40) & (blur.mean(-1) > 145) & (blur.mean(-1) < 225)
+            & ~cv2.dilate(water.astype(np.uint8), None).astype(bool))
+    town = cv2.morphologyEx(town.astype(np.uint8), cv2.MORPH_OPEN,
+                            cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (K(11), K(11))))
+    town = cv2.dilate(town, np.ones((K(5), K(5)), np.uint8)) > 0
+
+    # ---- roads: every thin line brighter than its surroundings, typed afterwards by its colour
+    lum = ((r + g + b) / 3).astype(np.uint8)
+    tophat = cv2.morphologyEx(cv2.medianBlur(lum, 3), cv2.MORPH_TOPHAT,
+                              cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (K(7), K(7)))).astype(int)
+    darkest = np.min(raw, -1).astype(int)
+    warmth = cv2.GaussianBlur(((r + g) / 2 - b).astype(np.float32), (0, 0), 1.5)   # cream > 0 > bluish
+    bridge = ~on_land & ~outside & (darkest > 190) & ~text
+    lines = ((tophat > 6) & (darkest > 158) & on_land & ~text) | bridge
+    lines = cv2.morphologyEx(lines.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+    lines = long_thin(lines, 22, f).astype(np.uint8)
+    river = water & on_land
+    river = river & ~(cv2.morphologyEx(river.astype(np.uint8), cv2.MORPH_OPEN,
+                                       cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (K(9), K(9)))) > 0)
+    if verbose:
+        dbg = np.zeros((H, W, 3), np.uint8)
+        dbg[town] = (90, 90, 90)
+        dbg[text] = (0, 0, 160)
+        dbg[lines > 0] = (255, 255, 255)
+        dbg[(lines > 0) & (warmth > 5)] = (255, 120, 0)
+        dbg[river] = (0, 200, 255)
+        Image.fromarray(dbg).resize((W // 2, H // 2)).save(HERE / "debug_masks.png")
+    roads = []
+    counts = {}
+
+    def add(kind, line, min_len):
+        if len(line) < min_len * f:
+            return
+        pts = np.array([[q[1], q[0]] for q in line], np.int32).reshape(-1, 1, 2)
+        approx = cv2.approxPolyDP(pts, 0.8 * f, False)
+        roads.append({"kind": kind, "points": [[round(float(q[0][0]) * scale, 1),
+                                                round(float(q[0][1]) * scale, 1)] for q in approx]})
+        counts[kind] = counts.get(kind, 0) + 1
+
+    width = cv2.distanceTransform(lines, cv2.DIST_L2, 3)      # half-width of each line, px
+    for line in skeleton_lines(prune(zhang_suen(lines), int(8 * f))):
+        ys = np.array([q[0] for q in line]); xs = np.array([q[1] for q in line])
+        wm, hw_ = np.median(warmth[ys, xs]), np.median(width[ys, xs])
+        in_town = town[ys, xs].mean() > 0.5
+        if in_town:      # town streets can be wide too: there only a clearly cream line is a highway
+            is_hw = wm > 6 or (wm > 3.5 and hw_ >= 1.5 * f)
+        else:
+            is_hw = wm > 6 or (wm > 2.5 and hw_ >= 1.3 * f) or hw_ >= 2.0 * f
+        if is_hw or bridge[ys, xs].mean() > 0.5:
+            add("highway", line, 4)
+        elif in_town:
+            add("street", line, 4)
+        else:
+            add("road", line, 6)
+    rmask = long_thin(river.astype(np.uint8), 40, f).astype(np.uint8)
+    for line in skeleton_lines(prune(zhang_suen(rmask), int(8 * f))):
+        add("river", line, 8)
+    print("lines", counts)
+
+    # ---- terrain classes: nearest colour centre on a smoothed image; under roads/text use a wide median
+    smooth = cv2.medianBlur(raw, K(7)).astype(np.float32)
+    centres = np.array([c for _, c in CENTRES], np.float32)
+    kinds = [k for k, _ in CENTRES]
+    cls = np.empty((H, W), np.int16)
+    wide = cv2.medianBlur(raw, K(31)).astype(np.float32)
+    road_ids = [i for i, kk in enumerate(kinds) if kk == "road"]
+    for y0 in range(0, H, 128):                       # in bands: the distance cube is large
+        sl = slice(y0, y0 + 128)
+        d = ((smooth[sl, :, None, :] - centres[None, None]) ** 2).sum(-1)
+        c = d.argmin(-1)
+        d2 = ((wide[sl, :, None, :] - centres[None, None]) ** 2).sum(-1)
+        d2[..., road_ids] = np.inf
+        cov = np.isin(c, road_ids) | text[sl]
+        c[cov] = d2.argmin(-1)[cov]
+        cls[sl] = c
+    layers = []
+    for kind, min_area, k in LAYERS:
+        ids = [i for i, kk in enumerate(kinds) if kk == kind]
+        mask = np.isin(cls, ids)
+        mask = (mask & (on_land if kind not in ("shelf", "shallows") else ~on_land)).astype(np.uint8) * 255
+        if kind == "urban":
+            mask |= (town & on_land).astype(np.uint8) * 255
+        ell = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (K(k), K(k)))
+        mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, ell)
+        mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, ell)
+        mask = ((cv2.GaussianBlur(mask, (0, 0), K(k) / 3) > 127) * 255).astype(np.uint8)
+        sh = polygons(mask, A(min_area), scale, 1.1 * f)
+        layers.append({"kind": kind, "shapes": sh})
+        print(kind, len(sh), "shapes", sum(len(x["points"]) for x in sh), "points")
+    # relief: soft light/shadow patches from the reference's hillshade, on green land only
+    green = np.isin(cls, [i for i, kk in enumerate(kinds) if kk in ("forest", "fields", "park")]) & on_land
+    green = cv2.erode(green.astype(np.uint8), np.ones((K(9), K(9)), np.uint8)) > 0
+    lum_s = cv2.GaussianBlur(cv2.medianBlur(lum, K(9)).astype(np.float32), (0, 0), 3 * f)
+    shade = lum_s - cv2.GaussianBlur(lum_s, (0, 0), 25 * f)
+    for kind, sel in (("light", shade > 6), ("shadow", shade < -6)):
+        mask = (sel & green).astype(np.uint8) * 255
+        mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, np.ones((K(5), K(5)), np.uint8))
+        sh = polygons(mask, A(250), scale, 1.6 * f)
+        layers.append({"kind": kind, "shapes": sh})
+        print(kind, len(sh), "shapes", sum(len(x["points"]) for x in sh), "points")
+    # city blocks: darker than the streets around them
+    bg = cv2.medianBlur(lum, K(21)).astype(int)
+    blocks = ((bg - lum.astype(int) > 5) & town & ~text & ~water).astype(np.uint8) * 255
+    blocks = cv2.morphologyEx(blocks, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (K(3), K(3))))
+    sh = [x for x in polygons(blocks, A(30), scale, 1.0 * f) if not x["hole"]]
+    layers.append({"kind": "blocks", "shapes": sh})
+    print("blocks", len(sh), "shapes", sum(len(x["points"]) for x in sh), "points")
+    (HERE / "terrain.json").write_text(json.dumps({"layers": layers, "roads": roads}, separators=(",", ":")),
+                                       encoding="utf-8")
+    print("terrain.json", (HERE / "terrain.json").stat().st_size, "bytes")
+
+
+if __name__ == "__main__":
+    main()

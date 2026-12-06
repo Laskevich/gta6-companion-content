@@ -276,6 +276,9 @@ HERO = {
     "secret-cars": {"art": "rockstar/Jason_and_Lucia_20.jpg", "focus": (0.5, 0.5),
                     "lines": {"en": ["8 SECRET CARS", "YOU CAN STEAL", "IN GTA 6"],
                               "ru": ["8 СЕКРЕТНЫХ МАШИН", "КОТОРЫЕ МОЖНО УГНАТЬ", "В GTA 6"]}, "hl": 1, "pin": 0},
+    "secret-cars-2": {"art": "rockstar/Vice_City_22.jpg", "focus": (0.4, 0.6),
+                      "lines": {"en": ["10 MORE SECRET CARS", "FREE TO TAKE", "IN GTA 6"],
+                                "ru": ["ЕЩЁ 10 СЕКРЕТНЫХ", "МАШИН БЕСПЛАТНО", "В GTA 6"]}, "hl": 1, "pin": 0},
     "presidents-bunker": {"art": "rockstar/Jason_Duval_16.jpg", "focus": (0.45, 0.5),
                           "lines": {"en": ["SECRET BUNKER", "FREE ARMORED CAR", "IN GTA 6"],
                                     "ru": ["СЕКРЕТНЫЙ БУНКЕР", "БЕСПЛАТНЫЙ БРОНЕВИК", "В GTA 6"]}, "hl": 1, "pin": 3},
@@ -431,6 +434,7 @@ HEAD_OVERRIDE = {
 # Compilations: one slide per guide (its first pin). name = item name shown as the slide title.
 _CAR = "items/cars/"
 _EGG = "items/eggs/"
+_CAR2 = "items/cars2/"
 COMPILATIONS = {
     "secret-cars": {
         "title": {"en": "8 secret cars in GTA 6", "ru": "8 секретных машин в GTA 6"},
@@ -443,6 +447,22 @@ COMPILATIONS = {
             ("nightlight-schafter", "Nightlight Schafter", (_CAR + "nightlight-schafter.png", (0.22, 0.66), 2.2)),
             ("purple-drank-emerus", "Purple Drank Emerus", (_CAR + "purple-drank-emerus.jpg", (0.46, 0.56), 2.2)),
             ("tsunami-zorrusso", "Tsunami Zorrusso", (_CAR + "tsunami-zorrusso.jpg", (0.6, 0.66), 1.8)),
+        ],
+    },
+    # Photos: GTA Boom guide shots (Pixel Elegy, Charger, Akane) and Dexerto wiki studio renders.
+    "secret-cars-2": {
+        "title": {"en": "10 more secret cars in GTA 6", "ru": "Ещё 10 секретных машин в GTA 6"},
+        "items": [
+            ("pixel-elegy-container", "Free Skyline: Pixel Elegy", (_CAR2 + "pixel-elegy.jpg", (0.33, 0.62), 2.0)),
+            ("dom-charger-grayson", "Dom Toretto's Charger", (_CAR2 + "dom-charger.jpg", (0.6, 0.55), 2.2)),
+            ("anime-akane-key-lento", "Anime car: Declasse Akane", (_CAR2 + "akane.jpg", (0.5, 0.58), 1.4)),
+            ("cuban-hermes", "Cuban Hermes", (_CAR2 + "cuban-hermes.png", (0.48, 0.55), 1.6)),
+            ("turbo-ruiner-key-lento", "Turbo Ruiner", (_CAR2 + "turbo-ruiner.png", (0.5, 0.55), 1.6)),
+            ("gravekeeper-walton", "Gravekeeper Walton", (_CAR2 + "gravekeeper-walton.png", (0.5, 0.48), 1.5)),
+            ("beer-monster-marshall", "Beer Monster Marshall", (_CAR2 + "beer-monster-marshall.png", (0.48, 0.52), 1.5)),
+            ("blue-drake-penumbra", "Blue Drake Penumbra", (_CAR2 + "blue-drake-penumbra.png", (0.5, 0.55), 1.6)),
+            ("rampant-stallion", "Rampant Stallion", (_CAR2 + "rampant-stallion.png", (0.5, 0.55), 1.6)),
+            ("darkling-dominator", "Darkling Dominator", (_CAR2 + "darkling-dominator.png", (0.48, 0.58), 1.6)),
         ],
     },
     # Photos: Dexerto Easter egg wiki; each matches our guide (itself checked against 2+ sources).
@@ -520,6 +540,8 @@ RU_NAME = {
     "red-hulk": "Кайл становится Красным Халком", "mushroom-trip": "Грибной трип",
     "final-flush": "Секретная миссия «Не смывай»", "tv-tower-easter-egg": "Пасхальные яйца на радиовышке",
     "simulation-garage": "NPC, который знает, что он в игре",
+    "pixel-elegy-container": "Бесплатный Skyline: Pixel Elegy", "dom-charger-grayson": "Charger Доминика Торетто",
+    "anime-akane-key-lento": "Аниме-машина Declasse Akane",
 }
 RU_NAME_BY = {"secret-codes": {
     "four-horsemen-room": "Код 7304 · Комната Четырёх всадников", "kalaga-firewatch-shed": "Код 69185 · Сарай у вышки",
@@ -582,7 +604,7 @@ def portal_guide(g, lang_list=("en", "ru")):
 
 EXPORT = pathlib.Path("C:/Users/Legion/Projects/gta6/Карусели")
 EXPORT_NAME = {"crowex-watches": "Crowex watches", "1010-murals": "1010 murals and Cheetah",
-               "secret-cars": "Secret cars", "movie-eggs": "Movie and game Easter eggs", "presidents-bunker": "Presidents bunker and armored car",
+               "secret-cars": "Secret cars", "secret-cars-2": "Secret cars 2", "movie-eggs": "Movie and game Easter eggs", "presidents-bunker": "Presidents bunker and armored car",
                "vice-city-portal": "Vice City portal", "paranormal": "UFOs ghosts and monsters",
                "weird-secrets": "Weirdest secrets", "secret-codes": "Secret codes"}
 TAGS = "#gta6 #gtavi #grandtheftauto6 #gta6secrets #gta6map #gta6easteregg #vicecity #leonida #gaming"

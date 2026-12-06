@@ -35,11 +35,13 @@ TEXT = {
     "en": {"cover_kicker": "ALL LOCATIONS", "swipe": "SWIPE  →", "app": "Cheat Codes and Map for GTA 6",
            "store": "Free on the App Store", "cta1": "Every secret", "cta2": "on one map",
            "cta_body": "{n} guides with map pins, step by step.\nNew secrets every day.",
-           "search": "Search the App Store:", "query": "GTA 6 cheats map"},
+           "search": "Search the App Store:", "query": "GTA 6 cheats map",
+           "share": "Save this & send it to your GTA squad"},
     "ru": {"cover_kicker": "ВСЕ МЕСТА", "swipe": "ЛИСТАЙ  →", "app": "Читы, коды и карта для GTA 6",
            "store": "Бесплатно в App Store", "cta1": "Все секреты", "cta2": "на одной карте",
            "cta_body": "{n} гайдов с точками на карте и пошагово.\nНовые секреты каждый день.",
-           "search": "Ищи в App Store:", "query": "читы гта 6"},
+           "search": "Ищи в App Store:", "query": "читы гта 6",
+           "share": "Сохрани и скинь своей банде в GTA"},
 }
 
 
@@ -703,16 +705,22 @@ def slide_cta(base, guides_total, t, icon):
     for ln in t["cta_body"].format(n=guides_total).split("\n"):
         d.text((W // 2, y), ln, font=bf, fill=(235, 225, 245), anchor="ma")
         y += 48
-    d.text((W // 2, 1075), t["search"], font=font("segoeui.ttf", 30), fill=(200, 185, 220), anchor="ma")
+    sf = font("segoeuib.ttf", 34)                      # share CTA, finger points at the search box
+    ef = ImageFont.truetype("C:/Windows/Fonts/seguiemj.ttf", 34)
+    lead = t["share"] + " "
+    sx = W // 2 - (d.textlength(lead, font=sf) + d.textlength("\U0001F447", font=ef)) / 2
+    d.text((sx, 1072), lead, font=sf, fill=PINK, anchor="ls")
+    d.text((sx + d.textlength(lead, font=sf), 1074), "\U0001F447", font=ef, embedded_color=True, anchor="ls")
+    d.text((W // 2, 1105), t["search"], font=font("segoeui.ttf", 30), fill=(200, 185, 220), anchor="ma")
     qf = font("seguibl.ttf", 44)
     qw = d.textlength(t["query"], font=qf)
-    box = (W // 2 - qw / 2 - 70, 1120, W // 2 + qw / 2 + 40, 1200)
+    box = (W // 2 - qw / 2 - 70, 1150, W // 2 + qw / 2 + 40, 1230)
     d.rounded_rectangle(box, radius=40, fill=(255, 255, 255))
-    gx, gy = box[0] + 42, 1160
+    gx, gy = box[0] + 42, 1190
     d.ellipse((gx - 14, gy - 14, gx + 10, gy + 10), outline=(120, 120, 130), width=5)
     d.line((gx + 7, gy + 7, gx + 20, gy + 20), fill=(120, 120, 130), width=6)
-    d.text((box[0] + 80, 1160), t["query"], font=qf, fill=(30, 20, 40), anchor="lm")
-    d.text((W // 2, 1250), t["app"], font=font("segoeuib.ttf", 30), fill=(255, 255, 255), anchor="ma")
+    d.text((box[0] + 80, 1190), t["query"], font=qf, fill=(30, 20, 40), anchor="lm")
+    d.text((W // 2, 1272), t["app"], font=font("segoeuib.ttf", 30), fill=(255, 255, 255), anchor="ma")
     return slide
 
 
@@ -751,9 +759,11 @@ def main():
             shutil.copy2(f, dst / f.name)
         title = guide["title"][lang]
         cap = (f"{title}\n\n" + ("All locations on the map, step by step. Save this post!\n\n"
+               "Send this to your GTA squad \U0001F447\n\n"
                "Every GTA 6 secret on one map: get the free app \"" + t["app"] + "\" on the App Store.\n\n"
                if lang == "en" else
                "Все места на карте и пошагово. Сохрани пост!\n\n"
+               "Скинь своей банде в GTA \U0001F447\n\n"
                "Все секреты GTA 6 на одной карте: бесплатное приложение \"" + t["app"] + "\" в App Store.\n\n") + TAGS
                + ("" if lang == "en" else " #гта6 #гта6секреты #гта6пасхалки #читыгта6"))
         (dst / "caption.txt").write_text(cap, encoding="utf-8")

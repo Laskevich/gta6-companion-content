@@ -284,6 +284,9 @@ HERO = {
     "weird-secrets": {"art": "items/weird/crab.jpg", "focus": (0.4, 0.5),
                       "lines": {"en": ["7 WEIRDEST SECRETS", "YOU PROBABLY MISSED", "IN GTA 6"],
                                 "ru": ["7 САМЫХ СТРАННЫХ СЕКРЕТОВ", "КОТОРЫЕ ТЫ ПРОПУСТИЛ", "В GTA 6"]}, "hl": 1, "pin": 0},
+    "secret-codes": {"art": "items/codes/cabin-keypad.jpg", "focus": (0.63, 0.4),
+                     "lines": {"en": ["8 SECRET CODES", "THAT OPEN HIDDEN LOOT", "IN GTA 6"],
+                               "ru": ["8 СЕКРЕТНЫХ КОДОВ", "ОТ ТАЙНИКОВ С ДОБЫЧЕЙ", "В GTA 6"]}, "hl": 1, "pin": 0},
     "1010-murals": {"art": "rockstar/Vice_City_24.jpg", "focus": (0.36, 0.5),
                     "lines": {"en": ["5 SECRET MURALS", "FREE CHEETAH", "IN GTA 6"],
                               "ru": ["5 СЕКРЕТНЫХ МУРАЛОВ", "БЕСПЛАТНЫЙ CHEETAH", "В GTA 6"]}, "hl": 1, "pin": 5},
@@ -479,6 +482,20 @@ COMPILATIONS = {
             ("simulation-garage", "The NPC who knows it's a game", ("items/weird/npc.jpg", (0.4, 0.45), 1.3)),
         ],
     },
+# Codes: Beebom (cabin keypad 7304), Gfinity (Stone Hills logbook), GTA Boom (pink Growler); rest reused.
+    "secret-codes": {
+        "title": {"en": "8 secret codes in GTA 6", "ru": "8 секретных кодов в GTA 6"},
+        "items": [
+            ("four-horsemen-room", "Code 7304 · Four Horsemen room", ("items/codes/cabin-keypad.jpg", (0.55, 0.4), 1.4), None, [5, 6]),
+            ("kalaga-firewatch-shed", "Code 69185 · Firewatch shed", ("items/codes/gliding.webp", (0.55, 0.5), 1.5), None, [2, 3, 4]),
+            ("marbelle-hotel", "Code 955214 · Silent Hill safe", ("items/eggs/marbelle.jpg", (0.5, 0.4), 1.2), None, [3, 4]),
+            ("crab-lab", "Codes 0072 & 0212 · Crab lab", ("items/weird/crab.jpg", (0.35, 0.4), 1.3), None, [1, 2, 3]),
+            ("pink-growler-garage", "Code 92665 · Pink Growler garage", ("items/codes/growler.jpg", (0.45, 0.62), 1.5), -1, [1, 2]),
+            ("infernus-police-garage", "Code 5270 · Police garage", (_CAR + "infernus-96.png", (0.48, 0.62), 2.0), None, [1, 2]),
+            ("purple-drank-emerus", "Code 5800 · Storage yard safe", (_CAR + "purple-drank-emerus.jpg", (0.46, 0.56), 2.2), None, [5, 3]),
+            ("final-flush", "Code 00-00-02 · No Flushers", ("items/weird/flush.jpg", (0.35, 0.5), 1.4), 0, [1]),
+        ],
+    },
 }
 
 
@@ -487,13 +504,15 @@ def compilation_guide(cid, guides, lang_list=("en", "ru")):
     by = {g["id"]: g for g in guides}
     steps = {L: [] for L in lang_list}
     pins, items = [], []
-    for n, (gid, name, photo, *pin) in enumerate(c["items"], 1):   # optional 4th field: pin index
+    for n, (gid, name, photo, *extra) in enumerate(c["items"], 1):  # optional: pin index, step indexes
         g = by[gid]
-        p = dict(g["map"][pin[0] if pin else -1]); p["n"] = str(n)
+        pin = extra[0] if extra and extra[0] is not None else -1
+        sel = extra[1] if len(extra) > 1 else [0]
+        p = dict(g["map"][pin]); p["n"] = str(n)
         pins.append(p); items.append(photo)
         for L in lang_list:
             loc = g["location"][L].rstrip(".")
-            first = g["steps"][L][0]
+            first = " ".join(g["steps"][L][i] for i in sel)
             txt = re.sub(r" \((see|см\.) [^)]*\)", "", f"{name}: {loc}. {first}")
             txt = re.sub(r"\b(St|Mt|Dr)\. ", r"\1. ", txt)   # keep "St. Lucia" in one sentence
             steps[L].append(txt)
@@ -535,7 +554,7 @@ EXPORT = pathlib.Path("C:/Users/Legion/Projects/gta6/Карусели")
 EXPORT_NAME = {"crowex-watches": "Crowex watches", "1010-murals": "1010 murals and Cheetah",
                "secret-cars": "Secret cars", "movie-eggs": "Movie and game Easter eggs", "presidents-bunker": "Presidents bunker and armored car",
                "vice-city-portal": "Vice City portal", "paranormal": "UFOs ghosts and monsters",
-               "weird-secrets": "Weirdest secrets"}
+               "weird-secrets": "Weirdest secrets", "secret-codes": "Secret codes"}
 TAGS = "#gta6 #gtavi #grandtheftauto6 #gta6secrets #gta6map #gta6easteregg #vicecity #leonida #gaming"
 
 
@@ -615,12 +634,18 @@ def slide_pin(base, guide, pins, idx, t, icon, lang):
     for ln in wl[:4]:
         d.text((100, ty), ln, font=wf, fill=(255, 255, 255))
         ty += 46
-    hf = font("segoeui.ttf", 29)
-    for ln in wrap(d, how, hf, W - 160):
-        if ty + 44 > 1205:
+    for size, lh in ((29, 38), (26, 34)):                # shrink once before dropping text
+        hf = font("segoeui.ttf", size)
+        room = max(0, int((1205 - 44 - ty) // lh) + 1)  # detail lines that fit above the footer
+        hl = wrap(d, how, hf, W - 160)
+        if len(hl) <= room:
             break
+    while len(hl) > room and ". " in how:                # drop whole sentences, never cut mid-sentence
+        how = how.rsplit(". ", 1)[0] + "."
+        hl = wrap(d, how, hf, W - 160)
+    for ln in hl[:room]:
         d.text((100, ty + 6), ln, font=hf, fill=(214, 200, 232))
-        ty += 38
+        ty += lh
     footer(slide, t, icon)
     return slide
 

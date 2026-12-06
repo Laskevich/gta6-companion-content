@@ -55,10 +55,9 @@ GAME = {
 PALETTE = NEON
 
 
-def main():
+def render(out_w=1400, style="neon", draw_pins=True, save=True, label_scale=1.0):
+    """Draws the map; returns the image. draw_pins=False gives a clean base (promo slides)."""
     global PALETTE
-    out_w = int(sys.argv[1]) if len(sys.argv) > 1 else 1400
-    style = sys.argv[2] if len(sys.argv) > 2 else "neon"
     PALETTE = GAME if style == "game" else NEON
     m = json.loads((HERE.parent / "content" / "map.json").read_text(encoding="utf-8"))
     ss = 2
@@ -129,11 +128,12 @@ def main():
     im = Image.composite(Image.new("RGB", (W, H), PALETTE["coast"]), im, edge.filter(ImageFilter.MaxFilter(3)))
 
     d = ImageDraw.Draw(im)
+    fs = ss * out_w / 1000 * label_scale
     try:
-        big = ImageFont.truetype("arialbd.ttf", int(15 * ss * out_w / 1000))
-        mid = ImageFont.truetype("arialbd.ttf", int(12 * ss * out_w / 1000))
-        small = ImageFont.truetype("arial.ttf", int(9 * ss * out_w / 1000))
-        water = ImageFont.truetype("georgiai.ttf", int(12 * ss * out_w / 1000))
+        big = ImageFont.truetype("arialbd.ttf", int(15 * fs))
+        mid = ImageFont.truetype("arialbd.ttf", int(12 * fs))
+        small = ImageFont.truetype("arial.ttf", int(9 * fs))
+        water = ImageFont.truetype("georgiai.ttf", int(12 * fs))
     except OSError:
         big = mid = small = water = ImageFont.load_default()
     styles = {"county": (big, (190, 200, 215)), "city": (mid, (255, 255, 255)),
@@ -144,7 +144,7 @@ def main():
     pin_r = 6 * ss * out_w / 1000
     spots = []
     pins_file = HERE / "pins.json"
-    if pins_file.exists():
+    if draw_pins and pins_file.exists():
         seen = set()
         for pin in json.loads(pins_file.read_text(encoding="utf-8")):
             if pin["guide"] not in seen:
@@ -161,8 +161,8 @@ def main():
         for lab in (l for l in m["labels"] if l["kind"] == kind):
             x, y = lab["x"] * k, lab["y"] * k
             if kind == "route":
-                w = (len(lab["name"]) * 6 + 8) * ss * out_w / 1000
-                h = 11 * ss * out_w / 1000
+                w = (len(lab["name"]) * 6 + 8) * fs
+                h = 11 * fs
                 box = (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
                 if hits(box, taken):
                     continue
@@ -185,13 +185,19 @@ def main():
                     continue
                 taken.append(box)
                 d.text((x + dx, y + dy), text, font=font, fill=colour, anchor="mm",
-                       stroke_width=int(2 * ss), stroke_fill=(8, 14, 22))
+                       stroke_width=max(1, int(2 * ss * label_scale ** 0.5)), stroke_fill=(8, 14, 22))
                 break
     for x, y in spots:
         d.ellipse((x - pin_r, y - pin_r, x + pin_r, y + pin_r), fill=PALETTE["pin"], outline=(255, 255, 255), width=ss * 2)
     im = im.resize((W // ss, H // ss), Image.LANCZOS)
-    im.save(HERE / ("preview.png" if style == "neon" else f"preview-{style}.png"))
-    print("preview.png", im.size)
+    if save:
+        im.save(HERE / ("preview.png" if style == "neon" else f"preview-{style}.png"))
+        print("preview.png", im.size)
+    return im
+
+
+def main():
+    render(int(sys.argv[1]) if len(sys.argv) > 1 else 1400, sys.argv[2] if len(sys.argv) > 2 else "neon")
 
 
 if __name__ == "__main__":

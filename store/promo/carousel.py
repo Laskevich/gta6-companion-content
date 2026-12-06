@@ -214,7 +214,12 @@ def header(slide, kicker, title, counter=None):
     m = re.match(r"(.+?)\s*\(([^)]+)\)\s*$", title)
     if m:
         title, chip = m.group(1), m.group(2)
-    kf = font("seguibl.ttf", 26)
+    cw0 = d.textlength(counter, font=font("pricedown", 84)) + 30 if counter else 0
+    ks = 26
+    kf = font("seguibl.ttf", ks)
+    while d.textlength(kicker, font=kf) > W - 152 - cw0 and ks > 16:   # keep the chip clear of the counter
+        ks -= 1
+        kf = font("seguibl.ttf", ks)
     kw = d.textlength(kicker, font=kf)
     d.rounded_rectangle((56, 56, 56 + kw + 40, 102), radius=23, fill=PINK)
     d.text((76, 79), kicker, font=kf, fill=(255, 255, 255), anchor="lm")
@@ -498,6 +503,28 @@ COMPILATIONS = {
     },
 }
 
+# Russian item names for compilations (car names stay as in the game).
+RU_NAME = {
+    "killer-clown-elevator": "Пеннивайз в лифте", "dexter-apartment": "Квартира Декстера",
+    "marbelle-hotel": "Отель Marbelle из Silent Hill", "scarface-motel": "«Маленький друг» Тони Монтаны",
+    "christine-car": "Кристина, машина-убийца", "fast-furious-car": "Eclipse Пола Уокера",
+    "dom-vamos": "Маслкар Доминика Торетто", "arthur-morgan-hat": "Шляпа Артура Моргана",
+    "mario-luigi-hats": "Кепки Марио и Луиджи", "ninja-turtles": "Черепашки-ниндзя",
+    "ufo-encounter": "Похищение НЛО", "alien-rescue": "Спаси пришельца",
+    "ufo-house": "Дом охотника за НЛО", "skunk-ape-kirk": "Скунсовая обезьяна, бигфут Леониды",
+    "ghost-ship": "Призраки маяка и корабль-призрак", "la-llorona": "Ла Йорона, плачущий призрак",
+    "satan-hell": "Ночная поездка в ад", "hyde-island-hunt": "Охота на острове Hyde",
+    "crab-lab": "Лаборатория гигантского краба", "cool-dog": "Cool Dog на гидроцикле",
+    "red-hulk": "Кайл становится Красным Халком", "mushroom-trip": "Грибной трип",
+    "final-flush": "Секретная миссия «Не смывай»", "tv-tower-easter-egg": "Пасхальные яйца на радиовышке",
+    "simulation-garage": "NPC, который знает, что он в игре",
+}
+RU_NAME_BY = {"secret-codes": {
+    "four-horsemen-room": "Код 7304 · Комната Четырёх всадников", "kalaga-firewatch-shed": "Код 69185 · Сарай у вышки",
+    "marbelle-hotel": "Код 955214 · Сейф Silent Hill", "crab-lab": "Коды 0072 и 0212 · Лаборатория краба",
+    "pink-growler-garage": "Код 92665 · Гараж розового Growler", "infernus-police-garage": "Код 5270 · Полицейский гараж",
+    "purple-drank-emerus": "Код 5800 · Сейф на складе", "final-flush": "Код 00-00-02 · Общество «Не смывай»"}}
+
 
 def compilation_guide(cid, guides, lang_list=("en", "ru")):
     c = COMPILATIONS[cid]
@@ -513,7 +540,8 @@ def compilation_guide(cid, guides, lang_list=("en", "ru")):
         for L in lang_list:
             loc = g["location"][L].rstrip(".")
             first = " ".join(g["steps"][L][i] for i in sel)
-            txt = re.sub(r" \((see|см\.) [^)]*\)", "", f"{name}: {loc}. {first}")
+            nm = name if L == "en" else RU_NAME_BY.get(cid, {}).get(gid) or RU_NAME.get(gid, name)
+            txt = re.sub(r" \((see|см\.) [^)]*\)", "", f"{nm}: {loc}. {first}")
             txt = re.sub(r"\b(St|Mt|Dr)\. ", r"\1. ", txt)   # keep "St. Lucia" in one sentence
             steps[L].append(txt)
     ITEMS[cid] = items
@@ -726,7 +754,8 @@ def main():
                "Every GTA 6 secret on one map: get the free app \"" + t["app"] + "\" on the App Store.\n\n"
                if lang == "en" else
                "Все места на карте и пошагово. Сохрани пост!\n\n"
-               "Все секреты GTA 6 на одной карте: бесплатное приложение \"" + t["app"] + "\" в App Store.\n\n") + TAGS)
+               "Все секреты GTA 6 на одной карте: бесплатное приложение \"" + t["app"] + "\" в App Store.\n\n") + TAGS
+               + ("" if lang == "en" else " #гта6 #гта6секреты #гта6пасхалки #читыгта6"))
         (dst / "caption.txt").write_text(cap, encoding="utf-8")
         print("exported", dst)
 

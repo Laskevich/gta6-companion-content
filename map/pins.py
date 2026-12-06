@@ -93,6 +93,15 @@ PINS = {
     ],
     "tsunami-zorrusso": [dict(x=676, y=940, r=10, mu=True)],
     "pixel-elegy-container": [dict(x=256, y=764, r=5, mu=True)],
+    "dom-charger-grayson": [dict(x=377, y=279, r=7, mu=True)],
+    "cuban-hermes": [dict(x=226, y=400, r=10, mu=True)],
+    "anime-akane-key-lento": [dict(x=586, y=1148, r=12, mu=True)],
+    "turbo-ruiner-key-lento": [dict(x=578, y=1174, r=14, mu=True)],
+    "gravekeeper-walton": [dict(x=369, y=276, r=10, mu=True)],
+    "beer-monster-marshall": [dict(x=478, y=424, r=6, mu=True)],
+    "blue-drake-penumbra": [dict(x=537, y=412, r=8, mu=True)],
+    "rampant-stallion": [dict(x=752, y=450, r=16, mu=True)],
+    "darkling-dominator": [dict(x=290, y=600, r=9, mu=True)],
 }
 
 

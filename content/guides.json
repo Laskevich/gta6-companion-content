@@ -8195,26 +8195,26 @@
       "kind": "secret",
       "mode": "story",
       "title": {
-        "en": "The President's bunkers and a free tank",
-        "es": "Los búnkeres del presidente y un tanque gratis",
-        "pt-BR": "Os bunkers do presidente e um tanque de graça",
-        "de": "Die Bunker des Präsidenten und ein Gratis-Panzer",
-        "it": "I bunker del presidente e un carro armato gratis",
-        "fr": "Les bunkers du président et un tank gratuit",
-        "ru": "Бункеры президента и бесплатный танк",
-        "ja": "大統領のバンカーと無料の戦車",
-        "ko": "대통령의 벙커와 무료 탱크"
+        "en": "The President's bunkers and a free armored car",
+        "es": "Los búnkeres del presidente y un blindado gratis",
+        "pt-BR": "Os bunkers do presidente e um blindado de graça",
+        "de": "Die Bunker des Präsidenten und ein Gratis-Panzerwagen",
+        "it": "I bunker del presidente e un mezzo blindato gratis",
+        "fr": "Les bunkers du président et un blindé gratuit",
+        "ru": "Бункеры президента и бесплатный броневик",
+        "ja": "大統領のバンカーと無料の装甲車",
+        "ko": "대통령의 벙커와 무료 장갑차"
       },
       "summary": {
-        "en": "A veteran's tip starts a code-cracking hunt through two hidden bunkers left by President Russo. At the end: a tank to keep, a unique rifle and Russo's own pistol.",
-        "es": "El dato de un veterano inicia una búsqueda de códigos por dos búnkeres ocultos del presidente Russo. Al final: un tanque para ti, un rifle único y la pistola del propio Russo.",
-        "pt-BR": "A dica de um veterano começa uma caçada de códigos por dois bunkers escondidos do presidente Russo. No fim: um tanque para você, um fuzil único e a pistola do próprio Russo.",
-        "de": "Der Tipp eines Veteranen startet eine Code-Jagd durch zwei versteckte Bunker von Präsident Russo. Am Ende: ein Panzer zum Behalten, ein einzigartiges Gewehr und Russos eigene Pistole.",
-        "it": "La soffiata di un veterano avvia una caccia ai codici in due bunker nascosti del presidente Russo. Alla fine: un carro armato tuo, un fucile unico e la pistola di Russo.",
-        "fr": "Le tuyau d'un vétéran lance une chasse aux codes dans deux bunkers cachés du président Russo. À la clé : un tank à garder, un fusil unique et le pistolet de Russo.",
-        "ru": "Подсказка ветерана запускает охоту за кодами через два скрытых бункера президента Руссо. В конце — танк в личное пользование, уникальная винтовка и пистолет самого Руссо.",
-        "ja": "退役軍人のヒントから、ラッソ大統領の隠しバンカー2つを巡る暗号解読が始まります。報酬は戦車、ユニークなライフル、ラッソ本人のピストル。",
-        "ko": "참전용사의 제보로 러소 대통령의 숨겨진 벙커 두 곳을 도는 코드 풀이가 시작돼요. 보상은 탱크, 유니크 소총, 러소의 권총."
+        "en": "A veteran's tip starts a code-cracking hunt through two hidden bunkers left by President Russo. At the end: a 1940s armored car with a cannon (the \"bunker tank\"), a unique rifle and Russo's own pistol.",
+        "es": "El dato de un veterano inicia una búsqueda de códigos por dos búnkeres ocultos del presidente Russo. Al final: un blindado de los años 40 con cañón, un rifle único y la pistola del propio Russo.",
+        "pt-BR": "A dica de um veterano começa uma caçada de códigos por dois bunkers escondidos do presidente Russo. No fim: um blindado dos anos 40 com canhão, um fuzil único e a pistola do próprio Russo.",
+        "de": "Der Tipp eines Veteranen startet eine Code-Jagd durch zwei versteckte Bunker von Präsident Russo. Am Ende: ein Panzerwagen aus den 40ern mit Kanone zum Behalten, ein einzigartiges Gewehr und Russos eigene Pistole.",
+        "it": "La soffiata di un veterano avvia una caccia ai codici in due bunker nascosti del presidente Russo. Alla fine: un mezzo blindato degli anni 40 con cannone tutto tuo, un fucile unico e la pistola di Russo.",
+        "fr": "Le tuyau d'un vétéran lance une chasse aux codes dans deux bunkers cachés du président Russo. À la clé : un blindé des années 40 avec canon à garder, un fusil unique et le pistolet de Russo.",
+        "ru": "Подсказка ветерана запускает охоту за кодами через два скрытых бункера президента Руссо. В конце — броневик 40-х с пушкой в личное пользование, уникальная винтовка и пистолет самого Руссо.",
+        "ja": "退役軍人のヒントから、ラッソ大統領の隠しバンカー2つを巡る暗号解読が始まります。報酬は砲塔付きの1940年代の装甲車、ユニークなライフル、ラッソ本人のピストル。",
+        "ko": "참전용사의 제보로 러소 대통령의 숨겨진 벙커 두 곳을 도는 코드 풀이가 시작돼요. 보상은 포탑 달린 1940년대 장갑차, 유니크 소총, 러소의 권총."
       },
       "location": {
         "en": "Friends of Freedom memorial (Downtown Vice City) → apartment on NW 4th Ave, Little Cuba → Sharktooth Island north of Waning Sands → hidden hatch at Big Pine, North Mariana County.",
@@ -8228,15 +8228,15 @@
         "ko": "Friends of Freedom 기념비(Vice City Downtown) → Little Cuba NW 4th Ave 아파트 → Waning Sands 북쪽 Sharktooth Island → North Mariana County Big Pine의 숨겨진 해치."
       },
       "reward": {
-        "en": "Hauners Ridgway tank, Cold War 556 rifle and Russo's unique pistol",
-        "es": "Tanque Hauners Ridgway, rifle Cold War 556 y la pistola única de Russo",
-        "pt-BR": "Tanque Hauners Ridgway, fuzil Cold War 556 e a pistola única de Russo",
-        "de": "Panzer Hauners Ridgway, Gewehr Cold War 556 und Russos einzigartige Pistole",
-        "it": "Carro armato Hauners Ridgway, fucile Cold War 556 e la pistola unica di Russo",
-        "fr": "Tank Hauners Ridgway, fusil Cold War 556 et le pistolet unique de Russo",
-        "ru": "Танк Hauners Ridgway, винтовка Cold War 556 и уникальный пистолет Руссо",
-        "ja": "戦車Hauners Ridgway、ライフルCold War 556、ラッソのユニークピストル",
-        "ko": "Hauners Ridgway 탱크, Cold War 556 소총, 러소의 유니크 권총"
+        "en": "Hauners Ridgway armored car, Cold War 556 rifle and Russo's unique pistol",
+        "es": "Blindado Hauners Ridgway, rifle Cold War 556 y la pistola única de Russo",
+        "pt-BR": "Blindado Hauners Ridgway, fuzil Cold War 556 e a pistola única de Russo",
+        "de": "Panzerwagen Hauners Ridgway, Gewehr Cold War 556 und Russos einzigartige Pistole",
+        "it": "Mezzo blindato Hauners Ridgway, fucile Cold War 556 e la pistola unica di Russo",
+        "fr": "Blindé Hauners Ridgway, fusil Cold War 556 et le pistolet unique de Russo",
+        "ru": "Броневик Hauners Ridgway, винтовка Cold War 556 и уникальный пистолет Руссо",
+        "ja": "装甲車Hauners Ridgway、ライフルCold War 556、ラッソのユニークピストル",
+        "ko": "Hauners Ridgway 장갑차, Cold War 556 소총, 러소의 유니크 권총"
       },
       "steps": {
         "en": [
@@ -8247,7 +8247,7 @@
           "A classified document gives Protocol #2 as 2341: reorder 5297 that way to get the safe code 2975. Inside: Russo's unique pistol and a photo of the next bunker marked \"OBSESS\".",
           "Drive to Big Pine and find the large locked bunker near the highway south of the Ammu-Nation. The hatch is hidden in the grass behind it, with its keypad on a tree.",
           "Enter 085355 (OBSESS written in numbers) and climb down into the IAA site. Restore the power with the switch on the far left.",
-          "Use the console in the control room to open the hangar door. Take the Hauners Ridgway tank and the Cold War 556 rifle from the hangar corner."
+          "Use the console in the control room to open the hangar door. Take the Hauners Ridgway armored car and the Cold War 556 rifle from the hangar corner."
         ],
         "es": [
           "En el memorial Friends of Freedom de Catalan Blvd, en Downtown, habla con el veterano Jose Bermudez. Te da una dirección.",
@@ -8257,7 +8257,7 @@
           "Un documento clasificado dice que el Protocolo #2 es 2341: reordena 5297 así y obtienes el código de la caja fuerte, 2975. Dentro: la pistola única de Russo y una foto del siguiente búnker marcada \"OBSESS\".",
           "Ve a Big Pine y busca el gran búnker cerrado cerca de la autopista, al sur de la Ammu-Nation. La escotilla está oculta en el pasto detrás, con el teclado en un árbol.",
           "Pon 085355 (OBSESS en números) y baja al sitio de la IAA. Restablece la corriente con el interruptor del extremo izquierdo.",
-          "Usa la consola de la sala de control para abrir la puerta del hangar. Llévate el tanque Hauners Ridgway y el rifle Cold War 556 de la esquina del hangar."
+          "Usa la consola de la sala de control para abrir la puerta del hangar. Llévate el blindado Hauners Ridgway y el rifle Cold War 556 de la esquina del hangar."
         ],
         "pt-BR": [
           "No memorial Friends of Freedom na Catalan Blvd, em Downtown, fale com o veterano Jose Bermudez. Ele passa um endereço.",
@@ -8267,7 +8267,7 @@
           "Um documento confidencial diz que o Protocolo #2 é 2341: reordene 5297 assim e terá o código do cofre, 2975. Dentro: a pistola única de Russo e uma foto do próximo bunker marcada \"OBSESS\".",
           "Vá a Big Pine e encontre o grande bunker trancado perto da rodovia, ao sul da Ammu-Nation. A escotilha fica escondida no mato atrás dele, com o teclado numa árvore.",
           "Digite 085355 (OBSESS em números) e desça até a base da IAA. Religue a energia na chave do extremo esquerdo.",
-          "Use o console da sala de controle para abrir a porta do hangar. Pegue o tanque Hauners Ridgway e o fuzil Cold War 556 no canto do hangar."
+          "Use o console da sala de controle para abrir a porta do hangar. Pegue o blindado Hauners Ridgway e o fuzil Cold War 556 no canto do hangar."
         ],
         "de": [
           "Sprich am Friends of Freedom Memorial am Catalan Blvd in Downtown mit dem Veteranen Jose Bermudez. Er gibt dir eine Adresse.",
@@ -8277,7 +8277,7 @@
           "Ein Geheimdokument nennt Protokoll #2 als 2341: Ordne 5297 so um und du hast den Safecode 2975. Darin: Russos einzigartige Pistole und ein Foto des nächsten Bunkers mit \"OBSESS\".",
           "Fahr nach Big Pine zum großen verschlossenen Bunker nahe dem Highway südlich vom Ammu-Nation. Die Luke liegt versteckt im Gras dahinter, ihr Tastenfeld hängt an einem Baum.",
           "Gib 085355 ein (OBSESS als Zahlen) und steig in die IAA-Anlage hinab. Schalte mit dem Schalter ganz links den Strom ein.",
-          "Öffne mit der Konsole im Kontrollraum das Hangartor. Nimm den Panzer Hauners Ridgway und das Gewehr Cold War 556 aus der Hangarecke mit."
+          "Öffne mit der Konsole im Kontrollraum das Hangartor. Nimm den Panzerwagen Hauners Ridgway und das Gewehr Cold War 556 aus der Hangarecke mit."
         ],
         "it": [
           "Al memoriale Friends of Freedom su Catalan Blvd, a Downtown, parla con il veterano Jose Bermudez. Ti dà un indirizzo.",
@@ -8287,7 +8287,7 @@
           "Un documento riservato indica il Protocollo #2 come 2341: riordina 5297 così e ottieni il codice della cassaforte, 2975. Dentro: la pistola unica di Russo e una foto del bunker successivo con scritto \"OBSESS\".",
           "Vai a Big Pine e trova il grande bunker chiuso vicino all'autostrada, a sud dell'Ammu-Nation. La botola è nascosta nell'erba dietro, con il tastierino su un albero.",
           "Inserisci 085355 (OBSESS in numeri) e scendi nel sito della IAA. Ripristina la corrente con l'interruttore all'estrema sinistra.",
-          "Usa la console della sala controllo per aprire la porta dell'hangar. Prendi il carro armato Hauners Ridgway e il fucile Cold War 556 nell'angolo dell'hangar."
+          "Usa la console della sala controllo per aprire la porta dell'hangar. Prendi il mezzo blindato Hauners Ridgway e il fucile Cold War 556 nell'angolo dell'hangar."
         ],
         "fr": [
           "Au mémorial Friends of Freedom sur Catalan Blvd, à Downtown, parlez au vétéran Jose Bermudez. Il vous donne une adresse.",
@@ -8297,7 +8297,7 @@
           "Un document classifié indique que le Protocole n° 2 est 2341 : réordonnez 5297 ainsi pour obtenir le code du coffre, 2975. Dedans : le pistolet unique de Russo et une photo du bunker suivant marquée \"OBSESS\".",
           "Rendez-vous à Big Pine, au grand bunker verrouillé près de l'autoroute au sud de l'Ammu-Nation. La trappe est cachée dans l'herbe derrière, avec son clavier sur un arbre.",
           "Tapez 085355 (OBSESS en chiffres) et descendez dans le site de l'IAA. Rétablissez le courant avec l'interrupteur tout à gauche.",
-          "Ouvrez la porte du hangar depuis la console de la salle de contrôle. Prenez le tank Hauners Ridgway et le fusil Cold War 556 dans le coin du hangar."
+          "Ouvrez la porte du hangar depuis la console de la salle de contrôle. Prenez le blindé Hauners Ridgway et le fusil Cold War 556 dans le coin du hangar."
         ],
         "ru": [
           "У мемориала Friends of Freedom на Catalan Blvd в Downtown поговори с ветераном Хосе Бермудесом. Он даст адрес.",
@@ -8307,7 +8307,7 @@
           "Секретный документ говорит, что Протокол №2 — это 2341: переставь цифры 5297 в этом порядке и получишь код сейфа 2975. Внутри — уникальный пистолет Руссо и фото следующего бункера с надписью «OBSESS».",
           "Езжай в Big Pine к большому запертому бункеру у шоссе южнее Ammu-Nation. Люк спрятан в траве за ним, кодовая панель — на дереве.",
           "Введи 085355 («OBSESS» цифрами) и спустись на объект IAA. Включи питание рубильником в дальнем левом углу.",
-          "Открой ворота ангара с пульта в диспетчерской. Забирай танк Hauners Ridgway и винтовку Cold War 556 из угла ангара."
+          "Открой ворота ангара с пульта в диспетчерской. Забирай броневик Hauners Ridgway и винтовку Cold War 556 из угла ангара."
         ],
         "ja": [
           "DowntownのCatalan BlvdにあるFriends of Freedom記念碑で、退役軍人Jose Bermudezと話すと住所を教えてくれます。",
@@ -8317,7 +8317,7 @@
           "機密文書によるとプロトコル#2は2341。5297をその順に並べ替えると金庫のコード2975に。中にはラッソのユニークピストルと、「OBSESS」と書かれた次のバンカーの写真。",
           "Big Pineへ行き、Ammu-Nationの南、高速道路近くの大きな施錠されたバンカーを探します。ハッチは裏の草むらに隠れていて、キーパッドは木にあります。",
           "085355（OBSESSを数字にしたもの）を入力し、IAA施設へ降ります。一番左のスイッチで電源を復旧。",
-          "管制室のコンソールで格納庫の扉を開け、戦車Hauners Ridgwayと、格納庫の隅のライフルCold War 556を入手。"
+          "管制室のコンソールで格納庫の扉を開け、装甲車Hauners Ridgwayと、格納庫の隅のライフルCold War 556を入手。"
         ],
         "ko": [
           "Downtown Catalan Blvd의 Friends of Freedom 기념비에서 참전용사 Jose Bermudez와 대화하면 주소를 알려줘요.",
@@ -8327,7 +8327,7 @@
           "기밀 문서에 프로토콜 #2는 2341이에요. 5297을 그 순서로 바꾸면 금고 코드 2975. 안에는 러소의 유니크 권총과 \"OBSESS\"라고 적힌 다음 벙커 사진이 있어요.",
           "Big Pine으로 가서 Ammu-Nation 남쪽 고속도로 근처의 큰 잠긴 벙커를 찾으세요. 해치는 뒤쪽 풀숲에 숨어 있고 키패드는 나무에 있어요.",
           "085355(OBSESS를 숫자로)를 입력하고 IAA 시설로 내려가세요. 맨 왼쪽 스위치로 전원을 켜세요.",
-          "통제실 콘솔로 격납고 문을 여세요. Hauners Ridgway 탱크와 격납고 구석의 Cold War 556 소총을 챙기세요."
+          "통제실 콘솔로 격납고 문을 여세요. Hauners Ridgway 장갑차와 격납고 구석의 Cold War 556 소총을 챙기세요."
         ]
       },
       "map": [

@@ -4,6 +4,7 @@ Usage: python store/promo/carousel.py <guide-id> [lang] [pin numbers, e.g. 1,9]
 Output: store/promo/out/carousel/<guide-id>/<lang>/NN.png
 Map: our own Leonida map (map/render.py, game palette), never other sites' tiles.
 """
+import math
 import json
 import pathlib
 import re
@@ -175,7 +176,11 @@ def draw_pin(d, x, y, r, label=None, big=True, rings=True):
     for k, a in (((2.6, 110), (1.9, 190)) if rings and big else ()):
         d.ellipse((x - rr * k, y - rr * k, x + rr * k, y + rr * k), outline=PINK + (a,), width=5)
     d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=PINK + (255,), outline=(255, 255, 255, 255), width=max(3, int(rr / 5)))
-    if label:
+    if label == "★":                     # Segoe Black has no star glyph: draw it
+        pts = [(x + rr * (0.62 if k % 2 == 0 else 0.26) * math.sin(math.pi * k / 5),
+                y - rr * (0.62 if k % 2 == 0 else 0.26) * math.cos(math.pi * k / 5)) for k in range(10)]
+        d.polygon(pts, fill=(255, 255, 255, 255))
+    elif label:
         f = font("seguibl.ttf", int(rr * 1.1))
         d.text((x, y + 1), label, font=f, fill=(255, 255, 255, 255), anchor="mm")
 
@@ -270,6 +275,15 @@ HERO = {
     "crowex-watches": {"art": "rockstar/Jason_Duval_17.jpg", "focus": (0.47, 0.5),
                        "lines": {"en": ["LOCATION OF EVERY", "CROWEX WATCH", "IN GTA 6"],
                                  "ru": ["ГДЕ НАЙТИ ВСЕ", "ЧАСЫ CROWEX", "В GTA 6"]}, "hl": 1, "pin": 0},
+    "vice-city-portal": {"art": "items/portal/tommy-7.jpg", "focus": (0.47, 0.5),
+                         "lines": {"en": ["SECRET PORTAL", "TO 2002 VICE CITY", "IN GTA 6"],
+                                   "ru": ["СЕКРЕТНЫЙ ПОРТАЛ", "В VICE CITY 2002", "В GTA 6"]}, "hl": 1, "pin": 13},
+    "paranormal": {"art": "items/ufo/ufo.jpg", "focus": (0.4, 0.5),
+                   "lines": {"en": ["8 CREEPY SECRETS", "UFOS, GHOSTS & MONSTERS", "IN GTA 6"],
+                             "ru": ["8 ЖУТКИХ СЕКРЕТОВ", "НЛО, ПРИЗРАКИ И МОНСТРЫ", "В GTA 6"]}, "hl": 1, "pin": 0},
+    "weird-secrets": {"art": "items/weird/crab.jpg", "focus": (0.4, 0.5),
+                      "lines": {"en": ["7 WEIRDEST SECRETS", "YOU PROBABLY MISSED", "IN GTA 6"],
+                                "ru": ["7 САМЫХ СТРАННЫХ СЕКРЕТОВ", "КОТОРЫЕ ТЫ ПРОПУСТИЛ", "В GTA 6"]}, "hl": 1, "pin": 0},
     "1010-murals": {"art": "rockstar/Vice_City_24.jpg", "focus": (0.36, 0.5),
                     "lines": {"en": ["5 SECRET MURALS", "FREE CHEETAH", "IN GTA 6"],
                               "ru": ["5 СЕКРЕТНЫХ МУРАЛОВ", "БЕСПЛАТНЫЙ CHEETAH", "В GTA 6"]}, "hl": 1, "pin": 5},
@@ -437,6 +451,34 @@ COMPILATIONS = {
             ("ninja-turtles", "Ninja Turtles", (_EGG + "turtles.jpg", (0.5, 0.55), 1.3)),
         ],
     },
+    # Photos: Dexerto wiki (UFO, UFO house, Skunk Ape, ghost ship, haunted car = La Llorona, Satan, Hyde Island);
+    # alien = Gfinity guide shot (matches guided.news / VICE descriptions of the lab).
+    "paranormal": {
+        "title": {"en": "UFOs, ghosts & monsters in GTA 6", "ru": "НЛО, призраки и монстры в GTA 6"},
+        "items": [
+            ("ufo-encounter", "UFO abduction", ("items/ufo/ufo.jpg", (0.33, 0.45), 1.3)),
+            ("alien-rescue", "Rescue the alien", ("items/ufo/alien.webp", (0.35, 0.45), 1.6)),
+            ("ufo-house", "The UFO watcher's house", ("items/ufo/ufo-house.jpg", (0.5, 0.5), 1.2)),
+            ("skunk-ape-kirk", "Skunk Ape, Leonida's Bigfoot", ("items/ufo/skunk-ape.jpg", (0.45, 0.5), 1.2)),
+            ("ghost-ship", "Lighthouse ghosts & ghost ship", ("items/ufo/ghost-ship.jpg", (0.45, 0.5), 1.6)),
+            ("la-llorona", "La Llorona, the weeping ghost", ("items/ufo/haunted-car.jpg", (0.5, 0.45), 1.1)),
+            ("satan-hell", "A night trip to Hell", ("items/ufo/satan.jpg", (0.5, 0.4), 1.2)),
+            ("hyde-island-hunt", "Hyde Island manhunt", ("items/ufo/hyde.jpg", (0.4, 0.5), 1.2)),
+        ],
+    },
+    # Photos: Dexerto wiki pages, each checked against our guide (crab = Gullet Marsh outpost, nest = Bluegrass tower).
+    "weird-secrets": {
+        "title": {"en": "7 weirdest secrets in GTA 6", "ru": "7 самых странных секретов GTA 6"},
+        "items": [
+            ("crab-lab", "The giant crab lab", ("items/weird/crab.jpg", (0.35, 0.4), 1.3)),
+            ("cool-dog", "Cool Dog on a jet ski", ("items/weird/dog.jpg", (0.72, 0.4), 1.6)),
+            ("red-hulk", "Kyle turns into Red Hulk", ("items/weird/hulk.jpg", (0.7, 0.4), 1.4)),
+            ("mushroom-trip", "The mushroom trip", ("items/weird/mushroom.jpg", (0.4, 0.45), 1.3)),
+            ("final-flush", "Don't Flush secret mission", ("items/weird/flush.jpg", (0.35, 0.5), 1.4), 0),
+            ("tv-tower-easter-egg", "Easter eggs on a radio tower", ("items/weird/nest.jpg", (0.7, 0.45), 1.4)),
+            ("simulation-garage", "The NPC who knows it's a game", ("items/weird/npc.jpg", (0.4, 0.45), 1.3)),
+        ],
+    },
 }
 
 
@@ -445,21 +487,55 @@ def compilation_guide(cid, guides, lang_list=("en", "ru")):
     by = {g["id"]: g for g in guides}
     steps = {L: [] for L in lang_list}
     pins, items = [], []
-    for n, (gid, name, photo) in enumerate(c["items"], 1):
+    for n, (gid, name, photo, *pin) in enumerate(c["items"], 1):   # optional 4th field: pin index
         g = by[gid]
-        p = dict(g["map"][-1]); p["n"] = str(n)
+        p = dict(g["map"][pin[0] if pin else -1]); p["n"] = str(n)
         pins.append(p); items.append(photo)
         for L in lang_list:
             loc = g["location"][L].rstrip(".")
             first = g["steps"][L][0]
-            steps[L].append(f"{name}: {loc}. {first}")
+            txt = re.sub(r" \((see|см\.) [^)]*\)", "", f"{name}: {loc}. {first}")
+            txt = re.sub(r"\b(St|Mt|Dr)\. ", r"\1. ", txt)   # keep "St. Lucia" in one sentence
+            steps[L].append(txt)
     ITEMS[cid] = items
     return {"id": cid, "title": c["title"], "steps": steps, "map": pins}
 
 
+# Portal: one slide per substation, parsed from the guide's "N Place: action." steps.
+PORTAL_TIP = {
+    "en": "No fast travel and no switching characters, or the chain resets. Buttons: D = Circle/B, A = Square/X, W = Triangle/Y, dot = L1/LB.",
+    "ru": "Без быстрого перемещения и смены персонажа, иначе цепочка сбросится. Кнопки: D = Круг/B, A = Квадрат/X, W = Треугольник/Y, точка = L1/LB.",
+}
+PORTAL_HEAD = {"en": ("Start: Badger R&D tower", "Substation {n} of 12", "Portal at Reactor 2"),
+               "ru": ("Старт: вышка Badger R&D", "Подстанция {n} из 12", "Портал у Reactor 2")}
+ITEMS["vice-city-portal"] = [None, ("items/portal/tommy-5.jpg", (0.5, 0.3), 1.3)] + [None] * 11 + [
+    ("items/portal/tommy.jpg", (0.5, 0.4), 1.2)]
+
+
+def portal_guide(g, lang_list=("en", "ru")):
+    steps, heads = {}, {}
+    for L in lang_list:
+        st = g["steps"][L]
+        h0, hn, hz = PORTAL_HEAD[L]
+        out = [st[1] + " " + st[0]]
+        heads[0] = {**heads.get(0, {}), L: h0}
+        subs = re.findall(r"(\d+) ([^:]+): ([^.]+)\.", " ".join(st[3:6]))
+        for n, place, act in subs:
+            i = int(n)
+            heads[i] = {**heads.get(i, {}), L: hn.format(n=n) + " · " + place.split(",")[0]}
+            out.append(f"{place}: {act}. " + (st[2].split(". ")[2] + ". " if i == 1 else "") + PORTAL_TIP[L])
+        heads[13] = {**heads.get(13, {}), L: hz}
+        out.append(st[6] + " " + st[7])
+        steps[L] = out
+    HEAD_OVERRIDE[g["id"]] = heads
+    return {**g, "steps": steps}
+
+
 EXPORT = pathlib.Path("C:/Users/Legion/Projects/gta6/Карусели")
 EXPORT_NAME = {"crowex-watches": "Crowex watches", "1010-murals": "1010 murals and Cheetah",
-               "secret-cars": "Secret cars", "movie-eggs": "Movie and game Easter eggs", "presidents-bunker": "Presidents bunker and armored car"}
+               "secret-cars": "Secret cars", "movie-eggs": "Movie and game Easter eggs", "presidents-bunker": "Presidents bunker and armored car",
+               "vice-city-portal": "Vice City portal", "paranormal": "UFOs ghosts and monsters",
+               "weird-secrets": "Weirdest secrets"}
 TAGS = "#gta6 #gtavi #grandtheftauto6 #gta6secrets #gta6map #gta6easteregg #vicecity #leonida #gaming"
 
 
@@ -596,6 +672,8 @@ def main():
     t = TEXT.get(lang, TEXT["en"])
     guides = json.loads((ROOT / "content" / "guides.json").read_text(encoding="utf-8"))["items"]
     guide = compilation_guide(gid, guides) if gid in COMPILATIONS else next(g for g in guides if g["id"] == gid)
+    if gid == "vice-city-portal":
+        guide = portal_guide(guide)
     pins = guide["map"]
     icon = Image.open(APP / "App" / "Resources" / "Assets.xcassets" / "AppIcon.appiconset" / "icon-1024.png").convert("RGBA")
     base = base_map(kind)
@@ -612,9 +690,10 @@ def main():
     if only is None and kind == "detail":           # full set: copy to the easy-to-find folder
         import shutil
         dst = EXPORT / f"{EXPORT_NAME.get(gid, guide['title']['en'])} - {lang.upper()}"
-        if dst.exists():
-            shutil.rmtree(dst)
-        dst.mkdir(parents=True)
+        dst.mkdir(parents=True, exist_ok=True)
+        for old in dst.iterdir():            # clear files, keep the folder (it may be open in Explorer)
+            if old.is_file():
+                old.unlink()
         for f in sorted(out.glob("*.png")):
             shutil.copy2(f, dst / f.name)
         title = guide["title"][lang]

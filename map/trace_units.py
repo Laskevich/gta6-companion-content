@@ -46,6 +46,75 @@ LAYERS = [
 ]
 
 
+def highway_mask(raw, lum, text, allowed, f, K, A):
+    """Cream highway lines as a 0/1 mask: strong cream pixels, grown into weak cream connected to
+    them, dashes and label gaps joined end to end, short stray pieces dropped."""
+    r, g, b = (raw[..., i].astype(int) for i in range(3))
+    warm, darkest = (r + g) / 2 - b, np.min(raw, -1).astype(int)
+    strong = (lum > 195) & (warm > 6) & (darkest > 165) & allowed & ~text
+    weak = (lum > 182) & (warm > 3) & (darkest > 150) & allowed & ~text
+    weak = cv2.morphologyEx((weak | strong).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((K(3), K(3)), np.uint8))
+    n, lab = cv2.connectedComponents(weak, connectivity=8)
+    hit = np.zeros(n, bool)
+    hit[np.unique(lab[strong])] = True
+    hit[0] = False
+    m = hit[lab].astype(np.uint8)
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (K(5), K(5))))
+    m = long_thin(m, 12, f).astype(np.uint8)
+    # join pieces whose ends point at each other
+    lines = [l for l in skeleton_lines(prune(zhang_suen(m), int(4 * f))) if len(l) >= 4 * f]
+    joined = np.zeros_like(m)
+    for l in lines:
+        cv2.polylines(joined, [np.array([[q[1], q[0]] for q in l], np.int32)], False, 1, 3)
+    for (y1, x1), (y2, x2) in join_ends(lines, 50 * f, 4 * f):
+        cv2.line(joined, (int(x1), int(y1)), (int(x2), int(y2)), 1, 3)
+    # keep networks that are long (a lone cream dash is a car park or a sign) and mostly strong cream;
+    # a weak, winding tangle is golf-course or quarry paths, not a highway
+    n, lab, st, _ = cv2.connectedComponentsWithStats(joined, 8)
+    span = np.maximum(st[:, cv2.CC_STAT_WIDTH], st[:, cv2.CC_STAT_HEIGHT]).astype(float)
+    near_strong = cv2.dilate(strong.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+    area = np.bincount(lab.ravel(), minlength=n).astype(float)
+    frac = np.bincount(lab.ravel(), weights=near_strong.ravel().astype(float), minlength=n) / np.maximum(area, 1)
+    length = np.bincount(lab[zhang_suen(joined) > 0], minlength=n)
+    winding = length / np.maximum(span, 1)
+    ok = (span >= 45 * f) & ((frac >= 0.45) | ((frac >= 0.3) & (winding <= 1.6)))
+    ok[0] = False
+    return ok[lab].astype(np.uint8)
+
+
+def join_ends(lines, max_gap, min_gap):
+    """Pairs of line ends that face each other across a gap (both directions within ~35 degrees)."""
+    ends = []
+    for i, l in enumerate(lines):
+        k = min(len(l) - 1, 12)
+        for e, p in ((l[-1], l[-1 - k]), (l[0], l[k])):
+            d = np.array(e, float) - np.array(p, float)
+            nrm = np.linalg.norm(d)
+            if nrm > 0:
+                ends.append((i, np.array(e, float), d / nrm))
+    if not ends:
+        return []
+    pts = np.array([e[1] for e in ends])
+    cands = []
+    for a in range(len(ends)):
+        dist = np.linalg.norm(pts - pts[a], axis=1)
+        for bi in np.nonzero((dist <= max_gap) & (dist >= 1))[0]:
+            if bi <= a or ends[bi][0] == ends[a][0] and dist[bi] < 20 * min_gap:
+                continue
+            v = (pts[bi] - pts[a]) / dist[bi]
+            ca, cb = ends[a][2] @ v, ends[bi][2] @ -v
+            limit = 0.82 if dist[bi] > min_gap else 0.3
+            if ca > limit and cb > limit:
+                cands.append((dist[bi] * (2 - ca - cb + 0.2), a, bi))
+    used, out = set(), []
+    for _, a, bi in sorted(cands):
+        if a in used or bi in used:
+            continue
+        used |= {a, bi}
+        out.append((pts[a], pts[bi]))
+    return out
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
     verbose = "-v" in sys.argv
@@ -141,18 +210,20 @@ def main():
                                                 round(float(q[0][1]) * scale, 1)] for q in approx]})
         counts[kind] = counts.get(kind, 0) + 1
 
-    width = cv2.distanceTransform(lines, cv2.DIST_L2, 3)      # half-width of each line, px
+    # highways: the cream lines themselves (pixel colour, not the blurred surroundings, so olive golf
+    # courses and sandy coasts do not count), grown into fainter cream next to them, gaps joined
+    hw = highway_mask(raw, lum, text, on_land | bridge, f, K, A)
+    hw_lines = skeleton_lines(prune(zhang_suen(hw), int(10 * f)))
+    for line in hw_lines:
+        add("highway", line, 6)
+    near_hw = cv2.dilate(hw, np.ones((K(7), K(7)), np.uint8)) > 0
+    lines = (lines.astype(bool) & ~near_hw).astype(np.uint8)
+    lines = long_thin(lines, 22, f).astype(np.uint8)
     for line in skeleton_lines(prune(zhang_suen(lines), int(8 * f))):
         ys = np.array([q[0] for q in line]); xs = np.array([q[1] for q in line])
-        wm, hw_ = np.median(warmth[ys, xs]), np.median(width[ys, xs])
-        in_town = town[ys, xs].mean() > 0.5
-        if in_town:      # town streets can be wide too: there only a clearly cream line is a highway
-            is_hw = wm > 6 or (wm > 3.5 and hw_ >= 1.5 * f)
-        else:
-            is_hw = wm > 6 or (wm > 2.5 and hw_ >= 1.3 * f) or hw_ >= 2.0 * f
-        if is_hw or bridge[ys, xs].mean() > 0.5:
+        if bridge[ys, xs].mean() > 0.5:
             add("highway", line, 4)
-        elif in_town:
+        elif town[ys, xs].mean() > 0.5:
             add("street", line, 4)
         else:
             add("road", line, 6)

@@ -92,6 +92,7 @@ PINS = {
         dict(x=705, y=645, r=12, n="1", mu=True), dict(x=375, y=300, r=18, n="F", mu=True),
     ],
     "tsunami-zorrusso": [dict(x=676, y=940, r=10, mu=True)],
+    "pixel-elegy-container": [dict(x=256, y=764, r=5, mu=True)],
 }
 
 

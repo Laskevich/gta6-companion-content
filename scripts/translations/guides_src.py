@@ -6,7 +6,7 @@ Every text field must have all 9 locales; build_guides.py checks it.
 """
 
 LANGS = ["en", "es", "pt-BR", "de", "it", "fr", "ru", "ja", "ko"]
-TODAY = "2026-12-05"
+TODAY = "2026-12-06"
 
 
 def ev(url, source, source_type="outlet", claims=("exists", "unlock", "effect")):
@@ -2007,5 +2007,93 @@ GUIDES = [
             ],
         },
         "reward": {"en": "Unique pale blue Tsunami Zorrusso hypercar", "es": "Hiperdeportivo único Tsunami Zorrusso azul claro", "pt-BR": "Hiperesportivo único Tsunami Zorrusso azul-claro", "de": "Einzigartiges hellblaues Hypercar Tsunami Zorrusso", "it": "Hypercar unica Tsunami Zorrusso azzurra", "fr": "Hypercar unique Tsunami Zorrusso bleu pâle", "ru": "Уникальный светло-голубой гиперкар Tsunami Zorrusso", "ja": "唯一無二の淡いブルーのハイパーカーTsunami Zorrusso", "ko": "하나뿐인 하늘색 하이퍼카 Tsunami Zorrusso"},
+    },
+    {
+        "id": "pixel-elegy-container", "kind": "secret", "mode": "story", "free": False, "status": "green",
+        "notes": "GTA Boom (30.11, full read): Capri Construction Yard just up the sand from the start of the long pier, next to a white apartment block; yellow container with pelican logo on the beach side; porta potties + cement pallet block doors, push with on-site bulldozer; Cut-Off Tool (hold R2/RT) from Ch.3 'Meet the Heders'; their car had no tracker; register ~$4,250. GTABase (full read): yellow container at back of Capri construction site, porta potty + crate moved with a vehicle, Cut-Off Tool, can be registered. Sportskeeda + AlcastHQ + gta6detail IG agree (search snippets). Not added: single-source trunk cash.",
+        "evidence": [
+            ev("https://www.gtaboom.com/how-to-get-the-free-skyline-in-gta-6-the-annis-pixel-elegy-57b2", "GTA Boom", "outlet", ("exists", "unlock", "effect")),
+            ev("https://www.sportskeeda.com/gta/where-find-nissan-skyline-gt-r-gta-6-annis-pixel-elegy", "Sportskeeda", "outlet", ("exists",)),
+            ev("https://www.gtabase.com/gta-6/vehicles/pixel-elegy", "GTABase", "wiki", ("exists", "unlock")),
+            ev("https://alcasthq.com/gta-6-pixel-elegy/", "AlcastHQ", "fansite", ("exists",)),
+        ],
+        "title": {"en": "Free Skyline: Pixel Elegy in a Capri container", "es": "Skyline gratis: Pixel Elegy en un contenedor de Capri", "pt-BR": "Skyline grátis: Pixel Elegy num contêiner em Capri", "de": "Gratis-Skyline: Pixel Elegy im Container in Capri", "it": "Skyline gratis: Pixel Elegy in un container a Capri", "fr": "Skyline gratuite : Pixel Elegy dans un conteneur à Capri", "ru": "Бесплатный Skyline: Pixel Elegy в контейнере в Capri", "ja": "無料のスカイライン：Capriのコンテナに眠るPixel Elegy", "ko": "무료 스카이라인: Capri 컨테이너 속 Pixel Elegy"},
+        "summary": {"en": "A tuned Annis Pixel Elegy, GTA's take on the Skyline GT-R, waits inside a locked shipping container at a beachside building site in Capri. No Key Cloner needed.", "es": "Un Annis Pixel Elegy preparado, la versión de GTA del Skyline GT-R, espera dentro de un contenedor cerrado en una obra junto a la playa de Capri. No hace falta Key Cloner.", "pt-BR": "Um Annis Pixel Elegy preparado, a versão do GTA do Skyline GT-R, espera dentro de um contêiner trancado numa obra à beira da praia em Capri. Não precisa de Key Cloner.", "de": "Ein getunter Annis Pixel Elegy, GTAs Version des Skyline GT-R, wartet in einem verschlossenen Container auf einer Baustelle am Strand von Capri. Kein Key Cloner nötig.", "it": "Una Annis Pixel Elegy elaborata, la versione GTA della Skyline GT-R, aspetta in un container chiuso in un cantiere sulla spiaggia di Capri. Niente Key Cloner.", "fr": "Une Annis Pixel Elegy préparée, la version GTA de la Skyline GT-R, attend dans un conteneur fermé sur un chantier en bord de plage à Capri. Pas besoin de Key Cloner.", "ru": "Тюнингованный Annis Pixel Elegy — местная версия Skyline GT-R — стоит в запертом контейнере на стройке у пляжа в Capri. Key Cloner не нужен.", "ja": "チューン済みのAnnis Pixel Elegy（GTA版スカイラインGT-R）が、Capriの浜辺の工事現場にある施錠されたコンテナの中に。Key Clonerは不要です。", "ko": "튜닝된 Annis Pixel Elegy(GTA판 스카이라인 GT-R)가 Capri 해변 공사장의 잠긴 컨테이너 안에 있어요. Key Cloner는 필요 없어요."},
+        "location": {"en": "South-west Capri: the fenced construction yard just inland from the beach, a few steps up the sand from where the long pier starts. The yellow container stands with others along the beach-side fence.", "es": "Suroeste de Capri: la obra vallada justo tierra adentro de la playa, a pocos pasos de donde empieza el muelle largo. El contenedor amarillo está con otros junto a la valla del lado de la playa.", "pt-BR": "Sudoeste de Capri: a obra cercada logo atrás da praia, a poucos passos de onde começa o píer comprido. O contêiner amarelo fica com outros junto à cerca do lado da praia.", "de": "Südwesten von Capri: die eingezäunte Baustelle direkt hinter dem Strand, ein paar Schritte vom Anfang des langen Piers. Der gelbe Container steht mit anderen am Zaun zur Strandseite.", "it": "Sud-ovest di Capri: il cantiere recintato appena dietro la spiaggia, a pochi passi da dove inizia il pontile lungo. Il container giallo è con altri lungo la recinzione lato spiaggia.", "fr": "Sud-ouest de Capri : le chantier clôturé juste derrière la plage, à quelques pas du début de la longue jetée. Le conteneur jaune est avec d'autres le long de la clôture côté plage.", "ru": "Юго-запад Capri: огороженная стройка сразу за пляжем, в паре шагов от начала длинного пирса. Жёлтый контейнер стоит среди других у забора со стороны пляжа.", "ja": "Capri南西部。長い桟橋の付け根から砂浜を少し上がった、フェンスに囲まれた工事現場。黄色いコンテナは浜側のフェンス沿いに他のコンテナと並んでいます。", "ko": "Capri 남서쪽. 긴 부두가 시작되는 곳에서 모래사장을 조금 올라간, 울타리로 둘러싸인 공사장이에요. 노란 컨테이너는 해변 쪽 울타리를 따라 다른 컨테이너들과 함께 있어요."},
+        "steps": {
+            "en": [
+                "Get the Cut-Off Tool first: it unlocks in Chapter 3 with the mission \"Meet the Heders\" and stays with you after that.",
+                "Go to the beach in south-west Capri where the long pier starts and climb over the construction yard fence.",
+                "Find the yellow container with the pelican logo. Portable toilets and a pallet block its doors.",
+                "Climb into the bulldozer or digger parked in the yard and push them out of the way.",
+                "At the doors, hold R2 (RT on Xbox) to cut the padlock with the Cut-Off Tool until the bar fills.",
+                "Drive the Pixel Elegy out. Scan it in Focus mode for a tracker, then register it to keep it for good.",
+            ],
+            "es": [
+                "Consigue primero la Cut-Off Tool: se desbloquea en el capítulo 3 con la misión \"Meet the Heders\" y ya no la pierdes.",
+                "Ve a la playa del suroeste de Capri donde empieza el muelle largo y salta la valla de la obra.",
+                "Busca el contenedor amarillo con el logo del pelícano. Unos baños portátiles y un palé tapan las puertas.",
+                "Súbete a la excavadora o al bulldozer de la obra y apártalos.",
+                "En las puertas, mantén R2 (RT en Xbox) para cortar el candado con la Cut-Off Tool hasta llenar la barra.",
+                "Saca el Pixel Elegy. Revísalo en modo Focus por si lleva rastreador y regístralo para quedártelo.",
+            ],
+            "pt-BR": [
+                "Pegue antes a Cut-Off Tool: ela é liberada no capítulo 3 com a missão \"Meet the Heders\" e fica com você.",
+                "Vá à praia no sudoeste de Capri onde começa o píer comprido e pule a cerca da obra.",
+                "Ache o contêiner amarelo com o logo de pelicano. Banheiros químicos e um palete bloqueiam as portas.",
+                "Suba na escavadeira ou no trator da obra e empurre tudo para longe.",
+                "Nas portas, segure R2 (RT no Xbox) para cortar o cadeado com a Cut-Off Tool até a barra encher.",
+                "Saia com o Pixel Elegy. Verifique no modo Focus se tem rastreador e registre para ficar com ele.",
+            ],
+            "de": [
+                "Hol dir zuerst das Cut-Off Tool: Es wird in Kapitel 3 mit der Mission \"Meet the Heders\" freigeschaltet und bleibt danach bei dir.",
+                "Fahr zum Strand im Südwesten von Capri, wo der lange Pier beginnt, und klettere über den Bauzaun.",
+                "Such den gelben Container mit dem Pelikan-Logo. Dixi-Klos und eine Palette versperren die Türen.",
+                "Steig in den Bulldozer oder Bagger auf der Baustelle und schieb alles weg.",
+                "Halte an den Türen R2 (RT auf Xbox), um das Vorhängeschloss mit dem Cut-Off Tool aufzuschneiden, bis die Leiste voll ist.",
+                "Fahr den Pixel Elegy raus. Prüf ihn im Focus-Modus auf einen Tracker und registriere ihn, um ihn zu behalten.",
+            ],
+            "it": [
+                "Prima ottieni il Cut-Off Tool: si sblocca nel capitolo 3 con la missione \"Meet the Heders\" e resta tuo.",
+                "Vai sulla spiaggia a sud-ovest di Capri dove inizia il pontile lungo e scavalca la recinzione del cantiere.",
+                "Trova il container giallo con il logo del pellicano. Bagni chimici e un bancale bloccano le porte.",
+                "Sali sul bulldozer o sull'escavatore del cantiere e spostali.",
+                "Alle porte, tieni premuto R2 (RT su Xbox) per tagliare il lucchetto con il Cut-Off Tool finché la barra non è piena.",
+                "Porta fuori la Pixel Elegy. Controlla in modalità Focus se ha un localizzatore e registrala per tenerla.",
+            ],
+            "fr": [
+                "Obtenez d'abord le Cut-Off Tool : il se débloque au chapitre 3 avec la mission \"Meet the Heders\" et vous le gardez ensuite.",
+                "Allez sur la plage au sud-ouest de Capri, là où commence la longue jetée, et passez la clôture du chantier.",
+                "Trouvez le conteneur jaune au logo de pélican. Des toilettes de chantier et une palette bloquent les portes.",
+                "Montez dans le bulldozer ou la pelleteuse du chantier et poussez-les.",
+                "Aux portes, maintenez R2 (RT sur Xbox) pour découper le cadenas au Cut-Off Tool jusqu'à remplir la barre.",
+                "Sortez la Pixel Elegy. Vérifiez en mode Focus qu'elle n'a pas de traceur, puis enregistrez-la pour la garder.",
+            ],
+            "ru": [
+                "Сначала получи Cut-Off Tool: он открывается в 3-й главе на миссии \"Meet the Heders\" и остаётся у тебя навсегда.",
+                "Приезжай на пляж на юго-западе Capri, где начинается длинный пирс, и перелезь через забор стройки.",
+                "Найди жёлтый контейнер с логотипом пеликана. Двери загораживают биотуалеты и поддон.",
+                "Залезь в бульдозер или экскаватор на стройке и сдвинь их в сторону.",
+                "У дверей зажми R2 (RT на Xbox) и срезай замок Cut-Off Tool, пока не заполнится шкала.",
+                "Выгоняй Pixel Elegy. Проверь в режиме Focus, нет ли трекера, и зарегистрируй машину, чтобы оставить её себе.",
+            ],
+            "ja": [
+                "まずCut-Off Toolを入手。チャプター3のミッション「Meet the Heders」で解放され、以後ずっと使えます。",
+                "Capri南西部、長い桟橋の付け根の浜辺へ行き、工事現場のフェンスを乗り越えます。",
+                "ペリカンのロゴが付いた黄色いコンテナを探します。仮設トイレとパレットが扉をふさいでいます。",
+                "現場にあるブルドーザーかショベルカーに乗り、それらを押しのけます。",
+                "扉の前でR2（XboxはRT）を長押しし、ゲージが満タンになるまでCut-Off Toolで南京錠を切断します。",
+                "Pixel Elegyを運び出します。Focusモードで追跡装置がないか確認し、登録すれば自分のものに。",
+            ],
+            "ko": [
+                "먼저 Cut-Off Tool을 얻으세요. 챕터 3 미션 \"Meet the Heders\"에서 해금되고 이후 계속 쓸 수 있어요.",
+                "Capri 남서쪽, 긴 부두가 시작되는 해변으로 가서 공사장 울타리를 넘으세요.",
+                "펠리컨 로고가 있는 노란 컨테이너를 찾으세요. 간이 화장실과 팔레트가 문을 막고 있어요.",
+                "공사장에 있는 불도저나 굴착기에 타서 치우세요.",
+                "문 앞에서 R2(Xbox는 RT)를 누른 채 게이지가 찰 때까지 Cut-Off Tool로 자물쇠를 자르세요.",
+                "Pixel Elegy를 몰고 나오세요. Focus 모드로 추적기가 있는지 확인한 뒤 등록하면 영원히 내 차예요.",
+            ],
+        },
+        "reward": {"en": "Annis Pixel Elegy (Skyline GT-R style) in a blue-and-white pixel livery; the livery also unlocks at Vice Vinyl", "es": "Annis Pixel Elegy (estilo Skyline GT-R) con vinilo pixelado azul y blanco; el vinilo también se desbloquea en Vice Vinyl", "pt-BR": "Annis Pixel Elegy (estilo Skyline GT-R) com pintura pixelada azul e branca; a pintura também é liberada na Vice Vinyl", "de": "Annis Pixel Elegy (im Stil des Skyline GT-R) mit blau-weißer Pixel-Folierung; die Folierung gibt es danach auch bei Vice Vinyl", "it": "Annis Pixel Elegy (stile Skyline GT-R) con livrea pixel bianca e blu; la livrea si sblocca anche da Vice Vinyl", "fr": "Annis Pixel Elegy (style Skyline GT-R) avec une livrée pixel bleu et blanc ; la livrée se débloque aussi chez Vice Vinyl", "ru": "Annis Pixel Elegy (в стиле Skyline GT-R) в сине-белой пиксельной ливрее; ливрея также открывается в Vice Vinyl", "ja": "青と白のピクセル柄ラッピングのAnnis Pixel Elegy（スカイラインGT-R風）。このラッピングはVice Vinylでも解放されます", "ko": "파랑·흰색 픽셀 랩핑의 Annis Pixel Elegy(스카이라인 GT-R 스타일). 이 랩핑은 Vice Vinyl에서도 해금돼요"},
     },
 ]

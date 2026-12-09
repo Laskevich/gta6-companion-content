@@ -108,6 +108,10 @@ PINS = {
     "blue-drake-penumbra": [dict(x=537, y=412, r=8, mu=True)],
     "rampant-stallion": [dict(x=752, y=450, r=16, mu=True)],
     "darkling-dominator": [dict(x=290, y=600, r=9, mu=True)],
+    "belpoint-yacht-safe": [dict(x=170, y=795, r=8, mu=True)],
+    "hamlet-teddy-bear-warehouse": [dict(x=600, y=978, r=16, mu=True)],
+    "prison-tunnel-stallion": [dict(x=395, y=626, r=10, n="1", mu=True), dict(x=478, y=478, r=28, n="2", mu=True)],
+    "liberty-city-postcard": [dict(x=291, y=495, r=14, mu=True)],
 }
 
 

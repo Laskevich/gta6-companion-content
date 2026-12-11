@@ -112,6 +112,13 @@ PINS = {
     "hamlet-teddy-bear-warehouse": [dict(x=600, y=978, r=16, mu=True)],
     "prison-tunnel-stallion": [dict(x=395, y=626, r=10, n="1", mu=True), dict(x=478, y=478, r=28, n="2", mu=True)],
     "liberty-city-postcard": [dict(x=291, y=495, r=14, mu=True)],
+    "gellhorn-missing-tourists": [
+        dict(x=294, y=489, r=10, n="S", mu=True), dict(x=302, y=500, r=10, n="1", mu=True),
+        dict(x=284, y=470, r=12, n="2", mu=True), dict(x=240, y=532, r=14, n="3", mu=True),
+    ],
+    "undaunted-cartel-yacht": [dict(x=495, y=1015, r=35, n="1", mu=True), dict(x=268, y=912, r=22, n="2", mu=True)],
+    "nancys-crawler": [dict(x=380, y=393, r=16, n="1", mu=True), dict(x=420, y=258, r=24, n="2", mu=True)],
+    "cottonmouth-trailer-safe": [dict(x=490, y=1100, r=14, mu=True)],
 }
 
 

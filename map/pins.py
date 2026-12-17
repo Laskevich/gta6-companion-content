@@ -119,6 +119,12 @@ PINS = {
     "undaunted-cartel-yacht": [dict(x=495, y=1015, r=35, n="1", mu=True), dict(x=268, y=912, r=22, n="2", mu=True)],
     "nancys-crawler": [dict(x=380, y=393, r=16, n="1", mu=True), dict(x=420, y=258, r=24, n="2", mu=True)],
     "cottonmouth-trailer-safe": [dict(x=490, y=1100, r=14, mu=True)],
+    "martha-lyle-outlaws": [dict(x=455, y=175, r=14, n="1", mu=True), dict(x=508, y=196, r=18, n="2", mu=True)],
+    "selkie-hole-explorers-knife": [dict(x=440, y=587, r=14, mu=True)],
+    "griffin-bunker-balsero": [dict(x=590, y=700, r=18, mu=True)],
+    "pelican-valley-hunter-cabin": [dict(x=522, y=1030, r=20, mu=True)],
+    "electric-fang-secret-tattoo": [dict(x=739, y=623, r=12, mu=True)],
+    "manifest-canyon-red-cave": [dict(x=380, y=405, r=20, mu=True)],
 }
 
 

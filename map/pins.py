@@ -125,6 +125,10 @@ PINS = {
     "pelican-valley-hunter-cabin": [dict(x=522, y=1030, r=20, mu=True)],
     "electric-fang-secret-tattoo": [dict(x=739, y=623, r=12, mu=True)],
     "manifest-canyon-red-cave": [dict(x=380, y=405, r=20, mu=True)],
+    "assassin-nipper-spy-boat": [dict(x=373, y=1218, r=6, mu=True)],
+    "kalaga-reservoir-drain": [dict(x=530, y=290, r=35, mu=True)],
+    "bluegrass-armory-warehouse": [dict(x=568, y=888, r=18, mu=True)],
+    "dslr-camera-tourists": [dict(x=447, y=936, r=18, mu=True, n="1"), dict(x=890, y=735, r=15, mu=True, n="2")],
 }
 
 

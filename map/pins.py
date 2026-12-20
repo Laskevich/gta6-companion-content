@@ -143,6 +143,26 @@ PINS = {
     "driscoll-tower-rooftop": [dict(x=722, y=760, r=10, mu=True)],
     "spongebob-pineapple-stop": [dict(x=588, y=905, r=30, mu=True)],
     "lustrous-toros": [dict(x=816, y=668, r=12, mu=True)],
+    "strangers-freaks-trophy": [
+        dict(x=785, y=1300, r=30, n="1"), dict(x=300, y=490, r=16, n="2", mu=True),
+        dict(x=630, y=757, r=18, n="3", mu=True), dict(x=675, y=415, r=22, n="4", mu=True),
+    ],
+    "ultimate-edition-rewards": [
+        dict(x=590, y=1160, r=12, n="1", mu=True), dict(x=574, y=1188, r=18, n="1", mu=True),
+        dict(x=744, y=834, r=10, n="5", mu=True),
+    ],
+    "kingfishers-w22-fishing-shacks": [dict(x=452, y=1062, r=16, mu=True)],
+    "drug-mule-kz59-wreck": [dict(x=212, y=1166, r=20, mu=True)],
+    "smuggler-gorse-permit-keys": [dict(x=356, y=1190, r=16, mu=True)],
+    "unpacked-comshot-stilt-house": [dict(x=562, y=1176, r=12, mu=True)],
+    "gun-nut-sms01-beach-house": [dict(x=592, y=1198, r=12, mu=True)],
+    "kingfishers-laird-manatee-motel": [dict(x=532, y=1018, r=16, mu=True)],
+    "marabunta-hobo-hamlet-storage": [dict(x=566, y=972, r=10, mu=True)],
+    "donnies-hl38-missable": [dict(x=580, y=1202, r=16, mu=True)],
+    "hunters-laird-injured-hunter": [dict(x=520, y=955, r=30, mu=True)],
+    "cockroach-xtreme-sunrise-motel": [dict(x=688, y=842, r=10, mu=True)],
+    "la-polilla-negra-kz59": [dict(x=336, y=918, r=14, mu=True)],
+    "couch-potato-mustang": [dict(x=296, y=487, r=12, mu=True)],
 }
 
 

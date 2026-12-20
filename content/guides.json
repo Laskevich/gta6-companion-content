@@ -6022,6 +6022,13 @@
           "Randy에게 가져가거나, 스토리가 진행되어 Advanced Tracker 차량 등록이 가능해지면 $29,900에 등록하세요."
         ]
       },
+      "map": [
+        {
+          "x": 816,
+          "y": 668,
+          "r": 12
+        }
+      ],
       "free": false,
       "status": "green",
       "evidence": [
@@ -15613,6 +15620,1180 @@
       "added": "2026-12-20",
       "last_checked": "2026-12-20",
       "notes": "KeenGamer (20.11): paramotor wreck in a pine at Bobcat Bight, Capri Island, shoot the lines. games.gg (25.11, upd 13.12): crashed paraglider in the trees, shoot the ropes. GTABase has its own page. Exact edge differs (north vs west edge of Bobcat Bight, south of Capri), so the pin is a search area."
+    },
+    {
+      "id": "grayson-pet-cemetery",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Pet cemetery: bring the ghost cat back",
+        "es": "Cementerio de mascotas: devuelve la vida al gato fantasma",
+        "pt-BR": "Cemitério de animais: traga o gato fantasma de volta",
+        "de": "Tierfriedhof: Hol die Geisterkatze zurück",
+        "it": "Cimitero degli animali: riporta in vita il gatto fantasma",
+        "fr": "Cimetière des animaux : ramenez le chat fantôme",
+        "ru": "Кладбище домашних животных: верни призрачного кота",
+        "ja": "ペット霊園：幽霊猫を呼び戻せ",
+        "ko": "애완동물 공동묘지: 유령 고양이를 되살려요"
+      },
+      "summary": {
+        "en": "A black cat that keeps vanishing in Grayson leads you to a hidden pet cemetery in the woods, a nod to Stephen King's Pet Sematary. On the way you unlock a Zombie Deer tattoo.",
+        "es": "Un gato negro que no deja de desaparecer en Grayson te lleva a un cementerio de mascotas escondido en el bosque, un guiño a Cementerio de animales de Stephen King. Por el camino desbloqueas un tatuaje de ciervo zombi.",
+        "pt-BR": "Um gato preto que vive sumindo em Grayson leva você a um cemitério de animais escondido na mata, referência a O Cemitério de Stephen King. No caminho você desbloqueia uma tatuagem de cervo zumbi.",
+        "de": "Eine schwarze Katze, die in Grayson immer wieder verschwindet, führt dich zu einem versteckten Tierfriedhof im Wald, eine Anspielung auf Stephen Kings Friedhof der Kuscheltiere. Unterwegs schaltest du ein Zombie-Hirsch-Tattoo frei.",
+        "it": "Un gatto nero che continua a sparire a Grayson ti porta a un cimitero di animali nascosto nel bosco, omaggio a Pet Sematary di Stephen King. Lungo la strada sblocchi un tatuaggio del cervo zombi.",
+        "fr": "Un chat noir qui ne cesse de disparaître à Grayson vous mène à un cimetière d'animaux caché dans les bois, clin d'œil à Simetierre de Stephen King. En chemin, vous débloquez un tatouage de cerf zombie.",
+        "ru": "Чёрный кот, который то и дело исчезает в Grayson, приведёт тебя к спрятанному в лесу кладбищу животных — отсылке к «Кладбищу домашних животных» Стивена Кинга. По пути откроешь татуировку с оленем-зомби.",
+        "ja": "Graysonで消えては現れる黒猫を追うと、森の中の隠れたペット霊園にたどり着きます。スティーヴン・キングの『ペット・セマタリー』へのオマージュです。途中でゾンビ鹿のタトゥーも解放できます。",
+        "ko": "Grayson에서 자꾸 사라지는 검은 고양이를 따라가면 숲속에 숨겨진 애완동물 공동묘지가 나와요. 스티븐 킹의 『애완동물 공동묘지』 오마주예요. 도중에 좀비 사슴 문신도 해금돼요."
+      },
+      "location": {
+        "en": "Grayson, South West Lummox County. The cemetery is in the woods south of town, near State Road 73.",
+        "es": "Grayson, South West Lummox County. El cementerio está en el bosque al sur del pueblo, cerca de la State Road 73.",
+        "pt-BR": "Grayson, South West Lummox County. O cemitério fica na mata ao sul da cidade, perto da State Road 73.",
+        "de": "Grayson, South West Lummox County. Der Friedhof liegt im Wald südlich des Ortes, nahe der State Road 73.",
+        "it": "Grayson, South West Lummox County. Il cimitero è nel bosco a sud del paese, vicino alla State Road 73.",
+        "fr": "Grayson, South West Lummox County. Le cimetière se trouve dans les bois au sud de la ville, près de la State Road 73.",
+        "ru": "Grayson, South West Lummox County. Кладбище в лесу к югу от городка, у State Road 73.",
+        "ja": "South West Lummox CountyのGrayson。霊園は町の南の森、State Road 73の近くにあります。",
+        "ko": "South West Lummox County의 Grayson. 묘지는 마을 남쪽 숲, State Road 73 근처에 있어요."
+      },
+      "reward": {
+        "en": "Zombie Deer tattoo, a WAiNK Curiosity and Gomez the cat back from the dead",
+        "es": "Tatuaje Zombie Deer, una curiosidad de WAiNK y el gato Gomez de vuelta de entre los muertos",
+        "pt-BR": "Tatuagem Zombie Deer, uma curiosidade do WAiNK e o gato Gomez de volta dos mortos",
+        "de": "Zombie-Deer-Tattoo, eine WAiNK-Kuriosität und Kater Gomez, zurück von den Toten",
+        "it": "Tatuaggio Zombie Deer, una curiosità WAiNK e il gatto Gomez tornato dall'aldilà",
+        "fr": "Tatouage Zombie Deer, une curiosité WAiNK et le chat Gomez revenu d'entre les morts",
+        "ru": "Татуировка Zombie Deer, диковинка WAiNK и воскресший кот Гомес",
+        "ja": "タトゥーZombie Deer、WAiNKのキュリオシティ、よみがえった猫のGomez",
+        "ko": "Zombie Deer 문신, WAiNK 큐리오시티, 되살아난 고양이 Gomez"
+      },
+      "steps": {
+        "en": [
+          "Play as Jason: the tattoo is his. Look around Grayson for a black cat: outside the bait shop, near the bike shop or behind the Pay 'n' Spray.",
+          "Spot the cat a second time and it vanishes in blue smoke. If it doesn't show up, sleep and come back at another hour.",
+          "At night, ideally after 9 PM, go to Benson Real Estate northeast of the bait shop. Scan the magazine under the desk with WAiNK to unlock the Zombie Deer tattoo.",
+          "The cat waits outside. Follow it into the woods south of town, to the pet cemetery near SR-73.",
+          "Scan the altar among the graves with WAiNK to log the Curiosity.",
+          "Light the last unlit candle at night. The cat, Gomez, comes back to life, and you can pet him and give him treats."
+        ],
+        "es": [
+          "Juega con Jason: el tatuaje es suyo. Busca un gato negro por Grayson: frente a la tienda de cebos, cerca de la tienda de bicis o detrás del Pay 'n' Spray.",
+          "Cuando veas al gato por segunda vez, desaparecerá en una nube de humo azul. Si no aparece, duerme y vuelve a otra hora.",
+          "De noche, mejor después de las 21:00, ve a Benson Real Estate, al noreste de la tienda de cebos. Escanea con WAiNK la revista bajo el escritorio para desbloquear el tatuaje Zombie Deer.",
+          "El gato te espera fuera. Síguelo hasta el bosque al sur del pueblo, al cementerio de mascotas junto a la SR-73.",
+          "Escanea con WAiNK el altar entre las tumbas para registrar la curiosidad.",
+          "Enciende de noche la última vela apagada. El gato, Gomez, vuelve a la vida y puedes acariciarlo y darle golosinas."
+        ],
+        "pt-BR": [
+          "Jogue com o Jason: a tatuagem é dele. Procure um gato preto em Grayson: na frente da loja de iscas, perto da loja de bicicletas ou atrás do Pay 'n' Spray.",
+          "Ao ver o gato pela segunda vez, ele some numa nuvem de fumaça azul. Se ele não aparecer, durma e volte em outro horário.",
+          "À noite, de preferência depois das 21h, vá à Benson Real Estate, a nordeste da loja de iscas. Escaneie com o WAiNK a revista embaixo da mesa para desbloquear a tatuagem Zombie Deer.",
+          "O gato espera do lado de fora. Siga-o até a mata ao sul da cidade, até o cemitério de animais perto da SR-73.",
+          "Escaneie com o WAiNK o altar entre os túmulos para registrar a curiosidade.",
+          "Acenda à noite a última vela apagada. O gato, Gomez, volta à vida, e você pode fazer carinho e dar petiscos."
+        ],
+        "de": [
+          "Spiel als Jason: Das Tattoo gehört ihm. Such in Grayson nach einer schwarzen Katze: vor dem Köderladen, beim Fahrradladen oder hinter dem Pay 'n' Spray.",
+          "Siehst du die Katze ein zweites Mal, verschwindet sie in blauem Rauch. Taucht sie nicht auf, schlaf und komm zu einer anderen Uhrzeit wieder.",
+          "Geh nachts, am besten nach 21 Uhr, zu Benson Real Estate nordöstlich vom Köderladen. Scanne die Zeitschrift unter dem Schreibtisch mit WAiNK, um das Zombie-Deer-Tattoo freizuschalten.",
+          "Die Katze wartet draußen. Folge ihr in den Wald südlich des Ortes zum Tierfriedhof an der SR-73.",
+          "Scanne den Altar zwischen den Gräbern mit WAiNK, um die Kuriosität zu erfassen.",
+          "Zünde nachts die letzte noch nicht brennende Kerze an. Die Katze Gomez erwacht wieder zum Leben, und du kannst sie streicheln und füttern."
+        ],
+        "it": [
+          "Gioca con Jason: il tatuaggio è suo. Cerca un gatto nero a Grayson: davanti al negozio di esche, vicino al negozio di bici o dietro il Pay 'n' Spray.",
+          "Quando vedi il gatto per la seconda volta, sparisce in una nuvola di fumo blu. Se non compare, dormi e torna a un'altra ora.",
+          "Di notte, meglio dopo le 21, vai alla Benson Real Estate a nord-est del negozio di esche. Scansiona con WAiNK la rivista sotto la scrivania per sbloccare il tatuaggio Zombie Deer.",
+          "Il gatto ti aspetta fuori. Seguilo nel bosco a sud del paese, fino al cimitero degli animali vicino alla SR-73.",
+          "Scansiona con WAiNK l'altare tra le tombe per registrare la curiosità.",
+          "Di notte accendi l'ultima candela spenta. Il gatto, Gomez, torna in vita e puoi accarezzarlo e dargli dei bocconcini."
+        ],
+        "fr": [
+          "Jouez Jason : le tatouage est le sien. Cherchez un chat noir dans Grayson : devant la boutique d'appâts, près du magasin de vélos ou derrière le Pay 'n' Spray.",
+          "Quand vous voyez le chat une deuxième fois, il disparaît dans un nuage de fumée bleue. S'il ne se montre pas, dormez et revenez à une autre heure.",
+          "La nuit, idéalement après 21 h, allez chez Benson Real Estate, au nord-est de la boutique d'appâts. Scannez avec WAiNK le magazine sous le bureau pour débloquer le tatouage Zombie Deer.",
+          "Le chat vous attend dehors. Suivez-le dans les bois au sud de la ville, jusqu'au cimetière des animaux près de la SR-73.",
+          "Scannez avec WAiNK l'autel entre les tombes pour enregistrer la curiosité.",
+          "La nuit, allumez la dernière bougie éteinte. Le chat, Gomez, revient à la vie : vous pouvez le caresser et lui donner des friandises."
+        ],
+        "ru": [
+          "Играй за Джейсона: татуировка его. Ищи в Grayson чёрного кота: у магазина наживки, возле веломагазина или за Pay 'n' Spray.",
+          "Когда увидишь кота во второй раз, он исчезнет в облаке синего дыма. Если кот не появляется, поспи и вернись в другое время.",
+          "Ночью, лучше после 21:00, иди в Benson Real Estate к северо-востоку от магазина наживки. Отсканируй через WAiNK журнал под столом — откроется татуировка Zombie Deer.",
+          "Кот будет ждать снаружи. Иди за ним в лес к югу от городка, к кладбищу животных у SR-73.",
+          "Отсканируй через WAiNK алтарь среди могил, чтобы записать диковинку.",
+          "Ночью зажги последнюю незажжённую свечу. Кот Гомес оживёт: его можно погладить и угостить."
+        ],
+        "ja": [
+          "Jasonでプレイします（タトゥーはJason用）。Graysonで黒猫を探しましょう。釣り餌店の前、自転車店の近く、Pay 'n' Sprayの裏などに現れます。",
+          "2回目に猫を見つけると、青い煙とともに消えます。出てこなければ、寝て別の時間に来ましょう。",
+          "夜（できれば21時以降）、釣り餌店の北東にあるBenson Real Estateへ。机の下の雑誌をWAiNKでスキャンすると、タトゥーZombie Deerが解放されます。",
+          "猫が外で待っています。後を追って町の南の森、SR-73近くのペット霊園へ向かいます。",
+          "墓の間にある祭壇をWAiNKでスキャンし、キュリオシティに登録します。",
+          "夜に、まだ灯っていない最後のろうそくに火をつけます。猫のGomezが生き返り、なでたりおやつをあげたりできます。"
+        ],
+        "ko": [
+          "Jason으로 플레이하세요. 문신은 Jason 전용이에요. Grayson에서 검은 고양이를 찾으세요. 미끼 가게 앞, 자전거 가게 근처, Pay 'n' Spray 뒤에 나타나요.",
+          "고양이를 두 번째로 보면 파란 연기와 함께 사라져요. 안 나타나면 잠을 자고 다른 시간에 다시 오세요.",
+          "밤, 가급적 21시 이후에 미끼 가게 북동쪽의 Benson Real Estate로 가세요. 책상 밑 잡지를 WAiNK로 스캔하면 Zombie Deer 문신이 해금돼요.",
+          "고양이가 밖에서 기다려요. 따라서 마을 남쪽 숲, SR-73 근처의 애완동물 공동묘지로 가세요.",
+          "무덤 사이의 제단을 WAiNK로 스캔해 큐리오시티로 등록하세요.",
+          "밤에 아직 켜지지 않은 마지막 초에 불을 붙이세요. 고양이 Gomez가 되살아나고, 쓰다듬거나 간식을 줄 수 있어요."
+        ]
+      },
+      "map": [
+        {
+          "x": 372,
+          "y": 302,
+          "r": 16
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pet-sematery-easter-egg/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.gfinityesports.com/article/gta-6-pet-cemetery-easter-egg-unlock-zombie-deer-tattoo",
+          "source": "Gfinity",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-complete-the-pet-sematary-easter-egg-and-bring-the-ghost-cat-back-to-life/",
+          "source": "KeenGamer",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto wiki (read in browser 20.12): woods south of Grayson by SR-73, scan graves with WAiNK, Pet Sematary nod. Gfinity: black cat seen twice then vanishes in blue smoke, Benson Real Estate at night, scan item under desk = Zombie Deer tattoo, follow cat, light candles, Gomez revives. KeenGamer: cat outside bait shop / bike shop / Pay 'N' Spray, real estate after ~9 PM, tattoo is Jason's, light last candle at night. Loose cash in the office: one guide yes, one no, so not mentioned."
+    },
+    {
+      "id": "shoeless-keys-merman",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "The Merman of the Shoeless Keys: a permanent Focus boost",
+        "es": "El tritón de los Shoeless Keys: una mejora permanente de Concentración",
+        "pt-BR": "O tritão das Shoeless Keys: bônus permanente de Foco",
+        "de": "Der Meermann der Shoeless Keys: ein dauerhafter Fokus-Bonus",
+        "it": "Il tritone delle Shoeless Keys: un bonus permanente alla Concentrazione",
+        "fr": "Le triton des Shoeless Keys : un bonus de Concentration permanent",
+        "ru": "Русал на Shoeless Keys: постоянный бонус к фокусу",
+        "ja": "Shoeless Keysのマーマン：フォーカスが永久アップ",
+        "ko": "Shoeless Keys의 인어남: 영구 집중력 보너스"
+      },
+      "summary": {
+        "en": "An influencer in a sparkly mermaid tail films himself on a lonely island. Help with his shoot and your character gets a permanent bonus to Focus.",
+        "es": "Un influencer con una brillante cola de sirena se graba en una isla solitaria. Ayúdale con la sesión y tu personaje obtiene una mejora permanente de Concentración.",
+        "pt-BR": "Um influenciador com uma cauda de sereia brilhante se filma numa ilha isolada. Ajude na gravação e seu personagem ganha um bônus permanente de Foco.",
+        "de": "Ein Influencer mit glitzerndem Meerjungfrauenschwanz filmt sich auf einer einsamen Insel. Hilf ihm beim Dreh und deine Figur bekommt dauerhaft mehr Fokus.",
+        "it": "Un influencer con una coda da sirena luccicante si filma su un'isola solitaria. Aiutalo con le riprese e il tuo personaggio ottiene un bonus permanente alla Concentrazione.",
+        "fr": "Un influenceur en queue de sirène pailletée se filme sur une île isolée. Aidez-le pour son tournage et votre personnage gagne un bonus de Concentration permanent.",
+        "ru": "Инфлюенсер в блестящем русалочьем хвосте снимает себя на пустынном острове. Помоги ему со съёмкой, и твой герой навсегда получит прибавку к фокусу.",
+        "ja": "キラキラの人魚の尾をつけたインフルエンサーが、無人の島で自撮り配信をしています。撮影を手伝うと、キャラクターのフォーカスが永久に上がります。",
+        "ko": "반짝이는 인어 꼬리를 단 인플루언서가 외딴섬에서 자기 영상을 찍고 있어요. 촬영을 도와주면 캐릭터의 집중력이 영구히 올라가요."
+      },
+      "location": {
+        "en": "A small secluded island in the Shoeless Keys, northwest of Key Lento and west of Gambit Bay, Leonida Keys. Go by boat or jet ski.",
+        "es": "Una pequeña isla apartada en los Shoeless Keys, al noroeste de Key Lento y al oeste de Gambit Bay, Leonida Keys. Ve en barco o moto acuática.",
+        "pt-BR": "Uma pequena ilha isolada nas Shoeless Keys, a noroeste de Key Lento e a oeste de Gambit Bay, Leonida Keys. Vá de barco ou jet ski.",
+        "de": "Eine kleine abgelegene Insel in den Shoeless Keys, nordwestlich von Key Lento und westlich der Gambit Bay, Leonida Keys. Fahr mit Boot oder Jetski hin.",
+        "it": "Una piccola isola appartata nelle Shoeless Keys, a nord-ovest di Key Lento e a ovest di Gambit Bay, Leonida Keys. Vai in barca o moto d'acqua.",
+        "fr": "Une petite île isolée des Shoeless Keys, au nord-ouest de Key Lento et à l'ouest de Gambit Bay, Leonida Keys. Allez-y en bateau ou en jet-ski.",
+        "ru": "Маленький уединённый остров в Shoeless Keys, к северо-западу от Key Lento и к западу от Gambit Bay, Leonida Keys. Добирайся на лодке или гидроцикле.",
+        "ja": "Leonida Keys、Key Lentoの北西、Gambit Bayの西にあるShoeless Keysの小さな離島。ボートか水上バイクで行きます。",
+        "ko": "Leonida Keys, Key Lento 북서쪽이자 Gambit Bay 서쪽의 Shoeless Keys에 있는 작은 외딴섬. 보트나 제트스키로 가세요."
+      },
+      "reward": {
+        "en": "Permanent +3% Focus for the character who helped",
+        "es": "+3% permanente de Concentración para el personaje que ayudó",
+        "pt-BR": "+3% permanente de Foco para o personagem que ajudou",
+        "de": "Dauerhaft +3 % Fokus für die Figur, die geholfen hat",
+        "it": "+3% permanente alla Concentrazione per il personaggio che ha aiutato",
+        "fr": "+3 % de Concentration permanent pour le personnage qui a aidé",
+        "ru": "Постоянные +3% к фокусу для героя, который помог",
+        "ja": "手伝ったキャラクターのフォーカスが永久に+3%",
+        "ko": "도와준 캐릭터의 집중력 영구 +3%"
+      },
+      "steps": {
+        "en": [
+          "Go during the day: he shows up more often then.",
+          "Look for a pink tent, a camera on a tripod, a small boat and a man in a turquoise mermaid tail.",
+          "Talk to him and stay friendly. Don't walk in front of the camera or knock the tripod over, or he'll pick a fight.",
+          "When he asks, spray his tail with the water bottle. That character gets a permanent +3% to Focus."
+        ],
+        "es": [
+          "Ve de día: es cuando más suele aparecer.",
+          "Busca una tienda de campaña rosa, una cámara en un trípode, un barquito y un hombre con cola de sirena turquesa.",
+          "Habla con él y sé amable. No pases por delante de la cámara ni tires el trípode, o buscará pelea.",
+          "Cuando te lo pida, rocíale la cola con la botella de agua. Ese personaje gana un +3% permanente de Concentración."
+        ],
+        "pt-BR": [
+          "Vá durante o dia: é quando ele mais aparece.",
+          "Procure uma barraca rosa, uma câmera no tripé, um barquinho e um homem com cauda de sereia turquesa.",
+          "Fale com ele e seja simpático. Não passe na frente da câmera nem derrube o tripé, ou ele vai querer briga.",
+          "Quando ele pedir, borrife a cauda com a garrafa de água. Esse personagem ganha +3% permanente de Foco."
+        ],
+        "de": [
+          "Komm tagsüber: Dann taucht er häufiger auf.",
+          "Halte Ausschau nach einem pinken Zelt, einer Kamera auf einem Stativ, einem kleinen Boot und einem Mann mit türkisem Meerjungfrauenschwanz.",
+          "Sprich mit ihm und bleib freundlich. Lauf nicht vor die Kamera und wirf das Stativ nicht um, sonst sucht er Streit.",
+          "Wenn er darum bittet, besprüh seinen Schwanz mit der Wasserflasche. Diese Figur bekommt dauerhaft +3 % Fokus."
+        ],
+        "it": [
+          "Vai di giorno: è allora che compare più spesso.",
+          "Cerca una tenda rosa, una videocamera su un treppiede, una barchetta e un uomo con una coda da sirena turchese.",
+          "Parlagli e sii gentile. Non passare davanti alla telecamera e non far cadere il treppiede, o attaccherà briga.",
+          "Quando te lo chiede, spruzzagli la coda con la bottiglia d'acqua. Quel personaggio ottiene +3% permanente alla Concentrazione."
+        ],
+        "fr": [
+          "Venez en journée : il apparaît plus souvent.",
+          "Cherchez une tente rose, une caméra sur trépied, un petit bateau et un homme en queue de sirène turquoise.",
+          "Parlez-lui et restez aimable. Ne passez pas devant la caméra et ne renversez pas le trépied, sinon il cherchera la bagarre.",
+          "Quand il vous le demande, aspergez sa queue avec la bouteille d'eau. Ce personnage gagne +3 % de Concentration de façon permanente."
+        ],
+        "ru": [
+          "Приплывай днём: так он появляется чаще.",
+          "Ищи розовую палатку, камеру на штативе, небольшую лодку и мужчину в бирюзовом русалочьем хвосте.",
+          "Поговори с ним и будь дружелюбен. Не проходи перед камерой и не роняй штатив, иначе он полезет в драку.",
+          "Когда попросит, побрызгай ему на хвост из бутылки с водой. Этот герой навсегда получит +3% к фокусу."
+        ],
+        "ja": [
+          "昼間に行きましょう。昼のほうが出現しやすいです。",
+          "ピンクのテント、三脚のカメラ、小さなボート、ターコイズの人魚の尾をつけた男性が目印です。",
+          "話しかけて友好的に接します。カメラの前を横切ったり三脚を倒したりすると、ケンカになります。",
+          "頼まれたら、水のボトルで尾にスプレーしてあげます。そのキャラクターのフォーカスが永久に+3%されます。"
+        ],
+        "ko": [
+          "낮에 가세요. 낮에 더 자주 나타나요.",
+          "분홍 텐트, 삼각대 위 카메라, 작은 보트, 청록색 인어 꼬리를 단 남자를 찾으세요.",
+          "말을 걸고 친절하게 대하세요. 카메라 앞을 지나가거나 삼각대를 넘어뜨리면 싸움을 걸어요.",
+          "부탁하면 물병으로 꼬리에 물을 뿌려 주세요. 그 캐릭터의 집중력이 영구히 +3% 올라가요."
+        ]
+      },
+      "map": [
+        {
+          "x": 598,
+          "y": 1082,
+          "r": 26
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/merman-easter-egg/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-merman-get-a-permanent-focus-stat-boost",
+          "source": "Gfinity",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto wiki (read in browser 20.12): influencer in a mermaid tail on a secluded island in the Shoeless Keys, NW of Key Lento; asks to be sprayed with water; ruining the shoot makes him hostile. Gfinity: NW of Key Lento, W of Gambit Bay, daytime more likely, pink tent, tripod, Rainbow Ripped L20S boat, spraying gives a permanent +3% Focus to the character who did it. Noobfeed (search only): some players found him further west, so the pin is a search area."
+    },
+    {
+      "id": "key-lento-immortal-man",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "The Immortal Man: don't stare through the scope",
+        "es": "El hombre inmortal: no lo mires por la mira",
+        "pt-BR": "O homem imortal: não encare pela mira",
+        "de": "Der unsterbliche Mann: Starr ihn nicht durchs Zielfernrohr an",
+        "it": "L'uomo immortale: non fissarlo nel mirino",
+        "fr": "L'homme immortel : ne le fixez pas dans la lunette",
+        "ru": "Бессмертный человек: не смотри на него в прицел",
+        "ja": "不死身の男：スコープで見つめるな",
+        "ko": "불사신 남자: 조준경으로 쳐다보지 마세요"
+      },
+      "summary": {
+        "en": "Watch the houses below a Key Lento radio tower through a sniper scope and one ordinary-looking man stares back. Then he comes for you, and bullets don't stop him.",
+        "es": "Observa con una mira de francotirador las casas bajo una torre de radio de Key Lento y un hombre de aspecto normal te devolverá la mirada. Luego irá a por ti, y las balas no lo detienen.",
+        "pt-BR": "Observe pela mira de um sniper as casas abaixo de uma torre de rádio em Key Lento e um homem comum vai te encarar de volta. Depois ele vem atrás de você, e balas não o param.",
+        "de": "Beobachte die Häuser unter einem Funkturm in Key Lento durch ein Scharfschützenvisier, und ein ganz normal aussehender Mann starrt zurück. Dann kommt er dich holen, und Kugeln halten ihn nicht auf.",
+        "it": "Osserva col mirino da cecchino le case sotto una torre radio di Key Lento e un uomo dall'aria normale ricambierà lo sguardo. Poi verrà a prenderti, e i proiettili non lo fermano.",
+        "fr": "Observez à la lunette de sniper les maisons au pied d'une tour radio de Key Lento et un homme ordinaire vous rendra votre regard. Puis il viendra vous chercher, et les balles ne l'arrêtent pas.",
+        "ru": "Посмотри в снайперский прицел на дома под радиовышкой в Key Lento — и один обычный с виду мужчина посмотрит на тебя в ответ. Потом он придёт за тобой, и пули его не берут.",
+        "ja": "Key Lentoの電波塔からスナイパースコープで下の家々をのぞくと、普通に見える男がこちらを見返してきます。そして襲いに来ますが、銃弾は効きません。",
+        "ko": "Key Lento 전파탑에서 저격 조준경으로 아래 집들을 보면 평범해 보이는 남자가 이쪽을 마주 봐요. 그러고는 쫓아오는데, 총알이 통하지 않아요."
+      },
+      "location": {
+        "en": "Key Lento, Leonida Keys: the radio tower at the Badger building near Jason's house. He is seen on the house decks below, near Donnie's Caravan, but can turn up elsewhere too.",
+        "es": "Key Lento, Leonida Keys: la torre de radio del edificio Badger, cerca de la casa de Jason. Se le ve en las terrazas de las casas de abajo, cerca de Donnie's Caravan, aunque puede aparecer en otros sitios.",
+        "pt-BR": "Key Lento, Leonida Keys: a torre de rádio do prédio da Badger, perto da casa do Jason. Ele aparece nos decks das casas abaixo, perto do Donnie's Caravan, mas pode surgir em outros lugares.",
+        "de": "Key Lento, Leonida Keys: der Funkturm am Badger-Gebäude nahe Jasons Haus. Man sieht ihn auf den Terrassen der Häuser darunter, nahe Donnie's Caravan, er kann aber auch anderswo auftauchen.",
+        "it": "Key Lento, Leonida Keys: la torre radio dell'edificio Badger vicino alla casa di Jason. Lo si vede sulle terrazze delle case sottostanti, vicino a Donnie's Caravan, ma può comparire anche altrove.",
+        "fr": "Key Lento, Leonida Keys : la tour radio du bâtiment Badger, près de la maison de Jason. On le voit sur les terrasses des maisons en contrebas, près de Donnie's Caravan, mais il peut apparaître ailleurs.",
+        "ru": "Key Lento, Leonida Keys: радиовышка у здания Badger рядом с домом Джейсона. Его видят на террасах домов внизу, возле Donnie's Caravan, но он может появиться и в других местах.",
+        "ja": "Leonida KeysのKey Lento。Jasonの家の近く、Badgerの建物の電波塔。下の家々のデッキ（Donnie's Caravanの近く）で見られますが、ほかの場所に現れることもあります。",
+        "ko": "Leonida Keys의 Key Lento. Jason 집 근처 Badger 건물의 전파탑이에요. 아래쪽 집 데크(Donnie's Caravan 근처)에서 보이지만 다른 곳에 나타나기도 해요."
+      },
+      "reward": {
+        "en": "One of the creepiest encounters in the game, plus a sniper rifle and a parachute on the tower",
+        "es": "Uno de los encuentros más escalofriantes del juego, además de un rifle de francotirador y un paracaídas en la torre",
+        "pt-BR": "Um dos encontros mais assustadores do jogo, além de um rifle de sniper e um paraquedas na torre",
+        "de": "Eine der gruseligsten Begegnungen im Spiel, dazu ein Scharfschützengewehr und ein Fallschirm auf dem Turm",
+        "it": "Uno degli incontri più inquietanti del gioco, più un fucile da cecchino e un paracadute sulla torre",
+        "fr": "L'une des rencontres les plus glaçantes du jeu, plus un fusil de sniper et un parachute sur la tour",
+        "ru": "Одна из самых жутких встреч в игре, а ещё снайперская винтовка и парашют на вышке",
+        "ja": "ゲーム屈指の不気味な遭遇、さらに塔のスナイパーライフルとパラシュート",
+        "ko": "게임에서 손꼽히게 오싹한 만남, 그리고 탑 위의 저격총과 낙하산"
+      },
+      "steps": {
+        "en": [
+          "Go through the chain-link gate at the Badger building, open the door with the electrical warning and climb the wall ladder to the balcony.",
+          "Keep climbing to the top platform and take the sniper rifle and the parachute lying there.",
+          "Scope the decks and streets below for a man in a light blue shirt and white shorts.",
+          "He looks straight at you and draws a finger across his throat. A tense sound plays.",
+          "He runs to the tower and climbs after you. Don't look away from him: if he reaches you, he kills you in one hit.",
+          "Jump off with the parachute and glide away until the music fades."
+        ],
+        "es": [
+          "Cruza la verja metálica del edificio Badger, abre la puerta con el aviso eléctrico y sube por la escalera de la pared hasta el balcón.",
+          "Sigue subiendo a la plataforma superior y coge el rifle de francotirador y el paracaídas que hay allí.",
+          "Busca con la mira, en las terrazas y calles de abajo, a un hombre con camisa azul claro y pantalón corto blanco.",
+          "Te mira fijamente y se pasa un dedo por el cuello. Suena un ruido inquietante.",
+          "Corre hacia la torre y sube a por ti. No dejes de mirarlo: si te alcanza, te mata de un golpe.",
+          "Salta con el paracaídas y planea lejos hasta que se apague la música."
+        ],
+        "pt-BR": [
+          "Passe pelo portão de tela do prédio da Badger, abra a porta com o aviso elétrico e suba pela escada da parede até a sacada.",
+          "Continue subindo até a plataforma do topo e pegue o rifle de sniper e o paraquedas que estão lá.",
+          "Procure com a mira, nos decks e ruas abaixo, um homem de camisa azul-clara e bermuda branca.",
+          "Ele te encara e passa o dedo pelo pescoço. Toca um som tenso.",
+          "Ele corre até a torre e sobe atrás de você. Não tire os olhos dele: se te alcançar, mata com um golpe.",
+          "Pule de paraquedas e plane para longe até a música sumir."
+        ],
+        "de": [
+          "Geh durch das Maschendrahttor am Badger-Gebäude, öffne die Tür mit dem Stromwarnschild und klettere die Wandleiter zum Balkon hoch.",
+          "Klettere weiter zur obersten Plattform und nimm das Scharfschützengewehr und den Fallschirm, die dort liegen.",
+          "Such mit dem Visier auf den Terrassen und Straßen darunter einen Mann mit hellblauem Hemd und weißen Shorts.",
+          "Er schaut dich direkt an und fährt sich mit dem Finger über die Kehle. Ein bedrohlicher Ton erklingt.",
+          "Er rennt zum Turm und klettert dir nach. Schau nicht weg: Erreicht er dich, tötet er dich mit einem Schlag.",
+          "Spring mit dem Fallschirm ab und gleite davon, bis die Musik verklingt."
+        ],
+        "it": [
+          "Passa dal cancello in rete dell'edificio Badger, apri la porta con l'avviso di pericolo elettrico e sali la scala a muro fino al balcone.",
+          "Continua a salire fino alla piattaforma in cima e prendi il fucile da cecchino e il paracadute che trovi lì.",
+          "Cerca col mirino, sulle terrazze e nelle strade sotto, un uomo con camicia azzurra e pantaloncini bianchi.",
+          "Ti guarda dritto e si passa un dito sulla gola. Parte un suono inquietante.",
+          "Corre verso la torre e si arrampica verso di te. Non distogliere lo sguardo: se ti raggiunge, ti uccide con un colpo.",
+          "Lanciati col paracadute e plana via finché la musica non svanisce."
+        ],
+        "fr": [
+          "Passez le portail grillagé du bâtiment Badger, ouvrez la porte avec l'avertissement électrique et grimpez l'échelle murale jusqu'au balcon.",
+          "Continuez jusqu'à la plateforme du sommet et prenez le fusil de sniper et le parachute qui s'y trouvent.",
+          "Cherchez à la lunette, sur les terrasses et rues en contrebas, un homme en chemise bleu clair et short blanc.",
+          "Il vous fixe et se passe un doigt sur la gorge. Un son angoissant retentit.",
+          "Il court vers la tour et grimpe vers vous. Ne détournez pas le regard : s'il vous atteint, il vous tue d'un coup.",
+          "Sautez en parachute et planez au loin jusqu'à ce que la musique s'arrête."
+        ],
+        "ru": [
+          "Пройди через сетчатые ворота у здания Badger, открой дверь с табличкой об опасности тока и залезь по настенной лестнице на балкон.",
+          "Поднимайся дальше на верхнюю площадку и забери лежащие там снайперскую винтовку и парашют.",
+          "Ищи в прицел на террасах и улицах внизу мужчину в светло-голубой рубашке и белых шортах.",
+          "Он посмотрит прямо на тебя и проведёт пальцем по горлу. Зазвучит тревожный звук.",
+          "Он бежит к вышке и лезет за тобой. Не отводи от него взгляд: если доберётся, убьёт с одного удара.",
+          "Прыгай с парашютом и улетай, пока не стихнет музыка."
+        ],
+        "ja": [
+          "Badgerの建物の金網の門を通り、感電注意のドアを開けて、壁のはしごでバルコニーまで登ります。",
+          "さらに最上部の足場まで登り、そこにあるスナイパーライフルとパラシュートを取ります。",
+          "スコープで下のデッキや通りをのぞき、水色のシャツに白い短パンの男を探します。",
+          "男はこちらをじっと見つめ、首を切るしぐさをします。不穏な音が鳴ります。",
+          "男は塔へ走ってきてよじ登ってきます。目をそらさないこと。追いつかれると一撃で殺されます。",
+          "パラシュートで飛び降り、音楽が消えるまで遠くへ滑空しましょう。"
+        ],
+        "ko": [
+          "Badger 건물의 철망 문을 지나 감전 경고가 붙은 문을 열고 벽 사다리로 발코니까지 올라가세요.",
+          "꼭대기 발판까지 계속 올라가 거기 있는 저격총과 낙하산을 챙기세요.",
+          "조준경으로 아래쪽 데크와 거리에서 하늘색 셔츠에 흰 반바지를 입은 남자를 찾으세요.",
+          "그가 정면으로 쳐다보며 손가락으로 목을 긋는 시늉을 해요. 불길한 소리가 나요.",
+          "그는 탑으로 달려와 기어올라와요. 눈을 떼지 마세요. 따라잡히면 한 방에 죽어요.",
+          "낙하산으로 뛰어내려 음악이 멈출 때까지 멀리 활공하세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 588,
+          "y": 1156,
+          "r": 16
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/immortal-man-easter-egg/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.notebookcheck.net/GTA-6-has-an-unkillable-NPC-that-hunts-down-players-but-there-might-be-way-to-kill-him.1458771.0.html",
+          "source": "Notebookcheck",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+          "source": "GTA BOOM",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto wiki (read in browser 20.12): man in a light blue shirt and white shorts on a house deck near Donnie's Caravan, south Key Lento, seen from a tower with a sniper; throat-slit gesture, then hunts you; also seen elsewhere. GTA BOOM: Badger building radio tower near Jason's house, gate, warning door, wall ladder, SM-69 sniper and parachute on top, looking away = one-hit kill, escape by parachute until the music fades. Notebookcheck: same tower, shots don't kill him; a commenter claims he can be killed while climbing after you parachute (unverified, left out)."
+    },
+    {
+      "id": "braithwaite-manor-doghouse",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "Braithwaite Manor as a dog house",
+        "es": "La mansión Braithwaite convertida en caseta de perro",
+        "pt-BR": "A mansão Braithwaite virou casinha de cachorro",
+        "de": "Braithwaite Manor als Hundehütte",
+        "it": "Braithwaite Manor in versione cuccia",
+        "fr": "Le manoir Braithwaite en niche pour chien",
+        "ru": "Поместье Брейтуэйтов в виде собачьей будки",
+        "ja": "犬小屋になったブレイスウェイト邸",
+        "ko": "개집이 된 브레이스웨이트 저택"
+      },
+      "summary": {
+        "en": "A poodle in Capri lives in a tiny copy of Braithwaite Manor from Red Dead Redemption 2. Climb onto its roof for a collectible card.",
+        "es": "Una caniche de Capri vive en una copia en miniatura de la mansión Braithwaite de Red Dead Redemption 2. Sube a su tejado para coger una carta coleccionable.",
+        "pt-BR": "Uma poodle em Capri mora numa cópia em miniatura da mansão Braithwaite de Red Dead Redemption 2. Suba no telhado para pegar um card colecionável.",
+        "de": "Ein Pudel in Capri wohnt in einer Miniaturkopie von Braithwaite Manor aus Red Dead Redemption 2. Kletter aufs Dach, dort liegt eine Sammelkarte.",
+        "it": "Una barboncina di Capri vive in una copia in miniatura di Braithwaite Manor da Red Dead Redemption 2. Sali sul tetto per una carta collezionabile.",
+        "fr": "Une caniche de Capri vit dans une copie miniature du manoir Braithwaite de Red Dead Redemption 2. Montez sur le toit pour une carte à collectionner.",
+        "ru": "Пудель в Capri живёт в крошечной копии поместья Брейтуэйтов из Red Dead Redemption 2. Залезь на крышу — там коллекционная карточка.",
+        "ja": "Capriのプードルが、『レッド・デッド・リデンプション2』のブレイスウェイト邸のミニチュアに住んでいます。屋根に登るとコレクションカードがあります。",
+        "ko": "Capri의 푸들이 『레드 데드 리뎀션 2』의 브레이스웨이트 저택 축소판에 살고 있어요. 지붕에 올라가면 수집 카드가 있어요."
+      },
+      "location": {
+        "en": "Western tip of Capri, Mariana County: the yellow villa at the end of Coconut Cove Ct. The dog house is in the back garden.",
+        "es": "Extremo oeste de Capri, Mariana County: la villa amarilla al final de Coconut Cove Ct. La caseta está en el jardín trasero.",
+        "pt-BR": "Ponta oeste de Capri, Mariana County: a mansão amarela no fim da Coconut Cove Ct. A casinha fica no quintal dos fundos.",
+        "de": "Westspitze von Capri, Mariana County: die gelbe Villa am Ende des Coconut Cove Ct. Die Hundehütte steht im Garten hinter dem Haus.",
+        "it": "Punta occidentale di Capri, Mariana County: la villa gialla in fondo a Coconut Cove Ct. La cuccia è nel giardino sul retro.",
+        "fr": "Pointe ouest de Capri, Mariana County : la villa jaune au bout de Coconut Cove Ct. La niche est dans le jardin à l'arrière.",
+        "ru": "Западная оконечность Capri, Mariana County: жёлтая вилла в конце Coconut Cove Ct. Будка стоит в саду за домом.",
+        "ja": "Mariana County、Capriの西端。Coconut Cove Ctの突き当たりにある黄色い邸宅。犬小屋は裏庭にあります。",
+        "ko": "Mariana County Capri 서쪽 끝. Coconut Cove Ct 끝의 노란 빌라예요. 개집은 뒷마당에 있어요."
+      },
+      "reward": {
+        "en": "Ratface collectible card and a Red Dead Redemption 2 reference",
+        "es": "Carta coleccionable Ratface y una referencia a Red Dead Redemption 2",
+        "pt-BR": "Card colecionável Ratface e uma referência a Red Dead Redemption 2",
+        "de": "Sammelkarte Ratface und eine Anspielung auf Red Dead Redemption 2",
+        "it": "Carta collezionabile Ratface e un riferimento a Red Dead Redemption 2",
+        "fr": "Carte à collectionner Ratface et un clin d'œil à Red Dead Redemption 2",
+        "ru": "Коллекционная карточка Ratface и отсылка к Red Dead Redemption 2",
+        "ja": "コレクションカードRatfaceと『レッド・デッド・リデンプション2』へのオマージュ",
+        "ko": "수집 카드 Ratface와 『레드 데드 리뎀션 2』 오마주"
+      },
+      "steps": {
+        "en": [
+          "Drive to the end of Coconut Cove Ct and find the yellow villa.",
+          "Walk around the house past the pool and the bar to the back garden.",
+          "The dog house has white columns, green shutters, three dormer windows and Gertrude's nameplate.",
+          "Walk up the wooden ramp on its side to the roof and pick up the Ratface collectible card.",
+          "Optional: the garage holds a Pfister Buttermilk Comet Retro and a pistol in its front trunk. You need the Snap Gun, Advanced Tracker and Key Cloner to take the car."
+        ],
+        "es": [
+          "Ve hasta el final de Coconut Cove Ct y busca la villa amarilla.",
+          "Rodea la casa pasando la piscina y el bar hasta el jardín trasero.",
+          "La caseta tiene columnas blancas, contraventanas verdes, tres buhardillas y la placa con el nombre de Gertrude.",
+          "Sube por la rampa de madera del lateral hasta el tejado y coge la carta coleccionable Ratface.",
+          "Opcional: en el garaje hay un Pfister Buttermilk Comet Retro con una pistola en el maletero delantero. Para llevarte el coche necesitas la Snap Gun, el Advanced Tracker y el Key Cloner."
+        ],
+        "pt-BR": [
+          "Vá até o fim da Coconut Cove Ct e encontre a mansão amarela.",
+          "Dê a volta na casa passando pela piscina e pelo bar até o quintal dos fundos.",
+          "A casinha tem colunas brancas, janelas verdes, três águas-furtadas e a plaquinha com o nome da Gertrude.",
+          "Suba pela rampa de madeira na lateral até o telhado e pegue o card colecionável Ratface.",
+          "Opcional: na garagem há um Pfister Buttermilk Comet Retro com uma pistola no porta-malas dianteiro. Para levar o carro você precisa da Snap Gun, do Advanced Tracker e do Key Cloner."
+        ],
+        "de": [
+          "Fahr ans Ende des Coconut Cove Ct zur gelben Villa.",
+          "Geh ums Haus, vorbei an Pool und Bar, in den hinteren Garten.",
+          "Die Hundehütte hat weiße Säulen, grüne Fensterläden, drei Gauben und Gertrudes Namensschild.",
+          "Geh die Holzrampe an der Seite aufs Dach und nimm die Sammelkarte Ratface.",
+          "Optional: In der Garage steht ein Pfister Buttermilk Comet Retro mit einer Pistole im vorderen Kofferraum. Für das Auto brauchst du Snap Gun, Advanced Tracker und Key Cloner."
+        ],
+        "it": [
+          "Vai in fondo a Coconut Cove Ct e trova la villa gialla.",
+          "Gira intorno alla casa, oltre la piscina e il bar, fino al giardino sul retro.",
+          "La cuccia ha colonne bianche, persiane verdi, tre abbaini e la targhetta con il nome di Gertrude.",
+          "Sali la rampa di legno sul lato fino al tetto e prendi la carta collezionabile Ratface.",
+          "Facoltativo: nel garage c'è una Pfister Buttermilk Comet Retro con una pistola nel bagagliaio anteriore. Per prendere l'auto servono Snap Gun, Advanced Tracker e Key Cloner."
+        ],
+        "fr": [
+          "Allez au bout de Coconut Cove Ct et trouvez la villa jaune.",
+          "Faites le tour de la maison, passez la piscine et le bar jusqu'au jardin arrière.",
+          "La niche a des colonnes blanches, des volets verts, trois lucarnes et la plaque au nom de Gertrude.",
+          "Montez la rampe en bois sur le côté jusqu'au toit et prenez la carte Ratface.",
+          "Facultatif : le garage abrite une Pfister Buttermilk Comet Retro avec un pistolet dans le coffre avant. Pour prendre la voiture, il faut le Snap Gun, l'Advanced Tracker et le Key Cloner."
+        ],
+        "ru": [
+          "Доезжай до конца Coconut Cove Ct и найди жёлтую виллу.",
+          "Обойди дом мимо бассейна и бара в задний сад.",
+          "У будки белые колонны, зелёные ставни, три мансардных окна и табличка с именем Гертруды.",
+          "Поднимись по деревянному пандусу сбоку на крышу и забери коллекционную карточку Ratface.",
+          "По желанию: в гараже стоит Pfister Buttermilk Comet Retro, а в его переднем багажнике лежит пистолет. Чтобы забрать машину, нужны Snap Gun, Advanced Tracker и Key Cloner."
+        ],
+        "ja": [
+          "Coconut Cove Ctの突き当たりまで行き、黄色い邸宅を見つけます。",
+          "プールとバーの横を通って家の裏庭へ回ります。",
+          "白い柱、緑のよろい戸、3つの屋根窓、Gertrudeの名札がある犬小屋です。",
+          "横の木のスロープから屋根に登り、コレクションカードRatfaceを拾います。",
+          "任意：ガレージにはPfister Buttermilk Comet Retroがあり、フロントトランクに拳銃が入っています。車を持ち出すにはSnap Gun、Advanced Tracker、Key Clonerが必要です。"
+        ],
+        "ko": [
+          "Coconut Cove Ct 끝까지 가서 노란 빌라를 찾으세요.",
+          "수영장과 바를 지나 집 뒷마당으로 돌아가세요.",
+          "흰 기둥, 초록 덧창, 지붕창 세 개, Gertrude 이름표가 있는 개집이에요.",
+          "옆의 나무 경사로로 지붕에 올라가 수집 카드 Ratface를 챙기세요.",
+          "선택: 차고에 Pfister Buttermilk Comet Retro가 있고 앞 트렁크에 권총이 있어요. 차를 가져가려면 Snap Gun, Advanced Tracker, Key Cloner가 필요해요."
+        ]
+      },
+      "map": [
+        {
+          "x": 246,
+          "y": 738,
+          "r": 16
+        }
+      ],
+      "free": true,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/braithwaite-manor/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-red-dead-redemption-2-manor",
+          "source": "Gfinity",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto wiki (read in browser 20.12): Braithwaite Manor (RDR2) rebuilt as the dog house of poodle Gertrude in a Capri backyard; Ratface collectible card on its roof. Gfinity: western tip of Capri, end of Coconut Cove Ct, yellow villa, behind the house past pool and bar; ramp on the side to the roof; garage holds a Pfister Buttermilk Comet Retro (Snap Gun, Advanced Tracker and Key Cloner) and a pistol in the front trunk. GTA BOOM (search only): petting Gertrude gives a Focus buff, left out."
+    },
+    {
+      "id": "gloriana-kraken",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "The Kraken on the seabed",
+        "es": "El Kraken del fondo marino",
+        "pt-BR": "O Kraken no fundo do mar",
+        "de": "Der Krake auf dem Meeresgrund",
+        "it": "Il Kraken sul fondale",
+        "fr": "Le Kraken des fonds marins",
+        "ru": "Кракен на дне океана",
+        "ja": "海底のクラーケン",
+        "ko": "해저의 크라켄"
+      },
+      "summary": {
+        "en": "Far off the coast, a giant octopus sculpture wraps its tentacles around a sunken ship. You can only see it by diving down to the seabed.",
+        "es": "Lejos de la costa, una escultura de pulpo gigante envuelve con sus tentáculos un barco hundido. Solo puedes verla buceando hasta el fondo.",
+        "pt-BR": "Longe da costa, uma escultura de polvo gigante envolve um navio afundado com seus tentáculos. Só dá para ver mergulhando até o fundo.",
+        "de": "Weit vor der Küste umschlingt eine riesige Krakenskulptur ein gesunkenes Schiff. Du siehst sie nur, wenn du bis zum Grund tauchst.",
+        "it": "Lontano dalla costa, una scultura di polpo gigante avvolge con i tentacoli una nave affondata. La vedi solo immergendoti fino al fondale.",
+        "fr": "Loin des côtes, une sculpture de pieuvre géante enserre une épave de ses tentacules. On ne la voit qu'en plongeant jusqu'au fond.",
+        "ru": "Далеко от берега скульптура гигантского осьминога обвивает щупальцами затонувший корабль. Увидеть её можно, только нырнув на дно.",
+        "ja": "沖合の海底で、巨大なタコの彫刻が沈没船に触手を巻きつけています。海底まで潜らないと見えません。",
+        "ko": "먼 바다 밑에서 거대한 문어 조형물이 침몰선을 촉수로 감싸고 있어요. 바닥까지 잠수해야만 볼 수 있어요."
+      },
+      "location": {
+        "en": "Open sea southeast of Gloriana Key, off Vice City. It isn't marked on the map.",
+        "es": "Mar abierto al sureste de Gloriana Key, frente a Vice City. No aparece en el mapa.",
+        "pt-BR": "Mar aberto a sudeste de Gloriana Key, na costa de Vice City. Não aparece no mapa.",
+        "de": "Offenes Meer südöstlich von Gloriana Key vor Vice City. Auf der Karte nicht markiert.",
+        "it": "Mare aperto a sud-est di Gloriana Key, al largo di Vice City. Non è segnato sulla mappa.",
+        "fr": "En pleine mer au sud-est de Gloriana Key, au large de Vice City. Rien n'est indiqué sur la carte.",
+        "ru": "Открытое море к юго-востоку от Gloriana Key у берегов Vice City. На карте не отмечено.",
+        "ja": "Vice City沖、Gloriana Keyの南東の外洋。マップには表示されません。",
+        "ko": "Vice City 앞바다, Gloriana Key 남동쪽 먼바다. 지도에는 표시되지 않아요."
+      },
+      "reward": {
+        "en": "A great underwater sight for your screenshots",
+        "es": "Una gran estampa submarina para tus capturas",
+        "pt-BR": "Uma ótima vista submarina para suas capturas",
+        "de": "Ein toller Unterwasseranblick für deine Screenshots",
+        "it": "Uno splendido scorcio subacqueo per i tuoi screenshot",
+        "fr": "Un superbe spectacle sous-marin pour vos captures",
+        "ru": "Отличный подводный вид для скриншотов",
+        "ja": "スクリーンショット映えする海中の光景",
+        "ko": "스크린샷 찍기 좋은 멋진 수중 풍경"
+      },
+      "steps": {
+        "en": [
+          "Take a boat from the Gloriana Key docks. Some boats there already carry scuba gear.",
+          "Sail southeast, away from the shallow water around the islands.",
+          "Put on the scuba gear and dive down to the seabed.",
+          "Look for a large shipwreck: the Kraken's tentacles are wrapped around it."
+        ],
+        "es": [
+          "Coge un barco en los muelles de Gloriana Key. Algunos ya llevan equipo de buceo.",
+          "Navega hacia el sureste, lejos de las aguas poco profundas de las islas.",
+          "Ponte el equipo de buceo y baja hasta el fondo.",
+          "Busca un gran barco hundido: los tentáculos del Kraken lo rodean."
+        ],
+        "pt-BR": [
+          "Pegue um barco no cais de Gloriana Key. Alguns já têm equipamento de mergulho.",
+          "Navegue para sudeste, longe da água rasa em volta das ilhas.",
+          "Coloque o equipamento de mergulho e desça até o fundo.",
+          "Procure um grande navio naufragado: os tentáculos do Kraken o envolvem."
+        ],
+        "de": [
+          "Nimm ein Boot an den Docks von Gloriana Key. Manche haben schon Tauchausrüstung an Bord.",
+          "Fahr nach Südosten, weg vom flachen Wasser um die Inseln.",
+          "Leg die Tauchausrüstung an und tauch zum Grund.",
+          "Such ein großes Schiffswrack: Die Tentakel des Kraken umschlingen es."
+        ],
+        "it": [
+          "Prendi una barca alle banchine di Gloriana Key. Alcune hanno già l'attrezzatura da sub.",
+          "Naviga verso sud-est, lontano dalle acque basse intorno alle isole.",
+          "Indossa l'attrezzatura da sub e scendi sul fondale.",
+          "Cerca un grande relitto: i tentacoli del Kraken lo avvolgono."
+        ],
+        "fr": [
+          "Prenez un bateau aux quais de Gloriana Key. Certains ont déjà un équipement de plongée.",
+          "Naviguez vers le sud-est, loin des eaux peu profondes autour des îles.",
+          "Enfilez l'équipement de plongée et descendez jusqu'au fond.",
+          "Cherchez une grande épave : les tentacules du Kraken l'enserrent."
+        ],
+        "ru": [
+          "Возьми лодку у причалов Gloriana Key. На некоторых уже есть акваланг.",
+          "Плыви на юго-восток, подальше от мелководья вокруг островов.",
+          "Надень акваланг и опустись на дно.",
+          "Ищи большой затонувший корабль: его обвивают щупальца Кракена."
+        ],
+        "ja": [
+          "Gloriana Keyの埠頭でボートを手に入れます。スキューバ装備を積んだボートもあります。",
+          "島周辺の浅瀬を離れ、南東へ進みます。",
+          "スキューバ装備をつけて海底まで潜ります。",
+          "大きな沈没船を探しましょう。クラーケンの触手が巻きついています。"
+        ],
+        "ko": [
+          "Gloriana Key 부두에서 보트를 구하세요. 스쿠버 장비가 실린 보트도 있어요.",
+          "섬 주변 얕은 바다를 벗어나 남동쪽으로 가세요.",
+          "스쿠버 장비를 착용하고 바닥까지 잠수하세요.",
+          "큰 난파선을 찾으세요. 크라켄의 촉수가 감고 있어요."
+        ]
+      },
+      "map": [
+        {
+          "x": 848,
+          "y": 912,
+          "r": 30
+        }
+      ],
+      "free": true,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.noobfeed.com/articles/gta-6-kraken-easter-egg",
+          "source": "NoobFeed",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto wiki (read in browser 20.12): Kraken wrapped around a sunken ship SE of Gloriana Key, needs boat and scuba gear, not marked on the map. Noobfeed (30.11): directly SE of Gloriana Key, boats at the Gloriana Key docks, one may already carry scuba gear, no mission needed, no reward; it's a steel-frame sculpture. Some guides count it as an Underwater Discovery (number 32 of 33); not confirmed, left out."
+    },
+    {
+      "id": "decor-district-painted-tunnel",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "The painted tunnel: a Road Runner trap",
+        "es": "El túnel pintado: una trampa del Correcaminos",
+        "pt-BR": "O túnel pintado: uma armadilha do Papa-Léguas",
+        "de": "Der gemalte Tunnel: eine Road-Runner-Falle",
+        "it": "Il tunnel dipinto: una trappola alla Beep Beep",
+        "fr": "Le tunnel peint : un piège à la Bip Bip",
+        "ru": "Нарисованный тоннель: ловушка как в «Дорожном бегуне»",
+        "ja": "描かれたトンネル：ロードランナーの罠",
+        "ko": "그려진 터널: 로드러너의 함정"
+      },
+      "summary": {
+        "en": "A Vice City mural paints a road running under a bridge so well that drivers try to use it. It's a solid wall, just like the Looney Tunes gag.",
+        "es": "Un mural de Vice City pinta una carretera bajo un puente tan bien que los conductores intentan usarla. Es una pared sólida, como en el gag de los Looney Tunes.",
+        "pt-BR": "Um mural em Vice City pinta uma estrada passando sob uma ponte tão bem que motoristas tentam usá-la. É uma parede sólida, igual à piada dos Looney Tunes.",
+        "de": "Ein Wandbild in Vice City zeigt eine Straße unter einer Brücke so echt, dass Fahrer hineinfahren wollen. Es ist eine massive Wand, genau wie im Looney-Tunes-Gag.",
+        "it": "Un murale di Vice City dipinge una strada sotto un ponte così bene che i guidatori provano a imboccarla. È un muro solido, proprio come nella gag dei Looney Tunes.",
+        "fr": "Une fresque de Vice City peint une route sous un pont si réaliste que les conducteurs tentent de l'emprunter. C'est un mur plein, comme dans le gag des Looney Tunes.",
+        "ru": "Мурал в Vice City так правдоподобно изображает дорогу под мостом, что водители пытаются в неё заехать. Это сплошная стена, как в гэге из Looney Tunes.",
+        "ja": "Vice Cityの壁画が橋の下へ続く道路をリアルに描いていて、ドライバーが思わず突っ込みます。ルーニー・テューンズのギャグと同じく、ただの壁です。",
+        "ko": "Vice City의 벽화가 다리 밑으로 이어지는 도로를 너무 그럴듯하게 그려서 운전자들이 들어가려 해요. 루니 툰 개그처럼 그냥 단단한 벽이에요."
+      },
+      "location": {
+        "en": "Decor District, Vice City: about 160 m southeast of the Fufu clothing store, toward the gas station.",
+        "es": "Decor District, Vice City: unos 160 m al sureste de la tienda de ropa Fufu, hacia la gasolinera.",
+        "pt-BR": "Decor District, Vice City: cerca de 160 m a sudeste da loja de roupas Fufu, na direção do posto.",
+        "de": "Decor District, Vice City: etwa 160 m südöstlich des Kleidungsladens Fufu, Richtung Tankstelle.",
+        "it": "Decor District, Vice City: circa 160 m a sud-est del negozio di abbigliamento Fufu, verso il distributore.",
+        "fr": "Decor District, Vice City : à environ 160 m au sud-est de la boutique de vêtements Fufu, vers la station-service.",
+        "ru": "Decor District, Vice City: примерно в 160 м к юго-востоку от магазина одежды Fufu, в сторону заправки.",
+        "ja": "Vice CityのDecor District。衣料品店Fufuから南東へ約160m、ガソリンスタンドの方向。",
+        "ko": "Vice City Decor District. 옷 가게 Fufu에서 남동쪽으로 약 160m, 주유소 방향이에요."
+      },
+      "reward": {
+        "en": "A Looney Tunes reference and a funny crash if you fall for it",
+        "es": "Una referencia a los Looney Tunes y un choque divertido si caes en la trampa",
+        "pt-BR": "Uma referência aos Looney Tunes e uma batida engraçada se você cair nessa",
+        "de": "Eine Looney-Tunes-Anspielung und ein lustiger Crash, wenn du drauf reinfällst",
+        "it": "Un riferimento ai Looney Tunes e uno schianto divertente se ci caschi",
+        "fr": "Un clin d'œil aux Looney Tunes et un crash amusant si vous tombez dans le piège",
+        "ru": "Отсылка к Looney Tunes и смешная авария, если попадёшься",
+        "ja": "ルーニー・テューンズへのオマージュと、引っかかったときの笑える衝突",
+        "ko": "루니 툰 오마주, 그리고 속으면 웃긴 충돌"
+      },
+      "steps": {
+        "en": [
+          "Start at the Fufu clothing store in the Decor District.",
+          "Head about 160 m southeast toward the gas station.",
+          "Look for a large mural of a road continuing under a bridge, painted right down to street level.",
+          "Don't use it as an escape route in a police chase: it's a solid wall and hitting it at speed wrecks the car and hurts your character."
+        ],
+        "es": [
+          "Empieza en la tienda de ropa Fufu del Decor District.",
+          "Avanza unos 160 m hacia el sureste, hacia la gasolinera.",
+          "Busca un gran mural de una carretera que sigue bajo un puente, pintado hasta el nivel de la calle.",
+          "No lo uses como vía de escape en una persecución: es una pared sólida y chocar a toda velocidad destroza el coche y hiere a tu personaje."
+        ],
+        "pt-BR": [
+          "Comece na loja de roupas Fufu, no Decor District.",
+          "Siga cerca de 160 m para sudeste, na direção do posto.",
+          "Procure um grande mural de uma estrada que continua sob uma ponte, pintado até o nível da rua.",
+          "Não use como rota de fuga numa perseguição: é uma parede sólida, e bater em alta velocidade destrói o carro e machuca seu personagem."
+        ],
+        "de": [
+          "Starte am Kleidungsladen Fufu im Decor District.",
+          "Geh etwa 160 m nach Südosten Richtung Tankstelle.",
+          "Such ein großes Wandbild einer Straße, die unter einer Brücke weiterführt und bis auf Straßenhöhe gemalt ist.",
+          "Nutz es bei einer Verfolgungsjagd nicht als Fluchtweg: Es ist eine massive Wand, und ein Aufprall mit Tempo zerlegt das Auto und verletzt deine Figur."
+        ],
+        "it": [
+          "Parti dal negozio di abbigliamento Fufu nel Decor District.",
+          "Vai per circa 160 m verso sud-est, in direzione del distributore.",
+          "Cerca un grande murale di una strada che prosegue sotto un ponte, dipinto fino al livello della strada.",
+          "Non usarlo come via di fuga in un inseguimento: è un muro solido e schiantarsi a tutta velocità distrugge l'auto e ferisce il personaggio."
+        ],
+        "fr": [
+          "Partez de la boutique de vêtements Fufu dans le Decor District.",
+          "Avancez d'environ 160 m vers le sud-est, en direction de la station-service.",
+          "Cherchez une grande fresque d'une route qui passe sous un pont, peinte jusqu'au niveau de la chaussée.",
+          "Ne l'utilisez pas pour semer la police : c'est un mur plein, et le percuter à pleine vitesse détruit la voiture et blesse votre personnage."
+        ],
+        "ru": [
+          "Начни у магазина одежды Fufu в Decor District.",
+          "Пройди около 160 м на юго-восток, в сторону заправки.",
+          "Ищи большой мурал с дорогой, уходящей под мост: он нарисован до самого асфальта.",
+          "Не пытайся уйти через него от погони: это сплошная стена, и удар на скорости разобьёт машину и ранит героя."
+        ],
+        "ja": [
+          "Decor Districtの衣料品店Fufuから出発します。",
+          "ガソリンスタンドの方へ南東に約160m進みます。",
+          "橋の下へ続く道路が路面の高さまで描かれた、大きな壁画を探します。",
+          "警察から逃げるときの抜け道に使わないこと。ただの壁なので、スピードを出して突っ込むと車が大破し、キャラクターもけがをします。"
+        ],
+        "ko": [
+          "Decor District의 옷 가게 Fufu에서 출발하세요.",
+          "주유소 방향 남동쪽으로 약 160m 가세요.",
+          "도로 높이까지 그려진, 다리 밑으로 이어지는 도로 모양의 큰 벽화를 찾으세요.",
+          "경찰 추격 중 탈출로로 쓰지 마세요. 단단한 벽이라 빠르게 들이받으면 차가 부서지고 캐릭터도 다쳐요."
+        ]
+      },
+      "map": [
+        {
+          "x": 748,
+          "y": 606,
+          "r": 10
+        }
+      ],
+      "free": true,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/looney-tunes-easter-egg/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "effect"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.analyticsinsight.net/news/gta-6s-funniest-easter-egg-can-be-its-most-unexpected-road-hazard",
+          "source": "Analytics Insight",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "effect"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto wiki (read in browser 20.12): Vice Decor District, about 160 m SE of the Fufu clothing store toward a gas station, mural of a road under a bridge, solid wall, Road Runner gag (Fast and Furry-ous, 1949). Analytics Insight: same directions and effect, no reward. Rockstar hasn't commented on the intent."
+    },
+    {
+      "id": "driscoll-tower-rooftop",
+      "kind": "collectible",
+      "mode": "story",
+      "title": {
+        "en": "Driscoll Tower: parachute and card on the roof",
+        "es": "Driscoll Tower: paracaídas y carta en la azotea",
+        "pt-BR": "Driscoll Tower: paraquedas e card no terraço",
+        "de": "Driscoll Tower: Fallschirm und Karte auf dem Dach",
+        "it": "Driscoll Tower: paracadute e carta sul tetto",
+        "fr": "Driscoll Tower : parachute et carte sur le toit",
+        "ru": "Driscoll Tower: парашют и карточка на крыше",
+        "ja": "Driscoll Tower：屋上のパラシュートとカード",
+        "ko": "Driscoll Tower: 옥상의 낙하산과 카드"
+      },
+      "summary": {
+        "en": "One of the few Downtown skyscrapers you can enter. Ride to the top, grab the collectible card on the helipad and base jump with the parachute waiting there.",
+        "es": "Uno de los pocos rascacielos de Downtown en los que puedes entrar. Sube hasta arriba, coge la carta coleccionable del helipuerto y salta con el paracaídas que hay allí.",
+        "pt-BR": "Um dos poucos arranha-céus de Downtown onde dá para entrar. Suba até o topo, pegue o card no heliponto e salte com o paraquedas que está lá.",
+        "de": "Einer der wenigen Wolkenkratzer in Downtown, die du betreten kannst. Fahr nach oben, schnapp dir die Sammelkarte auf dem Hubschrauberlandeplatz und spring mit dem Fallschirm dort ab.",
+        "it": "Uno dei pochi grattacieli di Downtown in cui puoi entrare. Sali in cima, prendi la carta collezionabile sull'eliporto e lanciati col paracadute che ti aspetta lì.",
+        "fr": "L'un des rares gratte-ciel de Downtown où l'on peut entrer. Montez au sommet, prenez la carte sur l'héliport et sautez avec le parachute qui vous attend.",
+        "ru": "Один из немногих небоскрёбов Downtown, куда можно зайти. Поднимись наверх, забери карточку на вертолётной площадке и прыгни с лежащим там парашютом.",
+        "ja": "Downtownで中に入れる数少ない高層ビルの一つ。最上階まで上がり、ヘリポートのコレクションカードを取って、置いてあるパラシュートで飛び降りましょう。",
+        "ko": "Downtown에서 들어갈 수 있는 몇 안 되는 고층 빌딩이에요. 꼭대기로 올라가 헬리패드의 수집 카드를 챙기고, 놓여 있는 낙하산으로 뛰어내리세요."
+      },
+      "location": {
+        "en": "Downtown Vice City, on the same block as the Fleeca bank branch.",
+        "es": "Downtown de Vice City, en la misma manzana que la sucursal del banco Fleeca.",
+        "pt-BR": "Downtown de Vice City, no mesmo quarteirão da agência do banco Fleeca.",
+        "de": "Downtown Vice City, im selben Block wie die Fleeca-Filiale.",
+        "it": "Downtown di Vice City, nello stesso isolato della filiale Fleeca.",
+        "fr": "Downtown de Vice City, dans le même pâté de maisons que l'agence Fleeca.",
+        "ru": "Downtown Vice City, в одном квартале с отделением банка Fleeca.",
+        "ja": "Vice CityのDowntown。Fleeca銀行の支店と同じ区画。",
+        "ko": "Vice City Downtown. Fleeca 은행 지점과 같은 블록이에요."
+      },
+      "reward": {
+        "en": "A collectible card, a parachute and one of the best base jumps in Downtown",
+        "es": "Una carta coleccionable, un paracaídas y uno de los mejores saltos de Downtown",
+        "pt-BR": "Um card colecionável, um paraquedas e um dos melhores saltos de Downtown",
+        "de": "Eine Sammelkarte, ein Fallschirm und einer der besten Basejumps in Downtown",
+        "it": "Una carta collezionabile, un paracadute e uno dei migliori lanci di Downtown",
+        "fr": "Une carte à collectionner, un parachute et l'un des meilleurs sauts de Downtown",
+        "ru": "Коллекционная карточка, парашют и один из лучших прыжков в Downtown",
+        "ja": "コレクションカード、パラシュート、Downtown屈指のベースジャンプ",
+        "ko": "수집 카드, 낙하산, 그리고 Downtown 최고의 베이스 점프 중 하나"
+      },
+      "steps": {
+        "en": [
+          "Enter through the main doors on the south side, right next to the Fleeca entrance. No mission or unlock is needed.",
+          "Take the lobby elevator as high as it goes.",
+          "Climb the short stairs from the top floor out to the helipad.",
+          "Pick up the collectible card first, then take the parachute and jump."
+        ],
+        "es": [
+          "Entra por las puertas principales del lado sur, justo al lado de la entrada del Fleeca. No hace falta ninguna misión ni desbloqueo.",
+          "Toma el ascensor del vestíbulo hasta lo más alto.",
+          "Sube la escalera corta desde la última planta hasta el helipuerto.",
+          "Coge primero la carta coleccionable y luego el paracaídas, y salta."
+        ],
+        "pt-BR": [
+          "Entre pelas portas principais do lado sul, ao lado da entrada do Fleeca. Não precisa de missão nem desbloqueio.",
+          "Pegue o elevador do saguão até o andar mais alto.",
+          "Suba a escadinha do último andar até o heliponto.",
+          "Pegue primeiro o card e depois o paraquedas, e pule."
+        ],
+        "de": [
+          "Geh durch den Haupteingang an der Südseite, direkt neben dem Fleeca-Eingang. Keine Mission und keine Freischaltung nötig.",
+          "Fahr mit dem Lobbyaufzug so hoch es geht.",
+          "Steig vom obersten Stock die kurze Treppe zum Hubschrauberlandeplatz hoch.",
+          "Nimm zuerst die Sammelkarte, dann den Fallschirm, und spring."
+        ],
+        "it": [
+          "Entra dalle porte principali sul lato sud, accanto all'ingresso della Fleeca. Non serve nessuna missione o sblocco.",
+          "Prendi l'ascensore della hall fino al piano più alto.",
+          "Sali la breve scala dall'ultimo piano fino all'eliporto.",
+          "Prendi prima la carta collezionabile, poi il paracadute, e lanciati."
+        ],
+        "fr": [
+          "Entrez par les portes principales côté sud, juste à côté de l'entrée de la Fleeca. Aucune mission ni déblocage requis.",
+          "Prenez l'ascenseur du hall jusqu'au plus haut étage.",
+          "Montez le petit escalier du dernier étage jusqu'à l'héliport.",
+          "Prenez d'abord la carte, puis le parachute, et sautez."
+        ],
+        "ru": [
+          "Заходи через главные двери с южной стороны, рядом со входом в Fleeca. Миссии и разблокировки не нужны.",
+          "Поднимись на лифте из лобби до самого верха.",
+          "С последнего этажа пройди по короткой лестнице на вертолётную площадку.",
+          "Сначала забери карточку, потом парашют — и прыгай."
+        ],
+        "ja": [
+          "南側の正面ドア（Fleecaの入口のすぐ隣）から入ります。ミッションや解放条件は不要です。",
+          "ロビーのエレベーターで一番上まで上がります。",
+          "最上階から短い階段を上り、ヘリポートに出ます。",
+          "先にコレクションカードを拾ってから、パラシュートを取って飛び降りましょう。"
+        ],
+        "ko": [
+          "남쪽 정문(Fleeca 입구 바로 옆)으로 들어가세요. 미션이나 해금 조건은 없어요.",
+          "로비 엘리베이터로 가장 높은 층까지 올라가세요.",
+          "꼭대기 층에서 짧은 계단을 올라 헬리패드로 나가세요.",
+          "수집 카드를 먼저 챙기고 낙하산을 집어 뛰어내리세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 722,
+          "y": 760,
+          "r": 10
+        }
+      ],
+      "free": true,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/driscoll-tower/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto wiki only (read in browser 20.12): Downtown Vice City, same block as the Fleeca branch, south doors next to the Fleeca entrance, lobby elevator to the top, stairs to the helipad, parachute and a Collectible Card. GTA Scoop seems to list the same but its entry was only seen in a summary; KeenGamer puts the East Cell Tower (Hidden Charges) on the Driscoll roof via the Cospace building. Driscoll is a Red Dead Redemption 2 name nod. Upgrade to green when a second source is read."
+    },
+    {
+      "id": "spongebob-pineapple-stop",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "SpongeBob's pineapple bus stop",
+        "es": "La parada de autobús piña de Bob Esponja",
+        "pt-BR": "O ponto de ônibus abacaxi do Bob Esponja",
+        "de": "SpongeBobs Ananas-Bushaltestelle",
+        "it": "La fermata dell'autobus ananas di SpongeBob",
+        "fr": "L'arrêt de bus ananas de Bob l'éponge",
+        "ru": "Автобусная остановка-ананас Губки Боба",
+        "ja": "スポンジ・ボブのパイナップル型バス停",
+        "ko": "스폰지밥의 파인애플 버스 정류장"
+      },
+      "summary": {
+        "en": "A bus stop shaped like SpongeBob's pineapple house, round window and all. You can step inside and sit on the bench.",
+        "es": "Una parada de autobús con forma de la casa piña de Bob Esponja, con su ventana redonda incluida. Puedes entrar y sentarte en el banco.",
+        "pt-BR": "Um ponto de ônibus em forma da casa-abacaxi do Bob Esponja, com janela redonda e tudo. Dá para entrar e sentar no banco.",
+        "de": "Eine Bushaltestelle in Form von SpongeBobs Ananashaus, samt rundem Fenster. Du kannst hineingehen und dich auf die Bank setzen.",
+        "it": "Una fermata dell'autobus a forma della casa ananas di SpongeBob, finestra rotonda compresa. Puoi entrare e sederti sulla panchina.",
+        "fr": "Un arrêt de bus en forme de l'ananas de Bob l'éponge, hublot compris. Vous pouvez entrer et vous asseoir sur le banc.",
+        "ru": "Автобусная остановка в виде дома-ананаса Губки Боба, даже с круглым окошком. Можно зайти внутрь и посидеть на скамейке.",
+        "ja": "丸窓までそっくりな、スポンジ・ボブのパイナップルの家の形をしたバス停。中に入ってベンチに座れます。",
+        "ko": "동그란 창문까지 스폰지밥의 파인애플 집을 닮은 버스 정류장이에요. 안에 들어가 벤치에 앉을 수 있어요."
+      },
+      "location": {
+        "en": "Cicada Avenue, between Bluegrass and Southside in southern Vice City.",
+        "es": "Cicada Avenue, entre Bluegrass y Southside, al sur de Vice City.",
+        "pt-BR": "Cicada Avenue, entre Bluegrass e Southside, no sul de Vice City.",
+        "de": "Cicada Avenue, zwischen Bluegrass und Southside im Süden von Vice City.",
+        "it": "Cicada Avenue, tra Bluegrass e Southside, nel sud di Vice City.",
+        "fr": "Cicada Avenue, entre Bluegrass et Southside, au sud de Vice City.",
+        "ru": "Cicada Avenue, между Bluegrass и Southside на юге Vice City.",
+        "ja": "Vice City南部、BluegrassとSouthsideの間のCicada Avenue。",
+        "ko": "Vice City 남부, Bluegrass와 Southside 사이의 Cicada Avenue."
+      },
+      "reward": {
+        "en": "A SpongeBob SquarePants reference you can sit in",
+        "es": "Una referencia a Bob Esponja en la que puedes sentarte",
+        "pt-BR": "Uma referência ao Bob Esponja onde dá para sentar",
+        "de": "Eine SpongeBob-Anspielung, in die du dich setzen kannst",
+        "it": "Un riferimento a SpongeBob in cui puoi sederti",
+        "fr": "Un clin d'œil à Bob l'éponge où l'on peut s'asseoir",
+        "ru": "Отсылка к «Губке Бобу», в которой можно посидеть",
+        "ja": "座れるスポンジ・ボブのオマージュ",
+        "ko": "앉아 볼 수 있는 스폰지밥 오마주"
+      },
+      "steps": {
+        "en": [
+          "Drive along Cicada Avenue near Bluegrass.",
+          "Look for a big yellow pineapple with green leaves and a round window by the road, with a bus stop sign next to it.",
+          "Walk in through the open entrance and sit on the bench inside."
+        ],
+        "es": [
+          "Recorre Cicada Avenue cerca de Bluegrass.",
+          "Busca junto a la carretera una gran piña amarilla con hojas verdes y una ventana redonda, con una señal de parada al lado.",
+          "Entra por la abertura y siéntate en el banco de dentro."
+        ],
+        "pt-BR": [
+          "Dirija pela Cicada Avenue perto de Bluegrass.",
+          "Procure, à beira da rua, um grande abacaxi amarelo com folhas verdes e janela redonda, com uma placa de ponto ao lado.",
+          "Entre pela abertura e sente no banco lá dentro."
+        ],
+        "de": [
+          "Fahr die Cicada Avenue bei Bluegrass entlang.",
+          "Such am Straßenrand eine große gelbe Ananas mit grünen Blättern und rundem Fenster, daneben ein Haltestellenschild.",
+          "Geh durch den offenen Eingang hinein und setz dich auf die Bank."
+        ],
+        "it": [
+          "Percorri Cicada Avenue vicino a Bluegrass.",
+          "Cerca a bordo strada un grande ananas giallo con foglie verdi e una finestra rotonda, con il cartello della fermata accanto.",
+          "Entra dall'apertura e siediti sulla panchina all'interno."
+        ],
+        "fr": [
+          "Roulez sur Cicada Avenue près de Bluegrass.",
+          "Cherchez au bord de la route un gros ananas jaune aux feuilles vertes avec un hublot, et un panneau d'arrêt de bus à côté.",
+          "Entrez par l'ouverture et asseyez-vous sur le banc à l'intérieur."
+        ],
+        "ru": [
+          "Проедь по Cicada Avenue возле Bluegrass.",
+          "Ищи у дороги большой жёлтый ананас с зелёными листьями и круглым окном, рядом знак остановки.",
+          "Зайди внутрь через открытый вход и сядь на скамейку."
+        ],
+        "ja": [
+          "Bluegrass付近のCicada Avenueを走ります。",
+          "道路沿いにある、緑の葉と丸窓のついた大きな黄色いパイナップルを探します。横にバス停の標識があります。",
+          "開いた入口から中に入り、ベンチに座ってみましょう。"
+        ],
+        "ko": [
+          "Bluegrass 근처 Cicada Avenue를 따라 달리세요.",
+          "길가에서 초록 잎과 둥근 창이 달린 커다란 노란 파인애플을 찾으세요. 옆에 버스 정류장 표지판이 있어요.",
+          "열린 입구로 들어가 안쪽 벤치에 앉아 보세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 588,
+          "y": 905,
+          "r": 30
+        }
+      ],
+      "free": true,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/spongebobs-house-easter-egg/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto wiki only (read in browser 20.12): pineapple-shaped bus stop on Cicada Avenue near Bluegrass, you can walk in, no interaction. IGM.GG and Metaratings cover it too but block reading (bot check / DNS). Fan maps put the Cicada Ave stops in Southside, so the pin is a wide search area between Bluegrass and Southside. Upgrade to green when a second source is read."
     }
   ]
 }

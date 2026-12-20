@@ -134,6 +134,15 @@ PINS = {
     "vice-noveltease-dolls": [dict(x=746, y=598, r=10, mu=True)],
     "platypus-iv-millport": [dict(x=690, y=298, r=18, mu=True)],
     "turnt-nipper-paramotor": [dict(x=268, y=826, r=22, mu=True)],
+    "grayson-pet-cemetery": [dict(x=372, y=302, r=16, mu=True)],
+    "shoeless-keys-merman": [dict(x=598, y=1082, r=26, mu=True)],
+    "key-lento-immortal-man": [dict(x=588, y=1156, r=16, mu=True)],
+    "braithwaite-manor-doghouse": [dict(x=246, y=738, r=16, mu=True)],
+    "gloriana-kraken": [dict(x=848, y=912, r=30, mu=True)],
+    "decor-district-painted-tunnel": [dict(x=748, y=606, r=10, mu=True)],
+    "driscoll-tower-rooftop": [dict(x=722, y=760, r=10, mu=True)],
+    "spongebob-pineapple-stop": [dict(x=588, y=905, r=30, mu=True)],
+    "lustrous-toros": [dict(x=816, y=668, r=12, mu=True)],
 }
 
 

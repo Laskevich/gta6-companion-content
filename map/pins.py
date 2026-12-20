@@ -129,6 +129,11 @@ PINS = {
     "kalaga-reservoir-drain": [dict(x=530, y=290, r=35, mu=True)],
     "bluegrass-armory-warehouse": [dict(x=568, y=888, r=18, mu=True)],
     "dslr-camera-tourists": [dict(x=447, y=936, r=18, mu=True, n="1"), dict(x=890, y=735, r=15, mu=True, n="2")],
+    "killer-karen-hoa": [dict(x=756, y=452, r=16, mu=True)],
+    "older-jason-lucia": [dict(x=291, y=492, r=14, mu=True)],
+    "vice-noveltease-dolls": [dict(x=746, y=598, r=10, mu=True)],
+    "platypus-iv-millport": [dict(x=690, y=298, r=18, mu=True)],
+    "turnt-nipper-paramotor": [dict(x=268, y=826, r=22, mu=True)],
 }
 
 

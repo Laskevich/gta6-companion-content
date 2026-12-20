@@ -4543,7 +4543,7 @@ GUIDES = [
         "id": "cockroach-xtreme-sunrise-motel", "kind": "secret", "mode": "story", "free": False, "status": "green",
         "notes": "GTA BOOM (18-19.12, hands-on), games.gg (25.11), Detonated (20.11), gta6location.org: Sunrise Motel, Tequesta, pink two-storey motel near SW 3rd St, a little N of Y7 Condominiums; garage with KOALA toilet paper; break the stack; carbine on crates to the right; GLR40 straight ahead (gta6location unsure); lock-pick safe with Kalinga .50, cash and a Gold card. games.gg says open the garage; others say it's open. Carbine vs assault rifle naming.",
         "evidence": [
-            ev("https://www.gtaboom.com/", "GTA BOOM", "fansite", ("exists", "sequence")),
+            ev("https://www.gtaboom.com/gta-6-cockroach-xtreme-556-assault-rifle-location-9dfc", "GTA BOOM", "fansite", ("exists", "sequence")),
             ev("https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/", "games.gg", "outlet", ("exists", "unlock")),
             ev("https://detonated.com/gta-6-weapon-variant-locations", "Detonated", "outlet", ("exists",)),
         ],
@@ -4607,7 +4607,7 @@ GUIDES = [
         "id": "la-polilla-negra-kz59", "kind": "secret", "mode": "story", "free": False, "status": "green",
         "notes": "Beebom (22.11), games.gg (25.11), gamer.org (30.11), Detonated (20.11): Palmer Fishing Warehouse cartel compound on the SE tip of Bobcat Key, W of Watson Bay; gap in the fence right of the gate or at the rear; safe code on the downstairs computer (1886, may vary); case upstairs; leave by the window. Same spot as the Crowex 'Elite' watch in crowex-watches. gamer.org: only on the map once discovered or tipped. Stats (Beebom): dmg 5.4, acc 5.2, handling 5.2, range 6.5.",
         "evidence": [
-            ev("https://beebom.com/", "Beebom", "outlet", ("exists", "sequence")),
+            ev("https://beebom.com/gta-6-secret-golden-ak-47-location-safe-code/", "Beebom", "outlet", ("exists", "sequence")),
             ev("https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/", "games.gg", "outlet", ("exists", "unlock")),
             ev("https://detonated.com/gta-6-weapon-variant-locations", "Detonated", "outlet", ("exists",)),
         ],
@@ -4671,8 +4671,8 @@ GUIDES = [
         "id": "couch-potato-mustang", "kind": "secret", "mode": "story", "free": True, "status": "green",
         "notes": "altchar (04.12), KeenGamer Port Gellhorn list (24.11), games.gg (25.11), Detonated (20.11): Tanglewood Ln, Port Gellhorn, trailer yard across the road from Dunk's Trailer; old blue couch hanging from a tree; shoot both ropes, sit on it, revolver comes out of the cushions. Chapter 2 once Port Gellhorn opens (after Slam Dunk). Only altchar mentions the three locals. Not missable (KeenGamer). Stats (altchar): dmg 5.7, acc 4.5, handling 8.4, range 5.1.",
         "evidence": [
-            ev("https://www.altchar.com/", "Altchar", "outlet", ("exists", "sequence")),
-            ev("https://www.keengamer.com/", "KeenGamer", "outlet", ("exists", "unlock")),
+            ev("https://www.altchar.com/guides/grand-theft-auto-6-how-to-get-a-powerful-revolver-early-for-free-a7Zvw4o80Crx", "Altchar", "outlet", ("exists", "sequence")),
+            ev("https://www.keengamer.com/articles/guides/gta-6-all-8-legendary-weapon-locations-in-port-gellhorn/", "KeenGamer", "outlet", ("exists", "unlock")),
             ev("https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/", "games.gg", "outlet", ("exists",)),
         ],
         "title": {

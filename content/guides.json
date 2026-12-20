@@ -1531,9 +1531,9 @@
           "n": "3"
         },
         {
-          "x": 675,
-          "y": 415,
-          "r": 22,
+          "x": 700,
+          "y": 450,
+          "r": 28,
           "n": "4"
         }
       ],
@@ -8765,15 +8765,15 @@
         "ko": "Lummox County, Bret's Killtelligence Provisions 바로 북쪽 도로."
       },
       "reward": {
-        "en": "A haunted car and a good scare; no cash or item reward",
-        "es": "Un coche embrujado y un buen susto; sin dinero ni objetos",
-        "pt-BR": "Um carro assombrado e um bom susto; sem dinheiro ou itens",
-        "de": "Ein verfluchtes Auto und ein ordentlicher Schreck; kein Geld, keine Items",
-        "it": "Un'auto infestata e un bello spavento; niente soldi né oggetti",
-        "fr": "Une voiture hantée et une belle frayeur ; ni argent ni objet",
-        "ru": "Машина с призраком и хороший испуг; денег и предметов нет",
-        "ja": "呪われた車とスリル。お金やアイテムはなし",
-        "ko": "귀신 들린 차와 오싹함. 돈이나 아이템은 없음"
+        "en": "A permanent Focus boost if you free her from the burning car",
+        "es": "Una mejora permanente de Concentración si la liberas del coche en llamas",
+        "pt-BR": "Um bônus permanente de Foco se você libertá-la do carro em chamas",
+        "de": "Dauerhaft mehr Fokus, wenn du sie aus dem brennenden Auto befreist",
+        "it": "Un bonus permanente alla Concentrazione se la liberi dall'auto in fiamme",
+        "fr": "Un bonus de Concentration permanent si vous la libérez de la voiture en feu",
+        "ru": "Постоянный бонус к фокусу, если освободишь её из горящей машины",
+        "ja": "燃える車から彼女を解放すると、フォーカスが永久アップ",
+        "ko": "불타는 차에서 그녀를 풀어 주면 집중력 영구 상승"
       },
       "steps": {
         "en": [
@@ -8781,63 +8781,81 @@
           "Be on the road north of Bret's Killtelligence Provisions between 1 AM and 4 AM in-game time.",
           "Drive slowly. The car starts to fail, a woman crawls on all fours across the road and a short cutscene plays before she vanishes.",
           "Get out and use the Call Out prompt: her crying comes from the car radio.",
-          "Get back in for a jump scare, then drive away. That car is now haunted for good."
+          "Get back in for a jump scare, then drive away. That car is now haunted for good.",
+          "Over the next nights she appears in the back seat, then in the trunk. Psychic Rita in Grayson can confirm the car is haunted.",
+          "Finally the car bursts into flames with her inside. Shoot out the window to free her for a permanent Focus boost. The car is lost either way."
         ],
         "es": [
           "Ve solo: usa Split Up para mandar antes a tu pareja a casa.",
           "Estate en la carretera al norte de Bret's Killtelligence Provisions entre la 1 y las 4 de la madrugada (hora del juego).",
           "Conduce despacio. El coche empieza a fallar, una mujer cruza la carretera a cuatro patas y hay una breve escena antes de que desaparezca.",
           "Bájate y usa la opción Call Out: su llanto sale por la radio del coche.",
-          "Vuelve a subir para llevarte un susto y luego vete. Ese coche queda embrujado para siempre."
+          "Vuelve a subir para llevarte un susto y luego vete. Ese coche queda embrujado para siempre.",
+          "Las noches siguientes aparece en el asiento trasero y luego en el maletero. La vidente Rita de Grayson puede confirmar que el coche está embrujado.",
+          "Al final el coche arde con ella dentro. Rompe la ventanilla a tiros para liberarla y ganar Concentración para siempre. El coche se pierde igualmente."
         ],
         "pt-BR": [
           "Vá sozinho: use Split Up para mandar seu parceiro para casa antes.",
           "Esteja na estrada ao norte da Bret's Killtelligence Provisions entre 1h e 4h no horário do jogo.",
           "Dirija devagar. O carro começa a falhar, uma mulher atravessa a estrada de quatro e uma cena curta toca antes de ela sumir.",
           "Desça e use a opção Call Out: o choro dela sai do rádio do carro.",
-          "Entre de novo para levar um susto e depois vá embora. Esse carro fica assombrado para sempre."
+          "Entre de novo para levar um susto e depois vá embora. Esse carro fica assombrado para sempre.",
+          "Nas noites seguintes ela aparece no banco de trás e depois no porta-malas. A vidente Rita, em Grayson, confirma que o carro está assombrado.",
+          "No fim o carro pega fogo com ela dentro. Atire na janela para libertá-la e ganhar Foco permanente. O carro se perde de qualquer jeito."
         ],
         "de": [
           "Geh allein: Schick deinen Partner vorher mit Split Up nach Hause.",
           "Sei zwischen 1 und 4 Uhr Spielzeit auf der Straße nördlich von Bret's Killtelligence Provisions.",
           "Fahr langsam. Das Auto beginnt zu streiken, eine Frau kriecht auf allen vieren über die Straße und eine kurze Zwischensequenz läuft, bevor sie verschwindet.",
           "Steig aus und nutze die Option Call Out: Ihr Weinen kommt aus dem Autoradio.",
-          "Steig wieder ein für einen Jumpscare und fahr dann weg. Dieses Auto ist jetzt für immer verflucht."
+          "Steig wieder ein für einen Jumpscare und fahr dann weg. Dieses Auto ist jetzt für immer verflucht.",
+          "In den nächsten Nächten taucht sie auf dem Rücksitz und dann im Kofferraum auf. Hellseherin Rita in Grayson kann bestätigen, dass das Auto verflucht ist.",
+          "Schließlich geht das Auto mit ihr darin in Flammen auf. Schieß das Fenster heraus, um sie zu befreien, und du bekommst dauerhaft mehr Fokus. Das Auto ist so oder so weg."
         ],
         "it": [
           "Vai da solo: usa Split Up per mandare prima a casa il partner.",
           "Trovati sulla strada a nord di Bret's Killtelligence Provisions tra l'una e le 4 di notte (ora di gioco).",
           "Guida piano. L'auto inizia a dare problemi, una donna attraversa la strada a quattro zampe e parte una breve scena prima che sparisca.",
           "Scendi e usa l'opzione Call Out: il suo pianto esce dalla radio dell'auto.",
-          "Risali per uno spavento improvviso, poi vattene. Quell'auto resta infestata per sempre."
+          "Risali per uno spavento improvviso, poi vattene. Quell'auto resta infestata per sempre.",
+          "Nelle notti seguenti compare sul sedile posteriore e poi nel bagagliaio. La sensitiva Rita di Grayson può confermare che l'auto è infestata.",
+          "Alla fine l'auto prende fuoco con lei dentro. Spara al finestrino per liberarla e ottenere un bonus permanente alla Concentrazione. L'auto va persa comunque."
         ],
         "fr": [
           "Venez seul : utilisez Split Up pour renvoyer d'abord votre partenaire chez lui.",
           "Soyez sur la route au nord de Bret's Killtelligence Provisions entre 1 h et 4 h du matin (heure du jeu).",
           "Roulez lentement. La voiture se met à flancher, une femme traverse la route à quatre pattes et une courte cinématique se lance avant qu'elle disparaisse.",
           "Descendez et utilisez l'option Call Out : ses pleurs sortent de l'autoradio.",
-          "Remontez pour un jump scare, puis repartez. Cette voiture est désormais hantée pour de bon."
+          "Remontez pour un jump scare, puis repartez. Cette voiture est désormais hantée pour de bon.",
+          "Les nuits suivantes, elle apparaît sur la banquette arrière, puis dans le coffre. Rita la voyante, à Grayson, peut confirmer que la voiture est hantée.",
+          "Enfin, la voiture s'embrase avec elle à l'intérieur. Tirez dans la vitre pour la libérer et gagner de la Concentration pour de bon. La voiture est perdue de toute façon."
         ],
         "ru": [
           "Приезжай один: сначала отправь напарника домой через Split Up.",
           "Будь на дороге севернее Bret's Killtelligence Provisions между 1:00 и 4:00 по игровому времени.",
           "Езжай медленно. Машина начнёт барахлить, через дорогу на четвереньках проползёт женщина, и после короткой сценки она исчезнет.",
           "Выйди и выбери действие Call Out: её плач раздастся из автомагнитолы.",
-          "Сядь обратно — будет скример, — и уезжай. Эта машина теперь навсегда с призраком."
+          "Сядь обратно — будет скример, — и уезжай. Эта машина теперь навсегда с призраком.",
+          "В следующие ночи она появляется на заднем сиденье, потом в багажнике. Гадалка Рита в Grayson подтвердит, что машина с призраком.",
+          "В конце машина вспыхнет вместе с ней. Прострели окно, чтобы освободить её, и фокус вырастет навсегда. Машину ты потеряешь в любом случае."
         ],
         "ja": [
           "一人で行きます。先にSplit Upで相棒を帰らせましょう。",
           "ゲーム内時間の深夜1時〜4時に、Bret's Killtelligence Provisionsの北の道路にいること。",
           "ゆっくり走ると車が不調になり、女性が四つん這いで道を横切ります。短いムービーの後、彼女は消えます。",
           "車を降りてCall Outを選ぶと、カーラジオから彼女の泣き声が流れます。",
-          "車に戻るとジャンプスケアが起き、その後は走り去れます。その車はずっと呪われたままに。"
+          "車に戻るとジャンプスケアが起き、その後は走り去れます。その車はずっと呪われたままに。",
+          "その後の夜、彼女は後部座席に、やがてトランクに現れます。Graysonの占い師Ritaに、車が呪われていると確かめてもらえます。",
+          "最後に車が彼女ごと炎に包まれます。窓を撃ち破って彼女を解放すると、フォーカスが永久に上がります。どちらにしても車は失われます。"
         ],
         "ko": [
           "혼자 가세요. 먼저 Split Up으로 파트너를 집에 보내세요.",
           "게임 시간 새벽 1시~4시 사이에 Bret's Killtelligence Provisions 북쪽 도로에 있어야 해요.",
           "천천히 달리면 차가 고장 나기 시작하고, 여자가 네 발로 도로를 기어 건너요. 짧은 컷신 뒤 그녀는 사라져요.",
           "차에서 내려 Call Out을 선택하면 카라디오에서 그녀의 울음소리가 나와요.",
-          "다시 타면 깜짝 놀랄 장면이 나오고, 그 뒤엔 떠나면 돼요. 그 차는 영원히 귀신 들린 차가 돼요."
+          "다시 타면 깜짝 놀랄 장면이 나오고, 그 뒤엔 떠나면 돼요. 그 차는 영원히 귀신 들린 차가 돼요.",
+          "이후 며칠 밤 동안 그녀가 뒷좌석에, 그다음엔 트렁크에 나타나요. Grayson의 점술가 Rita가 차에 귀신이 씌었다고 확인해 줘요.",
+          "마지막엔 그녀를 태운 채 차에 불이 붙어요. 창문을 쏴 깨서 풀어 주면 집중력이 영구히 올라요. 차는 어느 쪽이든 잃게 돼요."
         ]
       },
       "map": [
@@ -8886,7 +8904,7 @@
       "game_patch": null,
       "added": "2026-12-05",
       "last_checked": "2026-12-20",
-      "notes": "Game Rant (full read, 24.11) + Happy Gamer + GameBoost (cited by thegta6map): road just north of Bret's Killtelligence Provisions, Lummox County; alone (Split Up), 1-4 AM, drive slowly; car malfunctions, crawling woman, cutscene; Call Out prompt -> cry from radio, jump scare; car becomes haunted. No reward known. Some players report her on other northern roads near Grayson / Mount Kalaga."
+      "notes": "Game Rant (full read, 24.11) + Happy Gamer + GameBoost (cited by thegta6map): road just north of Bret's Killtelligence Provisions, Lummox County; alone (Split Up), 1-4 AM, drive slowly; car malfunctions, crawling woman, cutscene; Call Out prompt -> cry from radio, jump scare; car becomes haunted. Finale (holdtoreset, gtascoop; GTA wiki 'solved' 06.12): back seat, then trunk, then the car burns; shoot the window to free her = permanent Focus boost; car lost either way (gamingpromax: 'let her escape'). Some players report her on other northern roads near Grayson / Mount Kalaga."
     },
     {
       "id": "kitty-litter-labs",
@@ -18711,6 +18729,2452 @@
       "added": "2026-12-20",
       "last_checked": "2026-12-20",
       "notes": "altchar (04.12), KeenGamer Port Gellhorn list (24.11), games.gg (25.11), Detonated (20.11): Tanglewood Ln, Port Gellhorn, trailer yard across the road from Dunk's Trailer; old blue couch hanging from a tree; shoot both ropes, sit on it, revolver comes out of the cushions. Chapter 2 once Port Gellhorn opens (after Slam Dunk). Only altchar mentions the three locals. Not missable (KeenGamer). Stats (altchar): dmg 5.7, acc 4.5, handling 8.4, range 5.1."
+    },
+    {
+      "id": "pilot-pete-hangar-safe",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Pilot Pete's hangar: safe 3718 and a leather-stock KZ-59",
+        "es": "El hangar de Pilot Pete: caja fuerte 3718 y un KZ-59 con culata de cuero",
+        "pt-BR": "O hangar do Pilot Pete: cofre 3718 e um KZ-59 com coronha de couro",
+        "de": "Pilot Petes Hangar: Safe 3718 und ein KZ-59 mit Lederschaft",
+        "it": "L'hangar di Pilot Pete: cassaforte 3718 e un KZ-59 col calcio in pelle",
+        "fr": "Le hangar de Pilot Pete : coffre 3718 et un KZ-59 à crosse en cuir",
+        "ru": "Ангар Пилота Пита: сейф 3718 и KZ-59 с кожаным прикладом",
+        "ja": "Pilot Peteの格納庫：金庫3718と革ストックのKZ-59",
+        "ko": "Pilot Pete의 격납고: 금고 3718과 가죽 개머리판 KZ-59"
+      },
+      "summary": {
+        "en": "Pilot Pete's first smuggling run starts at his airfield. Before you take off, check the back office: a unique rifle lies on the table and the safe opens with 3718.",
+        "es": "El primer vuelo de contrabando de Pilot Pete empieza en su aeródromo. Antes de despegar, revisa la oficina del fondo: hay un rifle único sobre la mesa y la caja fuerte se abre con 3718.",
+        "pt-BR": "O primeiro voo de contrabando do Pilot Pete começa no aeródromo dele. Antes de decolar, olhe o escritório dos fundos: há um rifle único na mesa e o cofre abre com 3718.",
+        "de": "Pilot Petes erster Schmuggelflug startet auf seinem Flugplatz. Schau vor dem Abheben ins hintere Büro: Auf dem Tisch liegt ein einzigartiges Gewehr, und der Safe öffnet sich mit 3718.",
+        "it": "Il primo volo di contrabbando di Pilot Pete parte dal suo aeroporto. Prima di decollare controlla l'ufficio sul retro: sul tavolo c'è un fucile unico e la cassaforte si apre con 3718.",
+        "fr": "Le premier vol de contrebande de Pilot Pete part de son aérodrome. Avant de décoller, fouillez le bureau du fond : un fusil unique est posé sur la table et le coffre s'ouvre avec 3718.",
+        "ru": "Первый контрабандный рейс Пилота Пита начинается на его аэродроме. Перед вылетом загляни в заднюю комнату: на столе уникальный автомат, а сейф открывается кодом 3718.",
+        "ja": "Pilot Peteの最初の密輸フライトは彼の飛行場から始まります。離陸前に奥の事務所を調べましょう。テーブルにユニークライフルがあり、金庫は3718で開きます。",
+        "ko": "Pilot Pete의 첫 밀수 비행은 그의 비행장에서 시작돼요. 이륙 전에 안쪽 사무실을 확인하세요. 탁자에 유니크 소총이 있고 금고는 3718로 열려요."
+      },
+      "location": {
+        "en": "Sundown Private Airfield, Leonard County, east of Lake Leonida: Pete's hangar, back office behind the red door.",
+        "es": "Sundown Private Airfield, Leonard County, al este de Lake Leonida: el hangar de Pete, en la oficina del fondo tras la puerta roja.",
+        "pt-BR": "Sundown Private Airfield, Leonard County, a leste de Lake Leonida: o hangar do Pete, escritório dos fundos atrás da porta vermelha.",
+        "de": "Sundown Private Airfield, Leonard County, östlich des Lake Leonida: Petes Hangar, hinteres Büro hinter der roten Tür.",
+        "it": "Sundown Private Airfield, Leonard County, a est di Lake Leonida: l'hangar di Pete, ufficio sul retro dietro la porta rossa.",
+        "fr": "Sundown Private Airfield, Leonard County, à l'est de Lake Leonida : le hangar de Pete, bureau du fond derrière la porte rouge.",
+        "ru": "Sundown Private Airfield, Leonard County, к востоку от Lake Leonida: ангар Пита, задняя комната за красной дверью.",
+        "ja": "Leonard County、Lake Leonidaの東にあるSundown Private Airfield。Peteの格納庫の、赤いドアの奥の事務所。",
+        "ko": "Leonard County Lake Leonida 동쪽의 Sundown Private Airfield. Pete의 격납고, 빨간 문 안쪽 사무실이에요."
+      },
+      "reward": {
+        "en": "Pete's KZ-59 (unique rifle), the safe's contents and the job's pay",
+        "es": "KZ-59 de Pete (rifle único), el contenido de la caja fuerte y la paga del trabajo",
+        "pt-BR": "KZ-59 do Pete (rifle único), o conteúdo do cofre e o pagamento do serviço",
+        "de": "Petes KZ-59 (einzigartiges Gewehr), der Safeinhalt und der Lohn für den Job",
+        "it": "KZ-59 di Pete (fucile unico), il contenuto della cassaforte e la paga del lavoro",
+        "fr": "Le KZ-59 de Pete (fusil unique), le contenu du coffre et la paie du job",
+        "ru": "KZ-59 Пита (уникальный автомат), содержимое сейфа и оплата рейса",
+        "ja": "PeteのKZ-59（ユニークライフル）、金庫の中身、仕事の報酬",
+        "ko": "Pete의 KZ-59(유니크 소총), 금고 내용물, 의뢰 보수"
+      },
+      "steps": {
+        "en": [
+          "Play as Jason. Pete calls you after the story mission Pool Day; start his first job, The Last Mile: Passing the Torch.",
+          "At the airfield, open the red door in the hangar with the Snap Gun or force it.",
+          "Take the KZ-59 with the leather stock and magazine from the table.",
+          "Enter 3718 on the safe in the corner next to the printer and empty it.",
+          "Fly Pete's plane to finish the run and collect your pay."
+        ],
+        "es": [
+          "Juega con Jason. Pete te llama tras la misión Pool Day; empieza su primer trabajo, The Last Mile: Passing the Torch.",
+          "En el aeródromo, abre la puerta roja del hangar con la Snap Gun o fuérzala.",
+          "Coge de la mesa el KZ-59 con culata y cargador de cuero.",
+          "Introduce 3718 en la caja fuerte de la esquina, junto a la impresora, y vacíala.",
+          "Pilota el avión de Pete para terminar el encargo y cobrar."
+        ],
+        "pt-BR": [
+          "Jogue com o Jason. O Pete liga depois da missão Pool Day; comece o primeiro trabalho dele, The Last Mile: Passing the Torch.",
+          "No aeródromo, abra a porta vermelha do hangar com a Snap Gun ou arrombe.",
+          "Pegue na mesa o KZ-59 com coronha e carregador de couro.",
+          "Digite 3718 no cofre do canto, ao lado da impressora, e esvazie.",
+          "Pilote o avião do Pete para concluir o serviço e receber."
+        ],
+        "de": [
+          "Spiel als Jason. Pete ruft dich nach der Mission Pool Day an; starte seinen ersten Job, The Last Mile: Passing the Torch.",
+          "Öffne auf dem Flugplatz die rote Tür im Hangar mit der Snap Gun oder brich sie auf.",
+          "Nimm das KZ-59 mit Lederschaft und Ledermagazin vom Tisch.",
+          "Gib am Safe in der Ecke neben dem Drucker 3718 ein und räum ihn aus.",
+          "Flieg Petes Maschine, um den Auftrag abzuschließen und kassier deinen Lohn."
+        ],
+        "it": [
+          "Gioca con Jason. Pete ti chiama dopo la missione Pool Day; avvia il suo primo lavoro, The Last Mile: Passing the Torch.",
+          "All'aeroporto apri la porta rossa dell'hangar con la Snap Gun o forzala.",
+          "Prendi dal tavolo il KZ-59 con calcio e caricatore in pelle.",
+          "Inserisci 3718 nella cassaforte nell'angolo vicino alla stampante e svuotala.",
+          "Pilota l'aereo di Pete per finire il lavoro e incassare."
+        ],
+        "fr": [
+          "Jouez Jason. Pete vous appelle après la mission Pool Day ; lancez son premier job, The Last Mile: Passing the Torch.",
+          "À l'aérodrome, ouvrez la porte rouge du hangar avec le Snap Gun ou forcez-la.",
+          "Prenez sur la table le KZ-59 à crosse et chargeur en cuir.",
+          "Tapez 3718 sur le coffre dans le coin, près de l'imprimante, et videz-le.",
+          "Pilotez l'avion de Pete pour finir le job et toucher votre paie."
+        ],
+        "ru": [
+          "Играй за Джейсона. Пит позвонит после сюжетной миссии Pool Day; начни его первое задание The Last Mile: Passing the Torch.",
+          "На аэродроме открой красную дверь в ангаре через Snap Gun или выломай её.",
+          "Забери со стола KZ-59 с кожаным прикладом и магазином.",
+          "Набери 3718 на сейфе в углу у принтера и опустоши его.",
+          "Долети на самолёте Пита, чтобы закончить рейс и получить оплату."
+        ],
+        "ja": [
+          "Jasonで進めます。ストーリーミッションPool Dayの後にPeteから電話が来るので、最初の仕事The Last Mile: Passing the Torchを始めます。",
+          "飛行場で、格納庫の赤いドアをSnap Gunで開けるか、こじ開けます。",
+          "テーブルから革のストックとマガジンのKZ-59を取ります。",
+          "プリンター横の隅にある金庫に3718を入力し、中身を回収します。",
+          "Peteの飛行機で仕事を終え、報酬を受け取ります。"
+        ],
+        "ko": [
+          "Jason으로 플레이하세요. 스토리 미션 Pool Day 이후 Pete가 전화하면 첫 의뢰 The Last Mile: Passing the Torch를 시작하세요.",
+          "비행장에서 격납고의 빨간 문을 Snap Gun으로 열거나 부수세요.",
+          "탁자에서 가죽 개머리판과 탄창의 KZ-59를 챙기세요.",
+          "프린터 옆 구석의 금고에 3718을 입력하고 털어 가세요.",
+          "Pete의 비행기로 의뢰를 마치고 보수를 받으세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 700,
+          "y": 450,
+          "r": 28
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://techwiser.com/",
+          "source": "TechWiser",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://detonated.com/gta-6-weapon-variant-locations",
+          "source": "Detonated",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta.guide/gta-6/missions/pilot-pete-chain",
+          "source": "gta.guide",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "TechWiser (02.12), howtovideogame (04.12), egamers.io (21.11), gtascoop Passing the Torch (upd 18.11), gta.guide pilot-pete-chain (25.11), Detonated, GTA Culture (upd 18.12), Vicepedium: Sundown Private Airfield, Leonard County; Jason; Pete calls after Pool Day; first mission The Last Mile: Passing the Torch; back office behind the red door, safe 3718 by the printer, KZ-59 with leather stock on the table. Chapter 3 vs 4 disputed. Safe contents: drugs and cash (TechWiser) vs cocaine only (howtovideogame). egamers unsure the code is the same in every save. Airfield position: 'east of Lake Leonida' / 'north of Vice City', so the pin is a search area."
+    },
+    {
+      "id": "guardia-brothers-hideouts",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Guardia Brothers hideouts: three safes, three codes",
+        "es": "Escondites de los hermanos Guardia: tres cajas fuertes, tres códigos",
+        "pt-BR": "Esconderijos dos irmãos Guardia: três cofres, três códigos",
+        "de": "Verstecke der Guardia-Brüder: drei Safes, drei Codes",
+        "it": "Covi dei fratelli Guardia: tre casseforti, tre codici",
+        "fr": "Planques des frères Guardia : trois coffres, trois codes",
+        "ru": "Убежища братьев Гуардия: три сейфа, три кода",
+        "ja": "Guardia兄弟のアジト：3つの金庫と3つのコード",
+        "ko": "Guardia 형제의 은신처: 금고 셋, 코드 셋"
+      },
+      "summary": {
+        "en": "The Guardia Brothers run three hideouts in western Vice City, each with a safe full of weapons, watches, cash and cocaine. A wall map in the first one gives away the codes.",
+        "es": "Los hermanos Guardia tienen tres escondites en el oeste de Vice City, cada uno con una caja fuerte llena de armas, relojes, dinero y cocaína. Un mapa en la pared del primero revela los códigos.",
+        "pt-BR": "Os irmãos Guardia têm três esconderijos no oeste de Vice City, cada um com um cofre cheio de armas, relógios, dinheiro e cocaína. Um mapa na parede do primeiro entrega os códigos.",
+        "de": "Die Guardia-Brüder betreiben drei Verstecke im Westen von Vice City, jedes mit einem Safe voller Waffen, Uhren, Geld und Kokain. Eine Wandkarte im ersten verrät die Codes.",
+        "it": "I fratelli Guardia gestiscono tre covi nella zona ovest di Vice City, ognuno con una cassaforte piena di armi, orologi, soldi e cocaina. Una mappa sul muro del primo svela i codici.",
+        "fr": "Les frères Guardia tiennent trois planques dans l'ouest de Vice City, chacune avec un coffre rempli d'armes, de montres, d'argent et de cocaïne. Une carte murale dans la première révèle les codes.",
+        "ru": "У братьев Гуардия три убежища на западе Vice City, и в каждом сейф с оружием, часами, деньгами и кокаином. Карта на стене в первом выдаёт коды.",
+        "ja": "Guardia兄弟はVice City西部に3つのアジトを持ち、それぞれの金庫に武器、腕時計、現金、コカインがあります。1つ目のアジトの壁の地図にコードが書かれています。",
+        "ko": "Guardia 형제는 Vice City 서부에 은신처 세 곳을 두고, 각 금고에 무기, 시계, 현금, 코카인을 쌓아 뒀어요. 첫 번째 은신처 벽 지도에 코드가 나와요."
+      },
+      "location": {
+        "en": "Western Vice City from Chapter 3: Saber Shipping Facility (Westbrook Dr, southeast Balsero by Rockridge), Saber Shipping Yard (Northbrook Dr, west Little Cuba on the river) and Casa Guardia (NW 3rd Ave, northeast Little Cuba).",
+        "es": "Oeste de Vice City desde el capítulo 3: Saber Shipping Facility (Westbrook Dr, sureste de Balsero junto a Rockridge), Saber Shipping Yard (Northbrook Dr, oeste de Little Cuba junto al río) y Casa Guardia (NW 3rd Ave, noreste de Little Cuba).",
+        "pt-BR": "Oeste de Vice City a partir do capítulo 3: Saber Shipping Facility (Westbrook Dr, sudeste de Balsero perto de Rockridge), Saber Shipping Yard (Northbrook Dr, oeste de Little Cuba no rio) e Casa Guardia (NW 3rd Ave, nordeste de Little Cuba).",
+        "de": "Westliches Vice City ab Kapitel 3: Saber Shipping Facility (Westbrook Dr, südöstliches Balsero bei Rockridge), Saber Shipping Yard (Northbrook Dr, westliches Little Cuba am Fluss) und Casa Guardia (NW 3rd Ave, nordöstliches Little Cuba).",
+        "it": "Vice City ovest dal capitolo 3: Saber Shipping Facility (Westbrook Dr, Balsero sud-est vicino a Rockridge), Saber Shipping Yard (Northbrook Dr, Little Cuba ovest sul fiume) e Casa Guardia (NW 3rd Ave, Little Cuba nord-est).",
+        "fr": "Ouest de Vice City dès le chapitre 3 : Saber Shipping Facility (Westbrook Dr, sud-est de Balsero près de Rockridge), Saber Shipping Yard (Northbrook Dr, ouest de Little Cuba au bord du fleuve) et Casa Guardia (NW 3rd Ave, nord-est de Little Cuba).",
+        "ru": "Запад Vice City с главы 3: Saber Shipping Facility (Westbrook Dr, юго-восток Balsero у Rockridge), Saber Shipping Yard (Northbrook Dr, запад Little Cuba у реки) и Casa Guardia (NW 3rd Ave, северо-восток Little Cuba).",
+        "ja": "第3章以降のVice City西部：Saber Shipping Facility（Westbrook Dr、Rockridge寄りのBalsero南東）、Saber Shipping Yard（Northbrook Dr、川沿いのLittle Cuba西部）、Casa Guardia（NW 3rd Ave、Little Cuba北東）。",
+        "ko": "3장 이후 Vice City 서부: Saber Shipping Facility(Westbrook Dr, Rockridge 옆 Balsero 남동쪽), Saber Shipping Yard(Northbrook Dr, 강가의 Little Cuba 서쪽), Casa Guardia(NW 3rd Ave, Little Cuba 북동쪽)."
+      },
+      "reward": {
+        "en": "VF5 SMG, ES18 pistol and FRA rifle, two luxury watches, a red Cherry Bomb Chino, cash and cocaine",
+        "es": "Subfusil VF5, pistola ES18 y rifle FRA, dos relojes de lujo, un Cherry Bomb Chino rojo, dinero y cocaína",
+        "pt-BR": "Submetralhadora VF5, pistola ES18 e fuzil FRA, dois relógios de luxo, um Cherry Bomb Chino vermelho, dinheiro e cocaína",
+        "de": "VF5-MP, ES18-Pistole und FRA-Gewehr, zwei Luxusuhren, ein roter Cherry Bomb Chino, Geld und Kokain",
+        "it": "Mitra VF5, pistola ES18 e fucile FRA, due orologi di lusso, una Cherry Bomb Chino rossa, soldi e cocaina",
+        "fr": "PM VF5, pistolet ES18 et fusil FRA, deux montres de luxe, une Cherry Bomb Chino rouge, de l'argent et de la cocaïne",
+        "ru": "ПП VF5, пистолет ES18 и винтовка FRA, двое дорогих часов, красный Cherry Bomb Chino, деньги и кокаин",
+        "ja": "VF5サブマシンガン、ES18拳銃、FRAライフル、高級腕時計2本、赤いCherry Bomb Chino、現金、コカイン",
+        "ko": "VF5 기관단총, ES18 권총, FRA 소총, 고급 시계 두 개, 빨간 Cherry Bomb Chino, 현금, 코카인"
+      },
+      "steps": {
+        "en": [
+          "Saber Shipping Facility: get in through the gap in the barbed wire by the tracks and ride the scissor lift to the roof door.",
+          "Go down to the office: the wall map there lists the hideout codes. Open the safe with 1122.",
+          "Saber Shipping Yard: climb in from the dock or over the blue wall and head to the office at the back of the warehouse. Safe code 8046.",
+          "Casa Guardia: climb from the dumpster or ladder to the roof and drop through the hatch. Safe code 1965.",
+          "Expect armed gang members at every site, and leave before the police close in."
+        ],
+        "es": [
+          "Saber Shipping Facility: entra por el hueco del alambre de espino junto a las vías y sube con la plataforma elevadora hasta la puerta del tejado.",
+          "Baja a la oficina: el mapa de la pared indica los códigos de los escondites. Abre la caja fuerte con 1122.",
+          "Saber Shipping Yard: entra desde el muelle o por encima del muro azul y ve a la oficina del fondo del almacén. Código 8046.",
+          "Casa Guardia: sube desde el contenedor o la escalera al tejado y déjate caer por la trampilla. Código 1965.",
+          "En cada sitio hay pandilleros armados; vete antes de que la policía te rodee."
+        ],
+        "pt-BR": [
+          "Saber Shipping Facility: entre pelo buraco no arame farpado perto dos trilhos e suba na plataforma elevatória até a porta do telhado.",
+          "Desça até o escritório: o mapa na parede mostra os códigos dos esconderijos. Abra o cofre com 1122.",
+          "Saber Shipping Yard: entre pelo cais ou pulando o muro azul e vá ao escritório no fundo do galpão. Código 8046.",
+          "Casa Guardia: suba da caçamba ou da escada até o telhado e desça pelo alçapão. Código 1965.",
+          "Há membros armados da gangue em todos os locais; saia antes de a polícia cercar."
+        ],
+        "de": [
+          "Saber Shipping Facility: Geh durch die Lücke im Stacheldraht an den Gleisen hinein und fahr mit der Scherenbühne zur Dachtür.",
+          "Geh ins Büro hinunter: Die Wandkarte dort nennt die Codes der Verstecke. Öffne den Safe mit 1122.",
+          "Saber Shipping Yard: Klettere vom Dock aus oder über die blaue Mauer hinein und geh ins Büro hinten im Lagerhaus. Code 8046.",
+          "Casa Guardia: Klettere vom Müllcontainer oder über die Leiter aufs Dach und lass dich durch die Luke fallen. Code 1965.",
+          "Überall warten bewaffnete Gangmitglieder; verschwinde, bevor die Polizei dich einkreist."
+        ],
+        "it": [
+          "Saber Shipping Facility: entra dal varco nel filo spinato vicino ai binari e sali con la piattaforma a forbice fino alla porta sul tetto.",
+          "Scendi in ufficio: la mappa sul muro riporta i codici dei covi. Apri la cassaforte con 1122.",
+          "Saber Shipping Yard: entra dal molo o scavalcando il muro blu e vai all'ufficio in fondo al magazzino. Codice 8046.",
+          "Casa Guardia: sali sul tetto dal cassonetto o dalla scala e calati dalla botola. Codice 1965.",
+          "In ogni covo ci sono membri armati della banda; vattene prima che la polizia ti circondi."
+        ],
+        "fr": [
+          "Saber Shipping Facility : entrez par le trou dans les barbelés près des voies et prenez la nacelle jusqu'à la porte du toit.",
+          "Descendez au bureau : la carte murale indique les codes des planques. Ouvrez le coffre avec 1122.",
+          "Saber Shipping Yard : entrez par le quai ou par-dessus le mur bleu et gagnez le bureau au fond de l'entrepôt. Code 8046.",
+          "Casa Guardia : grimpez sur le toit depuis la benne ou l'échelle et descendez par la trappe. Code 1965.",
+          "Des membres armés du gang gardent chaque planque ; partez avant que la police ne vous encercle."
+        ],
+        "ru": [
+          "Saber Shipping Facility: зайди через дыру в колючке у путей и поднимись на ножничном подъёмнике к двери на крышу.",
+          "Спустись в офис: на карте на стене указаны коды убежищ. Открой сейф кодом 1122.",
+          "Saber Shipping Yard: проберись с причала или через синюю стену и иди в офис в глубине склада. Код 8046.",
+          "Casa Guardia: залезь на крышу с мусорного контейнера или по лестнице и спрыгни в люк. Код 1965.",
+          "Везде есть вооружённые бандиты; уходи, пока полиция не окружила."
+        ],
+        "ja": [
+          "Saber Shipping Facility：線路沿いの有刺鉄線の隙間から入り、高所作業台で屋上のドアまで上がります。",
+          "事務所へ降りると、壁の地図にアジトのコードが書かれています。金庫は1122で開きます。",
+          "Saber Shipping Yard：桟橋か青い壁を越えて入り、倉庫の奥の事務所へ。コード8046。",
+          "Casa Guardia：ゴミ箱かはしごから屋根に上り、ハッチから中へ降ります。コード1965。",
+          "どのアジトにも武装したギャングがいます。警察に囲まれる前に立ち去りましょう。"
+        ],
+        "ko": [
+          "Saber Shipping Facility: 선로 옆 철조망 틈으로 들어가 시저 리프트로 옥상 문까지 올라가세요.",
+          "사무실로 내려가면 벽 지도에 은신처 코드가 적혀 있어요. 금고는 1122로 열려요.",
+          "Saber Shipping Yard: 부두나 파란 벽을 넘어 들어가 창고 안쪽 사무실로 가세요. 코드 8046.",
+          "Casa Guardia: 쓰레기통이나 사다리로 지붕에 올라 해치로 내려가세요. 코드 1965.",
+          "곳곳에 무장한 갱단원이 있어요. 경찰에게 포위되기 전에 떠나세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 632,
+          "y": 703,
+          "r": 8,
+          "n": "1"
+        },
+        {
+          "x": 652,
+          "y": 746,
+          "r": 8,
+          "n": "2"
+        },
+        {
+          "x": 673,
+          "y": 730,
+          "r": 8,
+          "n": "3"
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-guardia-brothers-robbery-locations-safe-codes-and-loot",
+          "source": "KeenGamer",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://games.gg/grand-theft-auto-vi/guides/",
+          "source": "games.gg",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.space4games.com/",
+          "source": "space4games",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "KeenGamer (06.12), games.gg (23.11, upd 18.12), space4games (04.12): three Guardia Brothers robbery sites from Chapter 3. Facility (Westbrook Dr, SE Balsero by Rockridge) 1122; Yard (Northbrook Dr, W Little Cuba on the river) 8046; Casa Guardia (NW 3rd Ave, NE Little Cuba) 1965. Wall map upstairs in the Facility office shows codes (space4games: all three; KeenGamer: 8046 and 1965). Casa Guardia also covered by nightlight-schafter and crowex-watches. Loot per site from games.gg/KeenGamer."
+    },
+    {
+      "id": "kalaga-meteorite-camp",
+      "kind": "collectible",
+      "mode": "story",
+      "title": {
+        "en": "A meteorite crash site on Mount Kalaga",
+        "es": "El cráter de un meteorito en Mount Kalaga",
+        "pt-BR": "A cratera de um meteorito em Mount Kalaga",
+        "de": "Ein Meteoritenkrater am Mount Kalaga",
+        "it": "Il cratere di un meteorite sul Mount Kalaga",
+        "fr": "Un cratère de météorite sur le Mount Kalaga",
+        "ru": "Место падения метеорита на Mount Kalaga",
+        "ja": "Mount Kalagaの隕石落下地点",
+        "ko": "Mount Kalaga의 운석 낙하 지점"
+      },
+      "summary": {
+        "en": "Purple smoke rises from a crater next to a flattened tent at a mountain campsite. A meteorite lies inside, and you can pick it up and sell it.",
+        "es": "Sale humo morado de un cráter junto a una tienda de campaña aplastada en un camping de montaña. Dentro hay un meteorito que puedes coger y vender.",
+        "pt-BR": "Fumaça roxa sai de uma cratera ao lado de uma barraca esmagada num camping da montanha. Lá dentro há um meteorito que você pode pegar e vender.",
+        "de": "Lila Rauch steigt aus einem Krater neben einem platt gedrückten Zelt auf einem Berg-Zeltplatz. Darin liegt ein Meteorit, den du aufheben und verkaufen kannst.",
+        "it": "Del fumo viola esce da un cratere accanto a una tenda schiacciata in un campeggio di montagna. Dentro c'è un meteorite che puoi raccogliere e vendere.",
+        "fr": "Une fumée violette s'élève d'un cratère près d'une tente écrasée dans un camping de montagne. À l'intérieur, une météorite à ramasser et à revendre.",
+        "ru": "Из воронки рядом с раздавленной палаткой в горном лагере поднимается фиолетовый дым. Внутри лежит метеорит — его можно забрать и продать.",
+        "ja": "山のキャンプ場で、つぶれたテントの横のクレーターから紫の煙が上がっています。中の隕石は拾って売ることができます。",
+        "ko": "산속 캠핑장의 납작해진 텐트 옆 구덩이에서 보라색 연기가 피어올라요. 안에 있는 운석을 주워 팔 수 있어요."
+      },
+      "location": {
+        "en": "Mount Kalaga National Park, Lummox County: a small tent camp on the east side of the mountain, just south of Dawson Dam.",
+        "es": "Mount Kalaga National Park, Lummox County: un pequeño campamento de tiendas en la ladera este, justo al sur de Dawson Dam.",
+        "pt-BR": "Mount Kalaga National Park, Lummox County: um pequeno acampamento no lado leste da montanha, logo ao sul de Dawson Dam.",
+        "de": "Mount Kalaga National Park, Lummox County: ein kleines Zeltlager an der Ostseite des Berges, direkt südlich von Dawson Dam.",
+        "it": "Mount Kalaga National Park, Lummox County: un piccolo campeggio sul versante est, poco a sud di Dawson Dam.",
+        "fr": "Mount Kalaga National Park, Lummox County : un petit campement sur le flanc est, juste au sud de Dawson Dam.",
+        "ru": "Mount Kalaga National Park, Lummox County: маленький палаточный лагерь на восточном склоне, чуть южнее Dawson Dam.",
+        "ja": "Lummox County、Mount Kalaga National Park。山の東側、Dawson Damのすぐ南にある小さなテントキャンプ。",
+        "ko": "Lummox County Mount Kalaga National Park. 산 동쪽, Dawson Dam 바로 남쪽의 작은 텐트 캠프예요."
+      },
+      "reward": {
+        "en": "A meteorite you can sell at a pawn shop",
+        "es": "Un meteorito que puedes vender en una casa de empeños",
+        "pt-BR": "Um meteorito que dá para vender numa loja de penhores",
+        "de": "Ein Meteorit, den du im Pfandhaus verkaufen kannst",
+        "it": "Un meteorite da vendere al banco dei pegni",
+        "fr": "Une météorite à revendre chez un prêteur sur gages",
+        "ru": "Метеорит, который можно продать в ломбарде",
+        "ja": "質屋で売れる隕石",
+        "ko": "전당포에 팔 수 있는 운석"
+      },
+      "steps": {
+        "en": [
+          "Fly or drive to the campsite just below Dawson Dam. It's easiest to spot from the air.",
+          "Look for purple smoke rising next to the tents.",
+          "Walk into the scorched crater and use the Meteorite prompt.",
+          "Sell it at a pawn shop if you like."
+        ],
+        "es": [
+          "Vuela o conduce hasta el camping justo debajo de Dawson Dam. Desde el aire se ve mejor.",
+          "Busca humo morado junto a las tiendas.",
+          "Entra en el cráter quemado y usa la opción Meteorite.",
+          "Si quieres, véndelo en una casa de empeños."
+        ],
+        "pt-BR": [
+          "Voe ou dirija até o camping logo abaixo de Dawson Dam. Do alto é mais fácil de ver.",
+          "Procure fumaça roxa perto das barracas.",
+          "Entre na cratera queimada e use a opção Meteorite.",
+          "Se quiser, venda numa loja de penhores."
+        ],
+        "de": [
+          "Flieg oder fahr zum Zeltplatz direkt unterhalb des Dawson Dam. Aus der Luft siehst du ihn am leichtesten.",
+          "Halte Ausschau nach lila Rauch neben den Zelten.",
+          "Geh in den verkohlten Krater und nutz die Aktion Meteorite.",
+          "Verkauf ihn bei Bedarf in einem Pfandhaus."
+        ],
+        "it": [
+          "Vola o guida fino al campeggio poco sotto Dawson Dam. Dall'alto si vede meglio.",
+          "Cerca del fumo viola accanto alle tende.",
+          "Entra nel cratere bruciato e usa l'azione Meteorite.",
+          "Se vuoi, vendilo a un banco dei pegni."
+        ],
+        "fr": [
+          "Allez en avion ou en voiture au camping juste en dessous de Dawson Dam. On le repère mieux depuis le ciel.",
+          "Cherchez une fumée violette près des tentes.",
+          "Entrez dans le cratère calciné et utilisez l'action Meteorite.",
+          "Revendez-la chez un prêteur sur gages si vous voulez."
+        ],
+        "ru": [
+          "Долети или доедь до лагеря чуть ниже Dawson Dam. С воздуха его легче заметить.",
+          "Ищи фиолетовый дым рядом с палатками.",
+          "Зайди в обгоревшую воронку и выбери действие Meteorite.",
+          "При желании продай его в ломбарде."
+        ],
+        "ja": [
+          "Dawson Damのすぐ下のキャンプ場へ、飛行機か車で向かいます。上空からが一番見つけやすいです。",
+          "テントの横に立ちのぼる紫の煙を探します。",
+          "焦げたクレーターに入り、Meteoriteの操作をします。",
+          "好みで質屋に売りましょう。"
+        ],
+        "ko": [
+          "Dawson Dam 바로 아래 캠핑장으로 비행기나 차로 가세요. 하늘에서 보면 찾기 쉬워요.",
+          "텐트 옆에서 피어오르는 보라색 연기를 찾으세요.",
+          "그을린 구덩이로 들어가 Meteorite 동작을 하세요.",
+          "원하면 전당포에 파세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 525,
+          "y": 300,
+          "r": 22
+        }
+      ],
+      "free": true,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://duuro.net/",
+          "source": "Duuro",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gtascoop.com/guides/gta-6-meteorite-locations",
+          "source": "GTA Scoop",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta6.house/library/locations/mount-kalaga",
+          "source": "gta6.house",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "duuro.net (23.11), gtascoop meteorite locations (upd 13.12), gta6.house Mount Kalaga (upd 17.12): small tent camp just S/SW of Dawson Dam on the east side of Mount Kalaga, scorched crater with purple smoke next to a flattened tent, Meteorite prompt; pawn value $50 (gtascoop). Duuro calls it Hillside Campsite and mentions a bike and a phone recording. Fansites only, so yellow. Different pickup from the dam meteorite in kalaga-reservoir-drain."
+    },
+    {
+      "id": "capri-question-mark-hedge",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "The question mark hedge in Capri",
+        "es": "El seto con forma de interrogación en Capri",
+        "pt-BR": "A cerca viva em forma de interrogação em Capri",
+        "de": "Die Fragezeichen-Hecke in Capri",
+        "it": "La siepe a punto interrogativo di Capri",
+        "fr": "La haie en point d'interrogation de Capri",
+        "ru": "Живая изгородь-вопрос в Capri",
+        "ja": "Capriの「？」形の生け垣",
+        "ko": "Capri의 물음표 모양 산울타리"
+      },
+      "summary": {
+        "en": "A Capri mansion garden has a hedge trimmed into a giant question mark, with clues around it that fans tie to a Red Dead Redemption 2 mystery. Nobody has cracked it yet.",
+        "es": "El jardín de una mansión de Capri tiene un seto recortado con forma de interrogación gigante, rodeado de pistas que los fans relacionan con un misterio de Red Dead Redemption 2. Nadie lo ha resuelto todavía.",
+        "pt-BR": "O jardim de uma mansão em Capri tem uma cerca viva podada em forma de um ponto de interrogação gigante, com pistas ao redor que os fãs ligam a um mistério de Red Dead Redemption 2. Ninguém resolveu ainda.",
+        "de": "Im Garten einer Villa in Capri ist eine Hecke zu einem riesigen Fragezeichen geschnitten, umgeben von Hinweisen, die Fans mit einem Rätsel aus Red Dead Redemption 2 verbinden. Gelöst hat es noch niemand.",
+        "it": "Nel giardino di una villa di Capri c'è una siepe potata a forma di enorme punto interrogativo, con indizi intorno che i fan collegano a un mistero di Red Dead Redemption 2. Nessuno l'ha ancora risolto.",
+        "fr": "Le jardin d'une villa de Capri abrite une haie taillée en point d'interrogation géant, entourée d'indices que les fans relient à un mystère de Red Dead Redemption 2. Personne ne l'a encore résolu.",
+        "ru": "В саду особняка в Capri изгородь подстрижена в виде огромного вопросительного знака, а вокруг — подсказки, которые фанаты связывают с загадкой из Red Dead Redemption 2. Пока её никто не разгадал.",
+        "ja": "Capriの邸宅の庭に、巨大な「？」の形に刈り込まれた生け垣があります。周囲の手がかりはファンの間で『レッド・デッド・リデンプション2』の謎と結びつけられていますが、まだ誰も解けていません。",
+        "ko": "Capri 저택 정원에 거대한 물음표 모양으로 다듬은 산울타리가 있어요. 주변 단서를 팬들은 『레드 데드 리뎀션 2』의 수수께끼와 연결하지만, 아직 아무도 풀지 못했어요."
+      },
+      "location": {
+        "en": "A mansion garden in Capri, on the western shore of Mariana County.",
+        "es": "El jardín de una mansión en Capri, en la costa oeste de Mariana County.",
+        "pt-BR": "O jardim de uma mansão em Capri, na costa oeste de Mariana County.",
+        "de": "Ein Villengarten in Capri an der Westküste von Mariana County.",
+        "it": "Il giardino di una villa a Capri, sulla costa ovest di Mariana County.",
+        "fr": "Le jardin d'une villa à Capri, sur la côte ouest de Mariana County.",
+        "ru": "Сад особняка в Capri на западном побережье Mariana County.",
+        "ja": "Mariana County西岸、Capriの邸宅の庭。",
+        "ko": "Mariana County 서해안 Capri의 저택 정원."
+      },
+      "reward": {
+        "en": "A Red Dead Redemption 2 mystery that fans are still trying to solve",
+        "es": "Un misterio de Red Dead Redemption 2 que los fans siguen intentando resolver",
+        "pt-BR": "Um mistério de Red Dead Redemption 2 que os fãs ainda tentam resolver",
+        "de": "Ein Red-Dead-Redemption-2-Rätsel, an dem Fans noch tüfteln",
+        "it": "Un mistero di Red Dead Redemption 2 che i fan cercano ancora di risolvere",
+        "fr": "Un mystère de Red Dead Redemption 2 que les fans tentent encore de résoudre",
+        "ru": "Загадка из Red Dead Redemption 2, которую фанаты до сих пор пытаются решить",
+        "ja": "ファンが今も解こうとしている『レッド・デッド・リデンプション2』の謎",
+        "ko": "팬들이 아직도 풀고 있는 『레드 데드 리뎀션 2』의 수수께끼"
+      },
+      "steps": {
+        "en": [
+          "Look over the Capri mansion gardens for a hedge cut into a giant question mark. It's easiest to spot from above.",
+          "Note the guitar next to it: it points toward a telephone pole.",
+          "Go inside the house to find a Native American portrait.",
+          "Follow the guitar's direction to a UFO-themed party and look for more clues."
+        ],
+        "es": [
+          "Revisa los jardines de las mansiones de Capri buscando un seto con forma de interrogación gigante. Desde arriba se ve mejor.",
+          "Fíjate en la guitarra de al lado: apunta hacia un poste telefónico.",
+          "Entra en la casa para encontrar un retrato de un nativo americano.",
+          "Sigue la dirección de la guitarra hasta una fiesta con temática OVNI y busca más pistas."
+        ],
+        "pt-BR": [
+          "Procure nos jardins das mansões de Capri uma cerca viva em forma de interrogação gigante. Do alto é mais fácil.",
+          "Repare no violão ao lado: ele aponta para um poste telefônico.",
+          "Entre na casa para achar um retrato de um nativo americano.",
+          "Siga a direção do violão até uma festa com tema de OVNI e procure mais pistas."
+        ],
+        "de": [
+          "Such in den Villengärten von Capri eine Hecke in Form eines riesigen Fragezeichens. Von oben siehst du sie am leichtesten.",
+          "Achte auf die Gitarre daneben: Sie zeigt auf einen Telefonmast.",
+          "Geh ins Haus, dort hängt das Porträt eines amerikanischen Ureinwohners.",
+          "Folge der Richtung der Gitarre zu einer UFO-Party und such nach weiteren Hinweisen."
+        ],
+        "it": [
+          "Cerca nei giardini delle ville di Capri una siepe a forma di enorme punto interrogativo. Dall'alto si vede meglio.",
+          "Nota la chitarra accanto: punta verso un palo del telefono.",
+          "Entra in casa per trovare il ritratto di un nativo americano.",
+          "Segui la direzione della chitarra fino a una festa a tema UFO e cerca altri indizi."
+        ],
+        "fr": [
+          "Parcourez les jardins des villas de Capri à la recherche d'une haie en point d'interrogation géant. On la repère mieux d'en haut.",
+          "Remarquez la guitare à côté : elle pointe vers un poteau téléphonique.",
+          "Entrez dans la maison pour trouver le portrait d'un Amérindien.",
+          "Suivez la direction de la guitare jusqu'à une fête sur le thème des OVNI et cherchez d'autres indices."
+        ],
+        "ru": [
+          "Осмотри сады особняков в Capri и найди изгородь в виде огромного вопросительного знака. Сверху её заметить проще.",
+          "Обрати внимание на гитару рядом: она указывает на телефонный столб.",
+          "Зайди в дом — там висит портрет коренного американца.",
+          "Иди в направлении гитары к вечеринке в стиле НЛО и ищи новые подсказки."
+        ],
+        "ja": [
+          "Capriの邸宅の庭を見て回り、巨大な「？」形の生け垣を探します。上空からが見つけやすいです。",
+          "横にあるギターに注目。電柱の方を指しています。",
+          "家の中に入ると、ネイティブアメリカンの肖像画があります。",
+          "ギターの向きに進むとUFOがテーマのパーティーがあるので、さらに手がかりを探しましょう。"
+        ],
+        "ko": [
+          "Capri 저택 정원들을 둘러보며 거대한 물음표 모양 산울타리를 찾으세요. 위에서 보면 찾기 쉬워요.",
+          "옆의 기타를 보세요. 전봇대 쪽을 가리켜요.",
+          "집 안에 들어가면 아메리카 원주민 초상화가 있어요.",
+          "기타가 가리키는 방향으로 가면 UFO 테마 파티가 있으니 단서를 더 찾아보세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 273,
+          "y": 737,
+          "r": 26
+        }
+      ],
+      "free": true,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.dexerto.com/gta/",
+          "source": "Dexerto",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://games.gg/grand-theft-auto-vi/guides/",
+          "source": "games.gg",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://libertycity.net/",
+          "source": "LibertyCity",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Dexerto (07.12), games.gg (12.12), libertycity.net (08.12): hedge cut into a giant question mark in a Capri mansion garden, guitar pointing at a telephone pole, Native American portrait inside; fans link it to RDR2's spider-web mystery and Brian's lockup sign about a 'mostly resolved' spider infestation. Found by xGarbett 06.12. Unsolved, no reward; exact house not given, so wide search area."
+    },
+    {
+      "id": "mandys-backyard-secret",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "Mandy's back yard: Jason's neighbor has a dark secret",
+        "es": "El patio de Mandy: la vecina de Jason esconde algo oscuro",
+        "pt-BR": "O quintal da Mandy: a vizinha do Jason tem um segredo sombrio",
+        "de": "Mandys Garten: Jasons Nachbarin hat ein dunkles Geheimnis",
+        "it": "Il cortile di Mandy: la vicina di Jason nasconde un segreto oscuro",
+        "fr": "Le jardin de Mandy : la voisine de Jason cache un sombre secret",
+        "ru": "Двор Мэнди: у соседки Джейсона мрачная тайна",
+        "ja": "Mandyの裏庭：Jasonの隣人の暗い秘密",
+        "ko": "Mandy의 뒷마당: Jason 이웃의 어두운 비밀"
+      },
+      "summary": {
+        "en": "After you unblock Mandy's sink in an early mission, look around her house: acid, a shovel, freshly dug earth and a trunk full of grim tools suggest she's hiding a body.",
+        "es": "Después de desatascar el fregadero de Mandy en una misión temprana, echa un vistazo a su casa: ácido, una pala, tierra recién removida y un maletero con herramientas siniestras sugieren que esconde un cadáver.",
+        "pt-BR": "Depois de desentupir a pia da Mandy numa missão do começo, dê uma olhada na casa dela: ácido, uma pá, terra recém-revirada e um porta-malas com ferramentas macabras sugerem que ela esconde um corpo.",
+        "de": "Nachdem du in einer frühen Mission Mandys Spüle frei gemacht hast, sieh dich bei ihr um: Säure, eine Schaufel, frisch umgegrabene Erde und ein Kofferraum voll düsterer Werkzeuge deuten auf eine versteckte Leiche.",
+        "it": "Dopo aver sturato il lavandino di Mandy in una delle prime missioni, dai un'occhiata a casa sua: acido, una pala, terra appena smossa e un bagagliaio pieno di attrezzi sinistri fanno pensare a un cadavere nascosto.",
+        "fr": "Après avoir débouché l'évier de Mandy lors d'une mission du début, inspectez sa maison : acide, pelle, terre fraîchement retournée et coffre rempli d'outils sinistres laissent penser qu'elle cache un corps.",
+        "ru": "Прочистив раковину Мэнди в одной из первых миссий, осмотрись у неё дома: кислота, лопата, свежевскопанная земля и багажник с жуткими инструментами намекают, что она прячет тело.",
+        "ja": "序盤のミッションでMandyの流しの詰まりを直した後、家の周りを調べてみましょう。酸、シャベル、掘り返したばかりの土、不気味な道具だらけのトランクが、死体を隠していることをにおわせます。",
+        "ko": "초반 미션에서 Mandy의 싱크대를 뚫어 준 뒤 집 주변을 살펴보세요. 산성 약품, 삽, 막 파헤친 흙, 섬뜩한 도구가 가득한 트렁크가 시체를 숨기고 있다는 걸 암시해요."
+      },
+      "location": {
+        "en": "Mandy's small blue bungalow on Peach Palm Drive, northern Key Lento, a short drive north of Jason's house.",
+        "es": "El pequeño bungaló azul de Mandy en Peach Palm Drive, al norte de Key Lento, a poca distancia al norte de la casa de Jason.",
+        "pt-BR": "O pequeno bangalô azul da Mandy na Peach Palm Drive, norte de Key Lento, um pouco ao norte da casa do Jason.",
+        "de": "Mandys kleiner blauer Bungalow am Peach Palm Drive im Norden von Key Lento, ein kurzes Stück nördlich von Jasons Haus.",
+        "it": "Il piccolo bungalow azzurro di Mandy su Peach Palm Drive, nel nord di Key Lento, poco a nord della casa di Jason.",
+        "fr": "Le petit bungalow bleu de Mandy sur Peach Palm Drive, au nord de Key Lento, un peu au nord de la maison de Jason.",
+        "ru": "Небольшое голубое бунгало Мэнди на Peach Palm Drive на севере Key Lento, чуть севернее дома Джейсона.",
+        "ja": "Key Lento北部、Peach Palm DriveにあるMandyの小さな青いバンガロー。Jasonの家から少し北。",
+        "ko": "Key Lento 북부 Peach Palm Drive의 Mandy네 작은 파란 방갈로. Jason 집에서 조금 북쪽이에요."
+      },
+      "reward": {
+        "en": "One of the darkest hidden stories in Key Lento",
+        "es": "Una de las historias ocultas más oscuras de Key Lento",
+        "pt-BR": "Uma das histórias escondidas mais sombrias de Key Lento",
+        "de": "Eine der düstersten versteckten Geschichten in Key Lento",
+        "it": "Una delle storie nascoste più cupe di Key Lento",
+        "fr": "L'une des histoires cachées les plus sombres de Key Lento",
+        "ru": "Одна из самых мрачных скрытых историй Key Lento",
+        "ja": "Key Lentoで最も暗い隠されたストーリーの一つ",
+        "ko": "Key Lento에서 가장 어두운 숨겨진 이야기 중 하나"
+      },
+      "steps": {
+        "en": [
+          "Play the Chapter 1 mission Pipework as Jason: when you unblock Mandy's sink, a human finger comes out and she quickly takes it.",
+          "Afterwards, walk round to her back yard: acid and bleach jugs by the bins, a shovel, a body-sized patch of dug earth and a plastic drum.",
+          "Open the trunk of her car: a cleaver, rope, tape and more acid.",
+          "Come back at night and look through the window to see her mopping up something red.",
+          "Inside, a photo of Jason sits on her desk."
+        ],
+        "es": [
+          "Juega la misión del capítulo 1 Pipework con Jason: al desatascar el fregadero de Mandy sale un dedo humano y ella lo recoge enseguida.",
+          "Después, rodea la casa hasta el patio: garrafas de ácido y lejía junto a los cubos, una pala, un trozo de tierra removida del tamaño de un cuerpo y un bidón de plástico.",
+          "Abre el maletero de su coche: un cuchillo de carnicero, cuerda, cinta y más ácido.",
+          "Vuelve de noche y mira por la ventana: la verás fregando algo rojo.",
+          "Dentro, sobre su escritorio, hay una foto de Jason."
+        ],
+        "pt-BR": [
+          "Jogue a missão do capítulo 1 Pipework com o Jason: ao desentupir a pia da Mandy sai um dedo humano, e ela pega rapidinho.",
+          "Depois, dê a volta até o quintal: galões de ácido e água sanitária perto das lixeiras, uma pá, um pedaço de terra revirada do tamanho de um corpo e um tambor de plástico.",
+          "Abra o porta-malas do carro dela: um cutelo, corda, fita e mais ácido.",
+          "Volte à noite e olhe pela janela: ela está limpando algo vermelho.",
+          "Lá dentro, na mesa dela, há uma foto do Jason."
+        ],
+        "de": [
+          "Spiel die Kapitel-1-Mission Pipework als Jason: Als du Mandys Spüle frei machst, kommt ein menschlicher Finger heraus, den sie schnell an sich nimmt.",
+          "Geh danach in ihren Garten: Säure- und Bleichmittelkanister bei den Mülltonnen, eine Schaufel, ein körpergroßes Stück umgegrabener Erde und eine Plastiktonne.",
+          "Öffne den Kofferraum ihres Autos: ein Hackbeil, Seil, Klebeband und noch mehr Säure.",
+          "Komm nachts wieder und schau durchs Fenster: Sie wischt etwas Rotes auf.",
+          "Drinnen steht ein Foto von Jason auf ihrem Schreibtisch."
+        ],
+        "it": [
+          "Gioca la missione del capitolo 1 Pipework con Jason: sturando il lavandino di Mandy esce un dito umano, che lei raccoglie in fretta.",
+          "Poi gira fino al cortile: taniche di acido e candeggina vicino ai bidoni, una pala, un tratto di terra smossa grande quanto un corpo e un fusto di plastica.",
+          "Apri il bagagliaio della sua auto: una mannaia, corda, nastro adesivo e altro acido.",
+          "Torna di notte e guarda dalla finestra: la vedrai lavare via qualcosa di rosso.",
+          "Dentro, sulla scrivania, c'è una foto di Jason."
+        ],
+        "fr": [
+          "Jouez la mission du chapitre 1 Pipework avec Jason : en débouchant l'évier de Mandy, un doigt humain en sort et elle le récupère aussitôt.",
+          "Ensuite, faites le tour jusqu'au jardin : bidons d'acide et d'eau de Javel près des poubelles, une pelle, un carré de terre retournée de la taille d'un corps et un fût en plastique.",
+          "Ouvrez le coffre de sa voiture : un hachoir, de la corde, du ruban adhésif et encore de l'acide.",
+          "Revenez la nuit et regardez par la fenêtre : elle nettoie quelque chose de rouge.",
+          "À l'intérieur, une photo de Jason est posée sur son bureau."
+        ],
+        "ru": [
+          "Пройди за Джейсона миссию главы 1 Pipework: когда прочистишь раковину Мэнди, оттуда вылезет человеческий палец, и она быстро его заберёт.",
+          "Потом обойди дом и загляни во двор: канистры с кислотой и отбеливателем у мусорных баков, лопата, участок свежевскопанной земли размером с тело и пластиковая бочка.",
+          "Открой багажник её машины: тесак, верёвка, скотч и ещё кислота.",
+          "Вернись ночью и посмотри в окно: она отмывает что-то красное.",
+          "В доме на её столе стоит фотография Джейсона."
+        ],
+        "ja": [
+          "第1章のミッションPipeworkをJasonでプレイします。Mandyの流しの詰まりを取ると人間の指が出てきて、彼女がすぐに回収します。",
+          "その後、裏庭へ回ります。ゴミ箱の横に酸と漂白剤の容器、シャベル、人ひとり分の掘り返した土、プラスチックのドラム缶があります。",
+          "彼女の車のトランクを開けると、肉切り包丁、ロープ、テープ、さらに酸が入っています。",
+          "夜にまた来て窓からのぞくと、何か赤いものをモップで拭いています。",
+          "家の中の机には、Jasonの写真が置かれています。"
+        ],
+        "ko": [
+          "1장 미션 Pipework를 Jason으로 진행하세요. Mandy의 싱크대를 뚫으면 사람 손가락이 나오고, 그녀가 재빨리 챙겨 가요.",
+          "그 뒤 뒷마당으로 돌아가 보세요. 쓰레기통 옆 산성 약품과 표백제 통, 삽, 사람 크기로 파헤친 흙, 플라스틱 드럼통이 있어요.",
+          "그녀 차의 트렁크를 열면 고기 칼, 밧줄, 테이프, 산성 약품이 더 있어요.",
+          "밤에 다시 와서 창문으로 보면 뭔가 빨간 걸 닦고 있어요.",
+          "집 안 책상에는 Jason의 사진이 놓여 있어요."
+        ]
+      },
+      "map": [
+        {
+          "x": 588,
+          "y": 1150,
+          "r": 12
+        }
+      ],
+      "free": true,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.keengamer.com/articles/guides/gta-6-mandys-house-location-and-hidden-secrets/",
+          "source": "KeenGamer",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta6.house/library/locations/mandys-house",
+          "source": "gta6.house",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta6crew.net/locations/easter-egg-evidence-of-a-murder",
+          "source": "GTA6Crew",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "KeenGamer (20.11), gta6.house Mandy's house (upd 10.12), gta6crew 'Evidence of a Murder' marker: Mandy's small blue bungalow on Peach Palm Drive, northern Key Lento; Pipework (Chapter 1, Jason) finger in the sink; backyard acid/bleach jugs, shovel, dug patch and drum (grave from KeenGamer only); trunk with cleaver, rope, tape, acid (gta6.house: only before Lucia's release); night mopping red; Jason's photo on her desk. Game never confirms she's a killer. Different from dexter-kill-room."
+    },
+    {
+      "id": "psychic-rita-grayson",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Psychic Rita: five readings in Grayson",
+        "es": "La vidente Rita: cinco lecturas en Grayson",
+        "pt-BR": "A vidente Rita: cinco leituras em Grayson",
+        "de": "Hellseherin Rita: fünf Sitzungen in Grayson",
+        "it": "La sensitiva Rita: cinque letture a Grayson",
+        "fr": "Rita la voyante : cinq séances à Grayson",
+        "ru": "Гадалка Рита: пять сеансов в Grayson",
+        "ja": "占い師Rita：Graysonでの5回の占い",
+        "ko": "점술가 Rita: Grayson에서의 다섯 번의 점"
+      },
+      "summary": {
+        "en": "A drunk fortune teller in Grayson reads your future at night for $50. Her readings react to what you've done, and the fifth visit ends very differently.",
+        "es": "Una adivina borracha de Grayson te lee el futuro de noche por 50 $. Sus lecturas reaccionan a lo que has hecho, y la quinta visita termina de forma muy distinta.",
+        "pt-BR": "Uma vidente bêbada em Grayson lê seu futuro à noite por US$ 50. As leituras reagem ao que você fez, e a quinta visita termina de um jeito bem diferente.",
+        "de": "Eine betrunkene Wahrsagerin in Grayson liest dir nachts für 50 $ die Zukunft. Ihre Deutungen reagieren auf deine Taten, und der fünfte Besuch endet ganz anders.",
+        "it": "Una veggente ubriaca di Grayson ti legge il futuro di notte per 50 $. Le sue letture reagiscono a ciò che hai fatto, e la quinta visita finisce in modo molto diverso.",
+        "fr": "Une voyante ivre de Grayson lit votre avenir la nuit pour 50 $. Ses prédictions réagissent à vos actes, et la cinquième visite finit tout autrement.",
+        "ru": "Пьяная гадалка в Grayson по ночам предсказывает будущее за $50. Её предсказания зависят от твоих поступков, а пятый визит закончится совсем иначе.",
+        "ja": "Graysonの酔っぱらった占い師が、夜に50ドルで未来を占ってくれます。占いはあなたの行動に反応し、5回目の訪問はまったく違う結末を迎えます。",
+        "ko": "Grayson의 술 취한 점쟁이가 밤에 50달러를 받고 미래를 봐 줘요. 점괘는 당신이 한 일에 반응하고, 다섯 번째 방문은 전혀 다르게 끝나요."
+      },
+      "location": {
+        "en": "Southwest Grayson, Lummox County, near San Malo Bay: from the Pay 'n' Spray, keep right uphill to a purple neon house with a red PSYCHIC sign. It has no map icon.",
+        "es": "Suroeste de Grayson, Lummox County, cerca de San Malo Bay: desde el Pay 'n' Spray, sigue a la derecha cuesta arriba hasta una casa con neón morado y un cartel rojo de PSYCHIC. No tiene icono en el mapa.",
+        "pt-BR": "Sudoeste de Grayson, Lummox County, perto de San Malo Bay: do Pay 'n' Spray, siga pela direita morro acima até uma casa de neon roxo com placa vermelha PSYCHIC. Não tem ícone no mapa.",
+        "de": "Südwestliches Grayson, Lummox County, nahe der San Malo Bay: Vom Pay 'n' Spray rechts bergauf zu einem lila leuchtenden Haus mit rotem PSYCHIC-Schild. Kein Kartensymbol.",
+        "it": "Grayson sud-ovest, Lummox County, vicino a San Malo Bay: dal Pay 'n' Spray tieni la destra in salita fino a una casa con neon viola e insegna rossa PSYCHIC. Non ha icona sulla mappa.",
+        "fr": "Sud-ouest de Grayson, Lummox County, près de San Malo Bay : depuis le Pay 'n' Spray, gardez la droite en montée jusqu'à une maison aux néons violets avec une enseigne rouge PSYCHIC. Aucune icône sur la carte.",
+        "ru": "Юго-запад Grayson, Lummox County, у San Malo Bay: от Pay 'n' Spray держись правее в гору к дому с фиолетовым неоном и красной вывеской PSYCHIC. Значка на карте нет.",
+        "ja": "Lummox County、San Malo Bay近くのGrayson南西部。Pay 'n' Sprayから右手の坂を上ると、赤いPSYCHICの看板がある紫のネオンの家。マップアイコンはありません。",
+        "ko": "Lummox County San Malo Bay 근처 Grayson 남서쪽. Pay 'n' Spray에서 오른쪽 오르막을 따라가면 빨간 PSYCHIC 간판이 있는 보라색 네온 집이 나와요. 지도 아이콘은 없어요."
+      },
+      "reward": {
+        "en": "Five unique readings that react to your playthrough, and a shocking final scene",
+        "es": "Cinco lecturas únicas que reaccionan a tu partida y una escena final impactante",
+        "pt-BR": "Cinco leituras únicas que reagem à sua jogatina e uma cena final chocante",
+        "de": "Fünf einzigartige Sitzungen, die auf deinen Spielverlauf reagieren, und ein schockierendes Finale",
+        "it": "Cinque letture uniche che reagiscono alla tua partita e una scena finale scioccante",
+        "fr": "Cinq séances uniques qui réagissent à votre partie et une scène finale choc",
+        "ru": "Пять уникальных сеансов, зависящих от твоего прохождения, и шокирующий финал",
+        "ja": "プレイ内容に反応する5回の占いと衝撃のラストシーン",
+        "ko": "플레이에 반응하는 다섯 번의 점과 충격적인 마지막 장면"
+      },
+      "steps": {
+        "en": [
+          "Come alone after 9 PM with at least $50. Drive or walk there: arriving by fast travel can stop the event from starting.",
+          "Wake up Rita, who is passed out somewhere in the house, sit at the table and pay for a reading.",
+          "Come back on later nights for readings two to four. They comment on your robberies, your relationship and strange things you've seen.",
+          "Save before the fifth visit: the neon flickers, Rita is sober, and the reading ends in a cutscene you can't undo."
+        ],
+        "es": [
+          "Ve solo después de las 21:00 con al menos 50 $. Llega conduciendo o a pie: el viaje rápido puede impedir que empiece el evento.",
+          "Despierta a Rita, que está tirada en algún lugar de la casa, siéntate a la mesa y paga una lectura.",
+          "Vuelve otras noches para las lecturas dos a cuatro. Comentan tus robos, tu relación y cosas extrañas que hayas visto.",
+          "Guarda antes de la quinta visita: el neón parpadea, Rita está sobria y la lectura acaba en una escena que no se puede deshacer."
+        ],
+        "pt-BR": [
+          "Vá sozinho depois das 21h com pelo menos US$ 50. Chegue dirigindo ou a pé: a viagem rápida pode impedir que o evento comece.",
+          "Acorde a Rita, que está apagada em algum canto da casa, sente-se à mesa e pague uma leitura.",
+          "Volte em outras noites para as leituras dois a quatro. Elas comentam seus roubos, seu relacionamento e coisas estranhas que você viu.",
+          "Salve antes da quinta visita: o neon pisca, a Rita está sóbria e a leitura termina numa cena que não dá para desfazer."
+        ],
+        "de": [
+          "Komm allein nach 21 Uhr mit mindestens 50 $. Fahr oder lauf hin: Schnellreise kann verhindern, dass das Ereignis startet.",
+          "Weck Rita, die irgendwo im Haus schläft, setz dich an den Tisch und bezahl eine Sitzung.",
+          "Komm an späteren Abenden für die Sitzungen zwei bis vier wieder. Sie kommentieren deine Überfälle, deine Beziehung und seltsame Dinge, die du gesehen hast.",
+          "Speichere vor dem fünften Besuch: Das Neonlicht flackert, Rita ist nüchtern, und die Sitzung endet in einer Zwischensequenz, die sich nicht rückgängig machen lässt."
+        ],
+        "it": [
+          "Vai da solo dopo le 21 con almeno 50 $. Arriva in auto o a piedi: il viaggio rapido può impedire l'avvio dell'evento.",
+          "Sveglia Rita, crollata da qualche parte in casa, siediti al tavolo e paga una lettura.",
+          "Torna nelle notti successive per le letture dalla seconda alla quarta. Commentano le tue rapine, la tua relazione e le cose strane che hai visto.",
+          "Salva prima della quinta visita: il neon sfarfalla, Rita è sobria e la lettura finisce con una scena irreversibile."
+        ],
+        "fr": [
+          "Venez seul après 21 h avec au moins 50 $. Arrivez en voiture ou à pied : le voyage rapide peut empêcher l'événement de se lancer.",
+          "Réveillez Rita, affalée quelque part dans la maison, asseyez-vous à la table et payez une séance.",
+          "Revenez les nuits suivantes pour les séances deux à quatre. Elles évoquent vos braquages, votre couple et les choses étranges que vous avez vues.",
+          "Sauvegardez avant la cinquième visite : le néon clignote, Rita est sobre et la séance se termine par une cinématique irréversible."
+        ],
+        "ru": [
+          "Приходи один после 21:00 и с $50 в кармане. Доберись на машине или пешком: при быстром перемещении событие может не начаться.",
+          "Разбуди Риту, которая отключилась где-то в доме, сядь за стол и заплати за сеанс.",
+          "Возвращайся в другие ночи на сеансы со второго по четвёртый. Она будет говорить о твоих ограблениях, отношениях и странностях, которые ты видел.",
+          "Сохранись перед пятым визитом: неон мигает, Рита трезва, и сеанс закончится сценой, которую уже не отменить."
+        ],
+        "ja": [
+          "21時以降に、50ドル以上持って1人で行きます。車か徒歩で向かいましょう。ファストトラベルで着くとイベントが始まらないことがあります。",
+          "家のどこかで酔いつぶれているRitaを起こし、テーブルに座って占い代を払います。",
+          "別の夜に来て、2〜4回目の占いを受けます。あなたの強盗、恋人との関係、見てきた奇妙な出来事に触れてきます。",
+          "5回目の前にセーブを。ネオンが点滅し、しらふのRitaの占いは取り返しのつかないムービーで終わります。"
+        ],
+        "ko": [
+          "21시 이후에 50달러 이상 들고 혼자 가세요. 차나 걸어서 가세요. 빠른 이동으로 도착하면 이벤트가 시작되지 않을 수 있어요.",
+          "집 어딘가에 뻗어 있는 Rita를 깨우고, 탁자에 앉아 점값을 내세요.",
+          "다른 날 밤에 다시 와서 두 번째부터 네 번째 점을 보세요. 당신의 강도 행각, 연애, 목격한 이상한 일들을 언급해요.",
+          "다섯 번째 방문 전에 저장하세요. 네온이 깜빡이고 술이 깬 Rita의 점은 되돌릴 수 없는 컷신으로 끝나요."
+        ]
+      },
+      "map": [
+        {
+          "x": 366,
+          "y": 290,
+          "r": 12
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://gamerant.com/gta-6-rita-psychic-location-all-encounters/",
+          "source": "Game Rant",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.showgamer.com/en/guides/",
+          "source": "Showgamer",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta6.house/library/locations/3rd-eye-psychic",
+          "source": "gta6.house",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "Game Rant (12.12), showgamer (13.12), gta6.house 3rd Eye Psychic (upd 13.12): purple neon house with a red PSYCHIC sign in SW Grayson near San Malo Bay, uphill to the right from the Pay 'n' Spray; after 9 PM, alone, $50 per reading (showgamer: 5th is free); fast travel can stop it triggering; readings react to robberies, relationship, UFO, ghost, clone, La Llorona car; 5th visit Rita is sober and dies in a fire cutscene (permanent). No item reward."
+    },
+    {
+      "id": "russo-brainwashing-program",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "The Russo brainwashing program: break the time loop",
+        "es": "El programa de lavado de cerebro de Russo: rompe el bucle temporal",
+        "pt-BR": "O programa de lavagem cerebral do Russo: quebre o loop temporal",
+        "de": "Russos Gehirnwäsche-Programm: Durchbrich die Zeitschleife",
+        "it": "Il programma di lavaggio del cervello di Russo: spezza il loop temporale",
+        "fr": "Le programme de lavage de cerveau de Russo : brisez la boucle temporelle",
+        "ru": "Программа промывки мозгов Руссо: разорви временную петлю",
+        "ja": "Russoの洗脳プログラム：時間のループを断ち切れ",
+        "ko": "Russo의 세뇌 프로그램: 시간의 고리를 끊어라"
+      },
+      "summary": {
+        "en": "The President's bunkers go deeper than the armored car. A strange chair in the second bunker drops you into a time loop between past and future, and solving it ends with a permanent Focus upgrade.",
+        "es": "Los búnkeres del presidente esconden más que el coche blindado. Una extraña silla en el segundo búnker te mete en un bucle temporal entre pasado y futuro, y resolverlo te da una mejora permanente de Concentración.",
+        "pt-BR": "Os bunkers do presidente escondem mais do que o carro blindado. Uma cadeira estranha no segundo bunker te joga num loop temporal entre passado e futuro, e resolvê-lo dá um bônus permanente de Foco.",
+        "de": "Die Bunker des Präsidenten bergen mehr als den Panzerwagen. Ein seltsamer Stuhl im zweiten Bunker schickt dich in eine Zeitschleife zwischen Vergangenheit und Zukunft, und die Lösung bringt dauerhaft mehr Fokus.",
+        "it": "I bunker del presidente nascondono più dell'auto blindata. Una strana sedia nel secondo bunker ti getta in un loop temporale tra passato e futuro, e risolverlo dà un potenziamento permanente alla Concentrazione.",
+        "fr": "Les bunkers du président cachent plus que la voiture blindée. Un étrange fauteuil dans le deuxième bunker vous plonge dans une boucle temporelle entre passé et futur, et la résoudre offre un bonus de Concentration permanent.",
+        "ru": "Бункеры президента скрывают больше, чем бронемашину. Странное кресло во втором бункере отправит тебя во временную петлю между прошлым и будущим, а её решение навсегда прокачает фокус.",
+        "ja": "大統領の地下壕には装甲車以上のものが隠されています。2つ目の地下壕の奇妙な椅子に座ると過去と未来の時間ループに入り、解くとフォーカスが永久に強化されます。",
+        "ko": "대통령의 벙커에는 장갑차보다 더 많은 게 숨겨져 있어요. 두 번째 벙커의 이상한 의자에 앉으면 과거와 미래 사이 시간의 고리에 갇히고, 풀면 집중력이 영구히 강화돼요."
+      },
+      "location": {
+        "en": "The second bunker (IAA site) from the President's bunker chain, behind the hidden hatch with code 085355.",
+        "es": "El segundo búnker (instalación de la IAA) de la cadena de los búnkeres del presidente, tras la trampilla oculta con el código 085355.",
+        "pt-BR": "O segundo bunker (instalação da IAA) da sequência dos bunkers do presidente, atrás do alçapão escondido com o código 085355.",
+        "de": "Der zweite Bunker (IAA-Anlage) aus der Präsidentenbunker-Kette, hinter der versteckten Luke mit dem Code 085355.",
+        "it": "Il secondo bunker (sito IAA) della catena dei bunker del presidente, dietro la botola nascosta con il codice 085355.",
+        "fr": "Le deuxième bunker (site de l'IAA) de la série des bunkers du président, derrière la trappe cachée au code 085355.",
+        "ru": "Второй бункер (объект IAA) из цепочки президентских бункеров, за скрытым люком с кодом 085355.",
+        "ja": "大統領の地下壕シリーズの2つ目（IAA施設）。コード085355の隠しハッチの先。",
+        "ko": "대통령 벙커 시리즈의 두 번째 벙커(IAA 시설). 코드 085355의 숨겨진 해치 너머예요."
+      },
+      "reward": {
+        "en": "A permanently bigger Focus bar, the Brainwasher 1922 pistol and a new tattoo",
+        "es": "Una barra de Concentración más grande para siempre, la pistola Brainwasher 1922 y un tatuaje nuevo",
+        "pt-BR": "Uma barra de Foco maior para sempre, a pistola Brainwasher 1922 e uma tatuagem nova",
+        "de": "Dauerhaft größere Fokusleiste, die Brainwasher-1922-Pistole und ein neues Tattoo",
+        "it": "Barra della Concentrazione più grande per sempre, la pistola Brainwasher 1922 e un nuovo tatuaggio",
+        "fr": "Une jauge de Concentration plus grande pour toujours, le pistolet Brainwasher 1922 et un nouveau tatouage",
+        "ru": "Навсегда увеличенная шкала фокуса, пистолет Brainwasher 1922 и новая татуировка",
+        "ja": "永久に伸びるフォーカスゲージ、Brainwasher 1922拳銃、新しいタトゥー",
+        "ko": "영구히 늘어나는 집중력 게이지, Brainwasher 1922 권총, 새 문신"
+      },
+      "steps": {
+        "en": [
+          "Finish the President's bunker chain first, then go back down into the second bunker and restore the power.",
+          "Crouch under the shutter in the southwest hall to reach the control room and press both red buttons.",
+          "Sit in the chair marked ??? in the room with the swirling TV. You're now in a time loop: use the clock to jump between the Past and Future versions of the bunker and answer the phones.",
+          "Use Focus to follow the trails from beds 09, 06 and 07: that gives the door code 090607 in the Past bunker.",
+          "On the computer, enter the password PresidentRusso0612 and choose Find The Source.",
+          "In the Future bunker's lab, inspect the photo on the wall and take the pistol from the case that opens.",
+          "Back at the Past bunker's computer, choose Break The Cycle, go through the double red doors and deal with Russo."
+        ],
+        "es": [
+          "Termina primero la cadena de los búnkeres del presidente, vuelve a bajar al segundo búnker y restablece la electricidad.",
+          "Agáchate bajo la persiana del pasillo suroeste para llegar a la sala de control y pulsa los dos botones rojos.",
+          "Siéntate en la silla marcada ??? en la sala de la tele con remolinos. Ahora estás en un bucle temporal: usa el reloj para saltar entre las versiones Pasado y Futuro del búnker y contesta los teléfonos.",
+          "Usa la Concentración para seguir los rastros desde las camas 09, 06 y 07: eso da el código de puerta 090607 en el búnker del Pasado.",
+          "En el ordenador, introduce la contraseña PresidentRusso0612 y elige Find The Source.",
+          "En el laboratorio del búnker del Futuro, examina la foto de la pared y coge la pistola del maletín que se abre.",
+          "De vuelta en el ordenador del búnker del Pasado, elige Break The Cycle, cruza las puertas rojas dobles y encárgate de Russo."
+        ],
+        "pt-BR": [
+          "Termine antes a sequência dos bunkers do presidente, volte ao segundo bunker e religue a energia.",
+          "Abaixe-se sob a persiana do corredor sudoeste para chegar à sala de controle e aperte os dois botões vermelhos.",
+          "Sente na cadeira marcada ??? na sala da TV com espirais. Agora você está num loop temporal: use o relógio para pular entre as versões Passado e Futuro do bunker e atenda os telefones.",
+          "Use o Foco para seguir as trilhas das camas 09, 06 e 07: isso dá o código da porta 090607 no bunker do Passado.",
+          "No computador, digite a senha PresidentRusso0612 e escolha Find The Source.",
+          "No laboratório do bunker do Futuro, examine a foto na parede e pegue a pistola da maleta que se abre.",
+          "De volta ao computador do bunker do Passado, escolha Break The Cycle, passe pelas portas vermelhas duplas e cuide do Russo."
+        ],
+        "de": [
+          "Schließ zuerst die Präsidentenbunker-Kette ab, steig dann wieder in den zweiten Bunker und stell den Strom wieder her.",
+          "Duck dich unter dem Rolltor im Südwestflur hindurch zum Kontrollraum und drück beide roten Knöpfe.",
+          "Setz dich im Raum mit dem flimmernden Fernseher auf den Stuhl mit der Aufschrift ???. Jetzt steckst du in einer Zeitschleife: Spring mit der Uhr zwischen Vergangenheits- und Zukunftsversion des Bunkers und geh an die Telefone.",
+          "Folge mit Fokus den Spuren von den Betten 09, 06 und 07: Das ergibt den Türcode 090607 im Vergangenheitsbunker.",
+          "Gib am Computer das Passwort PresidentRusso0612 ein und wähle Find The Source.",
+          "Untersuche im Labor des Zukunftsbunkers das Foto an der Wand und nimm die Pistole aus dem Koffer, der sich öffnet.",
+          "Wähle am Computer des Vergangenheitsbunkers Break The Cycle, geh durch die roten Doppeltüren und kümmere dich um Russo."
+        ],
+        "it": [
+          "Completa prima la catena dei bunker del presidente, poi torna giù nel secondo bunker e ripristina la corrente.",
+          "Abbassati sotto la saracinesca del corridoio sud-ovest per raggiungere la sala controllo e premi entrambi i pulsanti rossi.",
+          "Siediti sulla sedia con la scritta ??? nella stanza con la TV a spirale. Ora sei in un loop temporale: usa l'orologio per saltare tra le versioni Passato e Futuro del bunker e rispondi ai telefoni.",
+          "Usa la Concentrazione per seguire le tracce dai letti 09, 06 e 07: ottieni il codice della porta 090607 nel bunker del Passato.",
+          "Al computer inserisci la password PresidentRusso0612 e scegli Find The Source.",
+          "Nel laboratorio del bunker del Futuro esamina la foto sul muro e prendi la pistola dalla valigetta che si apre.",
+          "Tornato al computer del bunker del Passato, scegli Break The Cycle, attraversa le doppie porte rosse e occupati di Russo."
+        ],
+        "fr": [
+          "Terminez d'abord la série des bunkers du président, puis redescendez dans le deuxième bunker et rétablissez le courant.",
+          "Accroupissez-vous sous le volet du couloir sud-ouest pour atteindre la salle de contrôle et appuyez sur les deux boutons rouges.",
+          "Asseyez-vous sur le fauteuil marqué ??? dans la pièce à la télé tourbillonnante. Vous voilà dans une boucle temporelle : utilisez l'horloge pour passer des versions Passé et Futur du bunker et répondez aux téléphones.",
+          "Utilisez la Concentration pour suivre les traces des lits 09, 06 et 07 : cela donne le code de porte 090607 dans le bunker du Passé.",
+          "Sur l'ordinateur, entrez le mot de passe PresidentRusso0612 et choisissez Find The Source.",
+          "Dans le labo du bunker du Futur, examinez la photo au mur et prenez le pistolet dans la mallette qui s'ouvre.",
+          "De retour à l'ordinateur du bunker du Passé, choisissez Break The Cycle, franchissez les doubles portes rouges et occupez-vous de Russo."
+        ],
+        "ru": [
+          "Сначала пройди цепочку президентских бункеров, потом снова спустись во второй бункер и включи электричество.",
+          "Пригнись под ставнем в юго-западном коридоре, доберись до пульта управления и нажми обе красные кнопки.",
+          "Сядь в кресло с надписью ??? в комнате с крутящимся экраном. Теперь ты во временной петле: часами переключайся между Прошлым и Будущим бункера и отвечай на телефоны.",
+          "Через фокус пройди по следам от кроватей 09, 06 и 07: получишь код двери 090607 в бункере Прошлого.",
+          "Введи на компьютере пароль PresidentRusso0612 и выбери Find The Source.",
+          "В лаборатории бункера Будущего осмотри фото на стене и забери пистолет из открывшегося кейса.",
+          "Вернись к компьютеру в Прошлом, выбери Break The Cycle, пройди через красные двойные двери и разберись с Руссо."
+        ],
+        "ja": [
+          "まず大統領の地下壕シリーズをクリアし、2つ目の地下壕に戻って電源を復旧します。",
+          "南西の廊下のシャッターの下をしゃがんでくぐり、制御室で赤いボタンを2つとも押します。",
+          "渦巻くテレビがある部屋の「???」と書かれた椅子に座ります。時間ループに入るので、時計を使って地下壕の「過去」と「未来」を行き来し、電話に出ます。",
+          "フォーカスでベッド09、06、07からの痕跡をたどると、過去の地下壕のドアコード090607がわかります。",
+          "パソコンにパスワードPresidentRusso0612を入力し、Find The Sourceを選びます。",
+          "未来の地下壕の研究室で壁の写真を調べ、開いたケースから拳銃を取ります。",
+          "過去の地下壕のパソコンに戻ってBreak The Cycleを選び、赤い両開きドアを抜けてRussoと決着をつけます。"
+        ],
+        "ko": [
+          "먼저 대통령 벙커 시리즈를 끝내고, 두 번째 벙커로 다시 내려가 전원을 복구하세요.",
+          "남서쪽 복도의 셔터 밑으로 웅크려 지나가 제어실에서 빨간 버튼 두 개를 모두 누르세요.",
+          "소용돌이치는 TV가 있는 방의 ??? 표시 의자에 앉으세요. 이제 시간의 고리에 갇혀요. 시계로 벙커의 과거와 미래를 오가며 전화를 받으세요.",
+          "집중력으로 침대 09, 06, 07에서 이어지는 흔적을 따라가면 과거 벙커의 문 코드 090607이 나와요.",
+          "컴퓨터에 비밀번호 PresidentRusso0612를 입력하고 Find The Source를 고르세요.",
+          "미래 벙커의 실험실에서 벽 사진을 살펴보고, 열린 케이스에서 권총을 챙기세요.",
+          "과거 벙커의 컴퓨터로 돌아와 Break The Cycle을 고르고, 빨간 양문을 지나 Russo를 처리하세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 380,
+          "y": 890,
+          "r": 16
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.thegamer.com/",
+          "source": "TheGamer",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.shacknews.com/article/151727/",
+          "source": "Shacknews",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "TheGamer (30.11) + Shacknews: after the presidents-bunker chain, in the second bunker (IAA site) restore power, crouch under the SW hall shutter, press both red buttons in the control room, sit in the '???' chair; time loop between Past and Future bunkers via the clock; Focus trails from beds 09, 06, 07 = door code 090607 (Past); computer password PresidentRusso0612, Find The Source; Future lab photo -> pistol case; Past computer Break The Cycle; red doors, shoot Russo. Rewards: bigger Focus bar, Brainwasher 1922 pistol, tattoo. Bunker 2 location: app/guides say Big Pine; TheGamer and Shacknews say Grassrivers near Tola Bay; pin matches presidents-bunker pin 4."
+    },
+    {
+      "id": "freddie-hurricane-bunker",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Freddie's bunker: unlock hurricanes",
+        "es": "El búnker de Freddie: desbloquea los huracanes",
+        "pt-BR": "O bunker do Freddie: desbloqueie os furacões",
+        "de": "Freddies Bunker: Schalte Hurrikane frei",
+        "it": "Il bunker di Freddie: sblocca gli uragani",
+        "fr": "Le bunker de Freddie : débloquez les ouragans",
+        "ru": "Бункер Фредди: открой ураганы",
+        "ja": "Freddieの地下壕：ハリケーンを解放",
+        "ko": "Freddie의 벙커: 허리케인 해금"
+      },
+      "summary": {
+        "en": "A doomsday prepper on Lake Leonida wants someone to test his defenses: mines, drones and an electrified door. Get inside and he unlocks hurricane weather for the rest of your game.",
+        "es": "Un survivalista del Lake Leonida quiere que alguien ponga a prueba sus defensas: minas, drones y una puerta electrificada. Entra y desbloqueará los huracanes para el resto de la partida.",
+        "pt-BR": "Um preparador para o fim do mundo no Lake Leonida quer alguém para testar suas defesas: minas, drones e uma porta eletrificada. Entre e ele libera furacões pelo resto do jogo.",
+        "de": "Ein Weltuntergangs-Prepper am Lake Leonida will seine Abwehr testen lassen: Minen, Drohnen und eine Starkstromtür. Komm hinein, und er schaltet Hurrikan-Wetter für den Rest deines Spiels frei.",
+        "it": "Un survivalista sul Lake Leonida vuole qualcuno che metta alla prova le sue difese: mine, droni e una porta elettrificata. Entra e sbloccherà gli uragani per il resto della partita.",
+        "fr": "Un survivaliste du Lake Leonida veut qu'on teste ses défenses : mines, drones et porte électrifiée. Entrez, et il débloque les ouragans pour le reste de votre partie.",
+        "ru": "Выживальщик на Lake Leonida хочет, чтобы кто-то проверил его защиту: мины, дроны и дверь под током. Проберись внутрь, и он откроет ураганы до конца игры.",
+        "ja": "Lake Leonidaの終末論者のプレッパーが、地雷、ドローン、電気が流れるドアの防衛テストを求めています。中に入れれば、以降のゲームでハリケーンが発生するようになります。",
+        "ko": "Lake Leonida의 종말 대비족이 지뢰, 드론, 전기가 흐르는 문으로 된 방어를 시험해 달래요. 안에 들어가면 남은 게임 동안 허리케인 날씨가 해금돼요."
+      },
+      "location": {
+        "en": "North Leonard County, on the north shore of Lake Leonida near the Lummox County border and SR-27: a walled compound with containers, watchtowers and a water tower in the northeast corner.",
+        "es": "North Leonard County, en la orilla norte del Lake Leonida, cerca del límite con Lummox County y la SR-27: un recinto amurallado con contenedores, torres de vigilancia y un depósito de agua en la esquina noreste.",
+        "pt-BR": "North Leonard County, na margem norte do Lake Leonida, perto da divisa com Lummox County e da SR-27: um complexo murado com contêineres, torres de vigia e uma caixa-d'água no canto nordeste.",
+        "de": "North Leonard County am Nordufer des Lake Leonida, nahe der Grenze zu Lummox County und der SR-27: ein ummauertes Gelände mit Containern, Wachtürmen und einem Wasserturm in der Nordostecke.",
+        "it": "North Leonard County, sulla riva nord del Lake Leonida vicino al confine con Lummox County e alla SR-27: un complesso cintato con container, torrette e un serbatoio d'acqua nell'angolo nord-est.",
+        "fr": "North Leonard County, sur la rive nord du Lake Leonida près de la limite de Lummox County et de la SR-27 : un complexe fortifié avec conteneurs, miradors et château d'eau à l'angle nord-est.",
+        "ru": "North Leonard County, северный берег Lake Leonida у границы с Lummox County и трассы SR-27: огороженная база с контейнерами, вышками и водонапорной башней в северо-восточном углу.",
+        "ja": "North Leonard County、Lummox County境界とSR-27近くのLake Leonida北岸。コンテナや監視塔があり、北東の角に給水塔がある塀に囲まれた敷地。",
+        "ko": "North Leonard County, Lummox County 경계와 SR-27 근처 Lake Leonida 북쪽 호숫가. 컨테이너와 감시탑이 있고 북동쪽 모서리에 급수탑이 있는 담장 두른 단지예요."
+      },
+      "reward": {
+        "en": "Hurricane weather for the rest of your game, cash and Freddie's Benefactor Dubsta",
+        "es": "Huracanes para el resto de la partida, dinero y el Benefactor Dubsta de Freddie",
+        "pt-BR": "Furacões pelo resto do jogo, dinheiro e o Benefactor Dubsta do Freddie",
+        "de": "Hurrikan-Wetter für den Rest des Spiels, Geld und Freddies Benefactor Dubsta",
+        "it": "Uragani per il resto della partita, soldi e la Benefactor Dubsta di Freddie",
+        "fr": "Des ouragans pour le reste de la partie, de l'argent et le Benefactor Dubsta de Freddie",
+        "ru": "Ураганы до конца игры, деньги и Benefactor Dubsta Фредди",
+        "ja": "以降のゲームでのハリケーン、現金、FreddieのBenefactor Dubsta",
+        "ko": "남은 게임 동안의 허리케인, 현금, Freddie의 Benefactor Dubsta"
+      },
+      "steps": {
+        "en": [
+          "On the east side of the compound, push the orange container aside with the loader or bulldozer and climb down the hatch into the tunnel.",
+          "Spot the mines with Focus, shoot down two drones and use the intercom. Freddie sends you away and adds himself to your contacts.",
+          "Keep playing for a few in-game days (sleeping doesn't count) until Freddie texts you.",
+          "Come back: the tunnel is sealed now, so climb the northeast water tower and drop onto the roof. Watch for mines and bring an automatic weapon for the drone waves.",
+          "Touch the door handle, take the shock, and Freddie lets you in.",
+          "Do the tour and the podcast, then choose to stay or leave when the hurricane alert comes."
+        ],
+        "es": [
+          "En el lado este del recinto, aparta el contenedor naranja con la cargadora o la excavadora y baja por la trampilla al túnel.",
+          "Detecta las minas con Concentración, derriba dos drones y usa el interfono. Freddie te echa y se añade a tus contactos.",
+          "Sigue jugando unos días de juego (dormir no cuenta) hasta que Freddie te escriba.",
+          "Vuelve: el túnel ahora está sellado, así que sube al depósito de agua del noreste y salta al tejado. Cuidado con las minas y lleva un arma automática para las oleadas de drones.",
+          "Toca el pomo de la puerta, aguanta la descarga y Freddie te dejará entrar.",
+          "Haz la visita y el pódcast, y elige quedarte o irte cuando llegue la alerta de huracán."
+        ],
+        "pt-BR": [
+          "No lado leste do complexo, empurre o contêiner laranja com a carregadeira ou o trator e desça pelo alçapão até o túnel.",
+          "Encontre as minas com o Foco, derrube dois drones e use o interfone. O Freddie te manda embora e se adiciona aos seus contatos.",
+          "Continue jogando por alguns dias no jogo (dormir não conta) até o Freddie mandar mensagem.",
+          "Volte: o túnel agora está lacrado, então suba na caixa-d'água a nordeste e pule no telhado. Cuidado com as minas e leve uma arma automática para as ondas de drones.",
+          "Toque na maçaneta, aguente o choque e o Freddie te deixa entrar.",
+          "Faça o tour e o podcast e escolha ficar ou sair quando vier o alerta de furacão."
+        ],
+        "de": [
+          "Schieb an der Ostseite des Geländes den orangefarbenen Container mit dem Radlader oder Bulldozer weg und steig durch die Luke in den Tunnel.",
+          "Entdecke die Minen mit Fokus, schieß zwei Drohnen ab und benutz die Gegensprechanlage. Freddie schickt dich weg und speichert sich in deinen Kontakten.",
+          "Spiel ein paar Ingame-Tage weiter (Schlafen zählt nicht), bis Freddie dir schreibt.",
+          "Komm zurück: Der Tunnel ist jetzt dicht, also kletter auf den Wasserturm im Nordosten und spring aufs Dach. Achte auf Minen und nimm eine automatische Waffe für die Drohnenwellen mit.",
+          "Fass den Türgriff an, steck den Stromschlag ein, und Freddie lässt dich rein.",
+          "Mach die Führung und den Podcast mit und entscheide dich beim Hurrikan-Alarm, ob du bleibst oder gehst."
+        ],
+        "it": [
+          "Sul lato est del complesso, sposta il container arancione con la pala o il bulldozer e scendi dalla botola nel tunnel.",
+          "Individua le mine con la Concentrazione, abbatti due droni e usa il citofono. Freddie ti manda via e si aggiunge ai contatti.",
+          "Continua a giocare per qualche giorno di gioco (dormire non conta) finché Freddie non ti scrive.",
+          "Torna: ora il tunnel è sigillato, quindi sali sul serbatoio d'acqua a nord-est e lanciati sul tetto. Attento alle mine e porta un'arma automatica per le ondate di droni.",
+          "Tocca la maniglia, prendi la scossa e Freddie ti fa entrare.",
+          "Fai il giro e il podcast, poi scegli se restare o andartene all'allerta uragano."
+        ],
+        "fr": [
+          "À l'est du complexe, poussez le conteneur orange avec la chargeuse ou le bulldozer et descendez par la trappe dans le tunnel.",
+          "Repérez les mines avec la Concentration, abattez deux drones et utilisez l'interphone. Freddie vous renvoie et s'ajoute à vos contacts.",
+          "Continuez à jouer quelques jours en jeu (dormir ne compte pas) jusqu'à ce que Freddie vous écrive.",
+          "Revenez : le tunnel est désormais scellé, alors grimpez au château d'eau nord-est et sautez sur le toit. Méfiez-vous des mines et prenez une arme automatique pour les vagues de drones.",
+          "Touchez la poignée de porte, encaissez la décharge, et Freddie vous fait entrer.",
+          "Faites la visite et le podcast, puis choisissez de rester ou partir à l'alerte ouragan."
+        ],
+        "ru": [
+          "С восточной стороны базы отодвинь оранжевый контейнер погрузчиком или бульдозером и спустись через люк в тоннель.",
+          "Найди мины фокусом, сбей два дрона и воспользуйся домофоном. Фредди тебя прогонит и добавится в контакты.",
+          "Поиграй несколько игровых дней (сон не считается), пока Фредди не напишет.",
+          "Возвращайся: тоннель теперь заварен, поэтому залезь на водонапорную башню на северо-востоке и спрыгни на крышу. Следи за минами и возьми автомат против волн дронов.",
+          "Возьмись за дверную ручку, получи разряд тока — и Фредди тебя впустит.",
+          "Пройди экскурсию и подкаст, а при штормовом предупреждении реши, остаться или уйти."
+        ],
+        "ja": [
+          "敷地の東側で、ローダーかブルドーザーでオレンジのコンテナを押しのけ、ハッチからトンネルに降ります。",
+          "フォーカスで地雷を見つけ、ドローン2機を撃ち落としてインターホンを使います。Freddieに追い返され、連絡先に追加されます。",
+          "Freddieからメッセージが来るまで、ゲーム内で数日プレイを続けます（睡眠はカウントされません）。",
+          "戻るとトンネルは封鎖されているので、北東の給水塔に登って屋根へ飛び降ります。地雷に注意し、ドローンの群れには自動火器で対処しましょう。",
+          "ドアノブに触れて感電すると、Freddieが中に入れてくれます。",
+          "見学とポッドキャストを済ませ、ハリケーン警報が出たら残るか去るかを選びます。"
+        ],
+        "ko": [
+          "단지 동쪽에서 로더나 불도저로 주황색 컨테이너를 밀어내고 해치로 터널에 내려가세요.",
+          "집중력으로 지뢰를 찾고 드론 두 대를 격추한 뒤 인터폰을 쓰세요. Freddie가 돌려보내고 연락처에 추가돼요.",
+          "Freddie에게 문자가 올 때까지 게임 시간으로 며칠 더 플레이하세요(잠은 안 쳐요).",
+          "다시 오면 터널이 막혀 있으니 북동쪽 급수탑에 올라 지붕으로 뛰어내리세요. 지뢰를 조심하고, 드론 떼에는 자동 화기를 쓰세요.",
+          "문손잡이를 잡아 감전되면 Freddie가 들여보내 줘요.",
+          "견학과 팟캐스트를 마치고, 허리케인 경보가 오면 남을지 떠날지 고르세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 632,
+          "y": 392,
+          "r": 22
+        }
+      ],
+      "free": false,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://rarethief.com/how-to-unlock-the-hurricane-in-gta-vi/",
+          "source": "Rare Thief",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://duuro.net/blog/gta-6-unlock-hurricanes",
+          "source": "Duuro",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "rarethief (25.11), duuro (upd 8.12), listed by KeenGamer side-missions (23.11, $10,000 + hurricane weather): Retest Freddie's Defenses, walled compound on the north shore of Lake Leonida near the Lummox border and SR-27; container + hatch, mines, drones, intercom; Freddie texts days later; water tower NE, roof; shocked by the door handle; tour, podcast, stay or leave at the hurricane alert. Hurricanes unlocked for the save, Benefactor Dubsta, counts toward Strangers & Freaks. Cash $7,500 (rarethief) vs $5k-25k. Only fansites read in full, so yellow."
+    },
+    {
+      "id": "black-eagle-warehouse-safe",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Black Eagle warehouse: codes 789987 and 031462",
+        "es": "El almacén de Black Eagle: códigos 789987 y 031462",
+        "pt-BR": "O galpão da Black Eagle: códigos 789987 e 031462",
+        "de": "Das Black-Eagle-Lagerhaus: Codes 789987 und 031462",
+        "it": "Il magazzino Black Eagle: codici 789987 e 031462",
+        "fr": "L'entrepôt Black Eagle : codes 789987 et 031462",
+        "ru": "Склад Black Eagle: коды 789987 и 031462",
+        "ja": "Black Eagle倉庫：コード789987と031462",
+        "ko": "Black Eagle 창고: 코드 789987과 031462"
+      },
+      "summary": {
+        "en": "The warehouse next to a Balsero gun shop hides a safe and a locked-away rifle. Clues in the shop and on a computer give you both codes.",
+        "es": "El almacén junto a una armería de Balsero esconde una caja fuerte y un rifle bajo llave. Las pistas de la tienda y de un ordenador te dan los dos códigos.",
+        "pt-BR": "O galpão ao lado de uma loja de armas em Balsero esconde um cofre e um rifle trancado. Pistas na loja e num computador entregam os dois códigos.",
+        "de": "Das Lagerhaus neben einem Waffenladen in Balsero verbirgt einen Safe und ein weggeschlossenes Gewehr. Hinweise im Laden und auf einem Computer verraten beide Codes.",
+        "it": "Il magazzino accanto a un'armeria di Balsero nasconde una cassaforte e un fucile sotto chiave. Gli indizi nel negozio e su un computer ti danno entrambi i codici.",
+        "fr": "L'entrepôt voisin d'une armurerie de Balsero cache un coffre et un fusil sous clé. Des indices dans la boutique et sur un ordinateur donnent les deux codes.",
+        "ru": "Склад рядом с оружейным магазином в Balsero прячет сейф и запертую винтовку. Подсказки в магазине и на компьютере дают оба кода.",
+        "ja": "Balseroの銃砲店の隣の倉庫に、金庫と鍵のかかったライフルがあります。店とパソコンの手がかりから両方のコードがわかります。",
+        "ko": "Balsero 총포상 옆 창고에 금고와 잠긴 소총이 숨겨져 있어요. 가게와 컴퓨터의 단서로 두 코드를 알아낼 수 있어요."
+      },
+      "location": {
+        "en": "Northwest Balsero, western Vice City: the building just right of the Black Eagle Ammu-Nation, near the Griffin Shooting Range.",
+        "es": "Noroeste de Balsero, oeste de Vice City: el edificio justo a la derecha del Ammu-Nation Black Eagle, cerca del Griffin Shooting Range.",
+        "pt-BR": "Noroeste de Balsero, oeste de Vice City: o prédio logo à direita da Ammu-Nation Black Eagle, perto do Griffin Shooting Range.",
+        "de": "Nordwestliches Balsero im Westen von Vice City: das Gebäude direkt rechts neben dem Black-Eagle-Ammu-Nation, nahe der Griffin Shooting Range.",
+        "it": "Balsero nord-ovest, Vice City ovest: l'edificio subito a destra dell'Ammu-Nation Black Eagle, vicino al Griffin Shooting Range.",
+        "fr": "Nord-ouest de Balsero, ouest de Vice City : le bâtiment juste à droite de l'Ammu-Nation Black Eagle, près du Griffin Shooting Range.",
+        "ru": "Северо-запад Balsero, запад Vice City: здание сразу справа от Ammu-Nation Black Eagle, недалеко от Griffin Shooting Range.",
+        "ja": "Vice City西部、Balsero北西。Griffin Shooting Range近くのAmmu-Nation Black Eagleのすぐ右の建物。",
+        "ko": "Vice City 서부 Balsero 북서쪽. Griffin Shooting Range 근처 Ammu-Nation Black Eagle 바로 오른쪽 건물이에요."
+      },
+      "reward": {
+        "en": "Kalinga .50 pistol, cash and the M306 TMR rifle",
+        "es": "Pistola Kalinga .50, dinero y el rifle M306 TMR",
+        "pt-BR": "Pistola Kalinga .50, dinheiro e o rifle M306 TMR",
+        "de": "Kalinga-.50-Pistole, Geld und das M306-TMR-Gewehr",
+        "it": "Pistola Kalinga .50, soldi e il fucile M306 TMR",
+        "fr": "Pistolet Kalinga .50, de l'argent et le fusil M306 TMR",
+        "ru": "Пистолет Kalinga .50, деньги и винтовка M306 TMR",
+        "ja": "Kalinga .50拳銃、現金、M306 TMRライフル",
+        "ko": "Kalinga .50 권총, 현금, M306 TMR 소총"
+      },
+      "steps": {
+        "en": [
+          "Inside the Black Eagle gun shop, crouch through the staff door. A notepad there points you to a shooting target.",
+          "Read the numbers on that target: they make the office code 789987.",
+          "Get into the warehouse through the gap at the loading bay, the side door or the roof.",
+          "Enter 789987 on the office keypad. The armed workers may put up a fight.",
+          "A note on the computer, Mom's Bday 03/14/62, gives the safe code 031462.",
+          "Use the forklift to move the crates blocking the fenced storage area and take the rifle case behind them."
+        ],
+        "es": [
+          "Dentro de la armería Black Eagle, pasa agachado por la puerta del personal. Una libreta te dirige a una diana.",
+          "Lee los números de esa diana: forman el código de la oficina, 789987.",
+          "Entra en el almacén por el hueco del muelle de carga, la puerta lateral o el tejado.",
+          "Introduce 789987 en el teclado de la oficina. Los trabajadores armados pueden plantar cara.",
+          "Una nota en el ordenador, Mom's Bday 03/14/62, da el código de la caja fuerte: 031462.",
+          "Usa la carretilla elevadora para apartar las cajas que bloquean la zona vallada y coge el maletín del rifle que hay detrás."
+        ],
+        "pt-BR": [
+          "Dentro da loja Black Eagle, passe abaixado pela porta dos funcionários. Um bloco de notas aponta para um alvo de tiro.",
+          "Leia os números desse alvo: eles formam o código do escritório, 789987.",
+          "Entre no galpão pela abertura da doca de carga, pela porta lateral ou pelo telhado.",
+          "Digite 789987 no teclado do escritório. Os funcionários armados podem reagir.",
+          "Uma nota no computador, Mom's Bday 03/14/62, dá o código do cofre: 031462.",
+          "Use a empilhadeira para tirar os caixotes que bloqueiam a área cercada e pegue a maleta do rifle atrás deles."
+        ],
+        "de": [
+          "Duck dich im Black-Eagle-Waffenladen durch die Personaltür. Ein Notizblock dort verweist auf eine Schießscheibe.",
+          "Lies die Zahlen auf dieser Scheibe: Sie ergeben den Bürocode 789987.",
+          "Komm durch die Lücke an der Laderampe, die Seitentür oder übers Dach ins Lagerhaus.",
+          "Gib 789987 am Bürotastenfeld ein. Die bewaffneten Arbeiter wehren sich eventuell.",
+          "Eine Notiz am Computer, Mom's Bday 03/14/62, liefert den Safe-Code 031462.",
+          "Räum mit dem Gabelstapler die Kisten vor dem umzäunten Lagerbereich weg und nimm den Gewehrkoffer dahinter."
+        ],
+        "it": [
+          "Nell'armeria Black Eagle passa abbassato dalla porta del personale. Un taccuino ti indirizza a un bersaglio.",
+          "Leggi i numeri su quel bersaglio: formano il codice dell'ufficio, 789987.",
+          "Entra nel magazzino dal varco della baia di carico, dalla porta laterale o dal tetto.",
+          "Inserisci 789987 sul tastierino dell'ufficio. Gli operai armati potrebbero reagire.",
+          "Una nota sul computer, Mom's Bday 03/14/62, dà il codice della cassaforte: 031462.",
+          "Usa il muletto per spostare le casse che bloccano l'area recintata e prendi la valigetta del fucile dietro di esse."
+        ],
+        "fr": [
+          "Dans l'armurerie Black Eagle, passez accroupi par la porte du personnel. Un bloc-notes vous renvoie à une cible.",
+          "Lisez les chiffres sur cette cible : ils forment le code du bureau, 789987.",
+          "Entrez dans l'entrepôt par l'ouverture du quai de chargement, la porte latérale ou le toit.",
+          "Tapez 789987 sur le digicode du bureau. Les employés armés peuvent riposter.",
+          "Une note sur l'ordinateur, Mom's Bday 03/14/62, donne le code du coffre : 031462.",
+          "Déplacez au chariot élévateur les caisses qui bloquent la zone grillagée et prenez la mallette du fusil derrière."
+        ],
+        "ru": [
+          "В оружейном магазине Black Eagle пригнись и пройди в служебную дверь. Блокнот там укажет на мишень.",
+          "Посмотри цифры на этой мишени: из них складывается код офиса 789987.",
+          "Проберись на склад через проём у погрузочной рампы, боковую дверь или крышу.",
+          "Набери 789987 на кодовой панели офиса. Вооружённые рабочие могут оказать сопротивление.",
+          "Заметка на компьютере, Mom's Bday 03/14/62, даёт код сейфа: 031462.",
+          "Отодвинь погрузчиком ящики у огороженной зоны хранения и забери кейс с винтовкой за ними."
+        ],
+        "ja": [
+          "Black Eagleの銃砲店に入り、しゃがんで従業員用ドアを通ります。メモ帳が射撃の的を示しています。",
+          "その的の数字を読むと、事務所のコード789987になります。",
+          "搬入口の隙間、横のドア、または屋根から倉庫に入ります。",
+          "事務所のキーパッドに789987を入力します。武装した従業員が抵抗してくることがあります。",
+          "パソコンのメモMom's Bday 03/14/62から、金庫のコード031462がわかります。",
+          "フォークリフトでフェンスの保管エリアをふさぐ木箱をどかし、奥のライフルケースを取ります。"
+        ],
+        "ko": [
+          "Black Eagle 총포상 안에서 웅크려 직원용 문으로 들어가세요. 메모장이 사격 표적을 가리켜요.",
+          "그 표적의 숫자를 읽으면 사무실 코드 789987이 돼요.",
+          "하역장 틈, 옆문, 지붕 중 한 곳으로 창고에 들어가세요.",
+          "사무실 키패드에 789987을 입력하세요. 무장한 직원들이 맞설 수 있어요.",
+          "컴퓨터 메모 Mom's Bday 03/14/62가 금고 코드 031462를 알려 줘요.",
+          "지게차로 울타리 보관 구역을 막은 상자를 치우고 뒤에 있는 소총 케이스를 챙기세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 586,
+          "y": 692,
+          "r": 10
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.vice.com/en/article/black-eagle-warehouse-gta-6-safe-code/",
+          "source": "VICE",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta6.house/library/locations/black-eagle-warehouse",
+          "source": "gta6.house",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "VICE (26.11), gta6.house (upd 10.12): building just right of the Black Eagle Ammu-Nation near the Griffin Shooting Range, NW Balsero; notepad behind the staff door points to a target with 789987; office keypad 789987; 'Mom's Bday' 03/14/62 -> safe 031462 (VICE: green sticky note; gta6.house: computer screen); forklift the crates for the rifle case. Kalinga .50, ~$4,652, M306 TMR rifle."
+    },
+    {
+      "id": "sos-sendbeer-island",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "SOS island: a lost phone and #SENDBEER",
+        "es": "La isla SOS: un móvil perdido y #SENDBEER",
+        "pt-BR": "A ilha SOS: um celular perdido e #SENDBEER",
+        "de": "Die SOS-Insel: ein verlorenes Handy und #SENDBEER",
+        "it": "L'isola SOS: un telefono perso e #SENDBEER",
+        "fr": "L'île SOS : un téléphone perdu et #SENDBEER",
+        "ru": "Остров SOS: потерянный телефон и #SENDBEER",
+        "ja": "SOSの島：落とし物のスマホと#SENDBEER",
+        "ko": "SOS 섬: 잃어버린 휴대폰과 #SENDBEER"
+      },
+      "summary": {
+        "en": "Driftwood on a tiny palm island spells out SOS. A phone in the sand has a video of two stranded influencers reacting to something you never get to see.",
+        "es": "En una islita con palmeras, unos troncos forman la palabra SOS. Un móvil en la arena guarda un vídeo de dos influencers náufragos reaccionando a algo que nunca llegas a ver.",
+        "pt-BR": "Numa ilhota com palmeiras, troncos formam a palavra SOS. Um celular na areia tem um vídeo de dois influenciadores náufragos reagindo a algo que você nunca vê.",
+        "de": "Treibholz auf einer winzigen Palmeninsel bildet die Buchstaben SOS. Ein Handy im Sand zeigt ein Video von zwei gestrandeten Influencern, die auf etwas reagieren, das du nie zu sehen bekommst.",
+        "it": "Su un'isoletta con le palme dei tronchi formano la scritta SOS. Un telefono nella sabbia contiene il video di due influencer naufraghi che reagiscono a qualcosa che non vedrai mai.",
+        "fr": "Sur un îlot planté de palmiers, du bois flotté forme le mot SOS. Un téléphone dans le sable contient la vidéo de deux influenceurs échoués réagissant à quelque chose qu'on ne voit jamais.",
+        "ru": "На крошечном острове с пальмами из плавника выложено SOS. В телефоне в песке видео, где двое застрявших инфлюенсеров реагируют на то, чего ты так и не увидишь.",
+        "ja": "ヤシの木の小島に、流木で「SOS」と書かれています。砂の中のスマホには、取り残されたインフルエンサー2人が画面外の何かに反応する動画が残っています。",
+        "ko": "야자수가 있는 작은 섬에 유목으로 SOS가 적혀 있어요. 모래 속 휴대폰에는 고립된 인플루언서 둘이 화면 밖의 무언가에 반응하는 영상이 있어요."
+      },
+      "location": {
+        "en": "A small palm islet in Leonida Bay, west of the Watson Bay coast, Mariana County. Reach it by boat.",
+        "es": "Un pequeño islote con palmeras en Leonida Bay, al oeste de la costa de Watson Bay, Mariana County. Llega en barco.",
+        "pt-BR": "Uma pequena ilhota com palmeiras em Leonida Bay, a oeste da costa de Watson Bay, Mariana County. Vá de barco.",
+        "de": "Eine kleine Palmeninsel in der Leonida Bay, westlich der Küste von Watson Bay, Mariana County. Mit dem Boot erreichbar.",
+        "it": "Un isolotto con palme a Leonida Bay, a ovest della costa di Watson Bay, Mariana County. Ci si arriva in barca.",
+        "fr": "Un petit îlot à palmiers dans Leonida Bay, à l'ouest de la côte de Watson Bay, Mariana County. Accessible en bateau.",
+        "ru": "Маленький остров с пальмами в Leonida Bay, к западу от побережья Watson Bay, Mariana County. Добирайся на лодке.",
+        "ja": "Mariana County、Watson Bay沿岸の西、Leonida Bayに浮かぶヤシの小島。ボートで行きます。",
+        "ko": "Mariana County Watson Bay 해안 서쪽, Leonida Bay의 작은 야자수 섬. 보트로 가세요."
+      },
+      "reward": {
+        "en": "A creepy unsolved video and a great hidden spot for screenshots",
+        "es": "Un vídeo inquietante sin resolver y un gran rincón escondido para capturas",
+        "pt-BR": "Um vídeo sinistro sem solução e um ótimo cantinho escondido para capturas",
+        "de": "Ein unheimliches ungelöstes Video und ein toller versteckter Fotospot",
+        "it": "Un video inquietante irrisolto e un ottimo angolo nascosto per gli screenshot",
+        "fr": "Une vidéo glaçante non résolue et un superbe coin caché pour vos captures",
+        "ru": "Жуткое неразгаданное видео и отличное скрытое место для скриншотов",
+        "ja": "不気味な未解決の動画と、スクショ向きの隠れスポット",
+        "ko": "오싹한 미해결 영상과 스크린샷 찍기 좋은 숨은 장소"
+      },
+      "steps": {
+        "en": [
+          "Take a boat west from the Watson Bay coast into Leonida Bay.",
+          "Land on the small palm islet where driftwood spells SOS, with #SENDBEER written smaller nearby.",
+          "Pick up the phone lying in the sand by the first S, near an old net, and play the video."
+        ],
+        "es": [
+          "Sal en barco hacia el oeste desde la costa de Watson Bay hasta Leonida Bay.",
+          "Desembarca en el islote con palmeras donde unos troncos forman SOS, con #SENDBEER escrito más pequeño al lado.",
+          "Coge el móvil que hay en la arena junto a la primera S, cerca de una red vieja, y reproduce el vídeo."
+        ],
+        "pt-BR": [
+          "Saia de barco para oeste da costa de Watson Bay até Leonida Bay.",
+          "Desembarque na ilhota com palmeiras onde troncos formam SOS, com #SENDBEER escrito menor ao lado.",
+          "Pegue o celular na areia perto do primeiro S, junto a uma rede velha, e veja o vídeo."
+        ],
+        "de": [
+          "Fahr mit dem Boot von der Küste von Watson Bay nach Westen in die Leonida Bay.",
+          "Leg an der kleinen Palmeninsel an, auf der Treibholz SOS bildet, daneben kleiner #SENDBEER.",
+          "Heb das Handy im Sand beim ersten S neben einem alten Netz auf und spiel das Video ab."
+        ],
+        "it": [
+          "Parti in barca verso ovest dalla costa di Watson Bay fino a Leonida Bay.",
+          "Sbarca sull'isolotto con le palme dove dei tronchi formano SOS, con #SENDBEER scritto più piccolo accanto.",
+          "Raccogli il telefono nella sabbia vicino alla prima S, accanto a una vecchia rete, e guarda il video."
+        ],
+        "fr": [
+          "Partez en bateau vers l'ouest depuis la côte de Watson Bay jusqu'à Leonida Bay.",
+          "Accostez sur l'îlot à palmiers où du bois flotté forme SOS, avec #SENDBEER écrit plus petit à côté.",
+          "Ramassez le téléphone dans le sable près du premier S, à côté d'un vieux filet, et lancez la vidéo."
+        ],
+        "ru": [
+          "Плыви на лодке на запад от берега Watson Bay в Leonida Bay.",
+          "Высадись на островке с пальмами, где из плавника выложено SOS, а рядом мельче написано #SENDBEER.",
+          "Подбери телефон в песке у первой буквы S, возле старой сети, и включи видео."
+        ],
+        "ja": [
+          "Watson Bayの海岸からボートで西へ、Leonida Bayに出ます。",
+          "流木で「SOS」、その横に小さく「#SENDBEER」と書かれたヤシの小島に上陸します。",
+          "最初のSのそば、古い網の近くの砂に落ちているスマホを拾い、動画を再生します。"
+        ],
+        "ko": [
+          "Watson Bay 해안에서 보트로 서쪽 Leonida Bay로 나가세요.",
+          "유목으로 SOS, 옆에 작게 #SENDBEER가 적힌 야자수 섬에 상륙하세요.",
+          "첫 번째 S 옆 낡은 그물 근처 모래 속 휴대폰을 주워 영상을 재생하세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 395,
+          "y": 1010,
+          "r": 24
+        }
+      ],
+      "free": true,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://gtavillage.com/gta-6/guides/",
+          "source": "GTA Village",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://duuro.net/blog/gta-6-sos-island-location",
+          "source": "Duuro",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "gtavillage (08.12), duuro (23.11): small palm islet in Leonida Bay west of the Watson Bay coast; driftwood spells SOS, #SENDBEER nearby; phone in the sand by the first S near an old net plays a video of two influencers reacting to something off-camera. Unsolved, no reward. Fansites only, so yellow."
+    },
+    {
+      "id": "pink-gin-tulip-janjaks",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Pink Gin Tulip: rob Janjak's Garage",
+        "es": "Pink Gin Tulip: roba el taller de Janjak",
+        "pt-BR": "Pink Gin Tulip: roube a oficina do Janjak",
+        "de": "Pink Gin Tulip: Überfall auf Janjaks Werkstatt",
+        "it": "Pink Gin Tulip: rapina l'officina di Janjak",
+        "fr": "Pink Gin Tulip : braquez le garage de Janjak",
+        "ru": "Pink Gin Tulip: ограбь мастерскую Жанжака",
+        "ja": "Pink Gin Tulip：Janjakのガレージを襲え",
+        "ko": "Pink Gin Tulip: Janjak의 정비소를 털어라"
+      },
+      "summary": {
+        "en": "A San4San workshop in La Perle keeps a pink donk, a rifle and a safe. Grab everything, open the gate and drive the Tulip out last.",
+        "es": "Un taller de San4San en La Perle guarda un donk rosa, un rifle y una caja fuerte. Llévatelo todo, abre la puerta y saca el Tulip al final.",
+        "pt-BR": "Uma oficina da San4San em La Perle guarda um donk rosa, um rifle e um cofre. Pegue tudo, abra o portão e tire o Tulip por último.",
+        "de": "Eine San4San-Werkstatt in La Perle hütet einen pinken Donk, ein Gewehr und einen Safe. Schnapp dir alles, öffne das Tor und fahr den Tulip zuletzt hinaus.",
+        "it": "Un'officina dei San4San a La Perle custodisce un donk rosa, un fucile e una cassaforte. Prendi tutto, apri il cancello e porta via la Tulip per ultima.",
+        "fr": "Un atelier des San4San à La Perle abrite un donk rose, un fusil et un coffre. Raflez tout, ouvrez le portail et sortez la Tulip en dernier.",
+        "ru": "В мастерской San4San в La Perle стоит розовый донк, лежит автомат и есть сейф. Забери всё, открой ворота и уезжай на Tulip последним.",
+        "ja": "La PerleにあるSan4Sanの工房に、ピンクのドンク、ライフル、金庫があります。全部いただいてゲートを開け、最後にTulipで脱出しましょう。",
+        "ko": "La Perle의 San4San 작업장에 분홍 동크, 소총, 금고가 있어요. 전부 챙기고 문을 연 뒤 마지막에 Tulip을 몰고 나가세요."
+      },
+      "location": {
+        "en": "Janjak's Garage on the southwest edge of La Perle, Vice City, at Del Rio Blvd and NW 11th St, next to Chez Lovelie.",
+        "es": "El taller de Janjak en el borde suroeste de La Perle, Vice City, en Del Rio Blvd con NW 11th St, junto a Chez Lovelie.",
+        "pt-BR": "A oficina do Janjak na borda sudoeste de La Perle, Vice City, na Del Rio Blvd com a NW 11th St, ao lado do Chez Lovelie.",
+        "de": "Janjaks Werkstatt am Südwestrand von La Perle, Vice City, an der Ecke Del Rio Blvd / NW 11th St, neben Chez Lovelie.",
+        "it": "L'officina di Janjak al margine sud-ovest di La Perle, Vice City, tra Del Rio Blvd e NW 11th St, accanto a Chez Lovelie.",
+        "fr": "Le garage de Janjak à la limite sud-ouest de La Perle, Vice City, à l'angle de Del Rio Blvd et NW 11th St, près de Chez Lovelie.",
+        "ru": "Мастерская Жанжака на юго-западной окраине La Perle, Vice City, на углу Del Rio Blvd и NW 11th St, рядом с Chez Lovelie.",
+        "ja": "Vice City、La Perle南西端のJanjakのガレージ。Del Rio BlvdとNW 11th Stの角、Chez Lovelieの隣。",
+        "ko": "Vice City La Perle 남서쪽 끝, Del Rio Blvd와 NW 11th St 교차로의 Janjak 정비소. Chez Lovelie 옆이에요."
+      },
+      "reward": {
+        "en": "Pink Gin Tulip (pink donk), a KZ-59 rifle and the safe's cash",
+        "es": "Pink Gin Tulip (donk rosa), un rifle KZ-59 y el dinero de la caja fuerte",
+        "pt-BR": "Pink Gin Tulip (donk rosa), um fuzil KZ-59 e o dinheiro do cofre",
+        "de": "Pink Gin Tulip (pinker Donk), ein KZ-59-Gewehr und das Geld aus dem Safe",
+        "it": "Pink Gin Tulip (donk rosa), un fucile KZ-59 e i soldi della cassaforte",
+        "fr": "Pink Gin Tulip (donk rose), un fusil KZ-59 et l'argent du coffre",
+        "ru": "Pink Gin Tulip (розовый донк), автомат KZ-59 и деньги из сейфа",
+        "ja": "Pink Gin Tulip（ピンクのドンク）、KZ-59ライフル、金庫の現金",
+        "ko": "Pink Gin Tulip(분홍 동크), KZ-59 소총, 금고의 현금"
+      },
+      "steps": {
+        "en": [
+          "Get in through the south alley gate or over the fence. Guards and a dog watch the east gate.",
+          "Take the KZ-59 rifle from the case next to the TV.",
+          "Read the note on the fridge for the safe code and empty the safe.",
+          "Open the east gate from its control panel and drive the Tulip out last."
+        ],
+        "es": [
+          "Entra por la puerta del callejón sur o por encima de la valla. Hay guardias y un perro en la puerta este.",
+          "Coge el rifle KZ-59 del maletín junto a la tele.",
+          "Lee la nota de la nevera para saber el código de la caja fuerte y vacíala.",
+          "Abre la puerta este desde su panel y saca el Tulip al final."
+        ],
+        "pt-BR": [
+          "Entre pelo portão do beco sul ou pulando a cerca. Guardas e um cachorro vigiam o portão leste.",
+          "Pegue o fuzil KZ-59 da maleta ao lado da TV.",
+          "Leia o bilhete na geladeira para saber o código do cofre e esvazie-o.",
+          "Abra o portão leste pelo painel e tire o Tulip por último."
+        ],
+        "de": [
+          "Komm durch das Tor in der Südgasse oder über den Zaun. Wachen und ein Hund bewachen das Osttor.",
+          "Nimm das KZ-59-Gewehr aus dem Koffer neben dem Fernseher.",
+          "Lies die Notiz am Kühlschrank für den Safe-Code und räum den Safe aus.",
+          "Öffne das Osttor über sein Bedienfeld und fahr den Tulip zuletzt hinaus."
+        ],
+        "it": [
+          "Entra dal cancello del vicolo sud o scavalcando la recinzione. Guardie e un cane sorvegliano il cancello est.",
+          "Prendi il fucile KZ-59 dalla valigetta accanto alla TV.",
+          "Leggi il biglietto sul frigo per il codice della cassaforte e svuotala.",
+          "Apri il cancello est dal pannello e porta via la Tulip per ultima."
+        ],
+        "fr": [
+          "Entrez par le portail de la ruelle sud ou par-dessus la clôture. Des gardes et un chien surveillent le portail est.",
+          "Prenez le fusil KZ-59 dans la mallette près de la télé.",
+          "Lisez la note sur le frigo pour le code du coffre et videz-le.",
+          "Ouvrez le portail est depuis son panneau et sortez la Tulip en dernier."
+        ],
+        "ru": [
+          "Зайди через ворота в южном переулке или через забор. Восточные ворота стерегут охранники и собака.",
+          "Забери автомат KZ-59 из кейса рядом с телевизором.",
+          "Прочитай записку на холодильнике с кодом сейфа и опустоши его.",
+          "Открой восточные ворота с панели и уезжай на Tulip последним."
+        ],
+        "ja": [
+          "南の路地の門か、フェンスを越えて入ります。東門には見張りと犬がいます。",
+          "テレビの横のケースからKZ-59ライフルを取ります。",
+          "冷蔵庫のメモで金庫のコードを確認し、中身を回収します。",
+          "東門を制御パネルで開け、最後にTulipで脱出します。"
+        ],
+        "ko": [
+          "남쪽 골목 문이나 울타리를 넘어 들어가세요. 동쪽 문에 경비와 개가 있어요.",
+          "TV 옆 케이스에서 KZ-59 소총을 챙기세요.",
+          "냉장고 메모에서 금고 코드를 확인하고 금고를 터세요.",
+          "제어판으로 동쪽 문을 열고 마지막에 Tulip을 몰고 나가세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 684,
+          "y": 652,
+          "r": 10
+        }
+      ],
+      "free": false,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://www.gtaboom.com/gta-6-janjaks-garage-robbery-guide-f2fb",
+          "source": "GTA BOOM",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://leonidadaily.com/walkthroughs/janjaks-garage-robbery",
+          "source": "Leonida Daily",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta6.house/library/vehicles/declasse-pink-gin-tulip",
+          "source": "gta6.house",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "GTA BOOM (25.11, upd 10.12), Leonida Daily (06.12), gta6.house: Janjak's Garage, a San4San workshop on the SW edge of La Perle (Del Rio Blvd & NW 11th St, next to Chez Lovelie per gta6.house); guards and a dog by the east gate; KZ-59 in the case by the TV; fridge note with the safe code (usually 4444); east gate control panel; take ~$11,300-16,800. Registration $2,450 (gta6.house only). Entry routes differ. Fansites only, so yellow."
+    },
+    {
+      "id": "black-moth-kamacho",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Black Moth Kamacho: the truck under the cartel safehouse",
+        "es": "Black Moth Kamacho: la camioneta bajo el piso franco del cártel",
+        "pt-BR": "Black Moth Kamacho: a picape sob o esconderijo do cartel",
+        "de": "Black Moth Kamacho: der Truck unter dem Kartellversteck",
+        "it": "Black Moth Kamacho: il pick-up sotto il covo del cartello",
+        "fr": "Black Moth Kamacho : le pick-up sous la planque du cartel",
+        "ru": "Black Moth Kamacho: пикап под убежищем картеля",
+        "ja": "Black Moth Kamacho：カルテルの隠れ家の下のトラック",
+        "ko": "Black Moth Kamacho: 카르텔 은신처 아래의 트럭"
+      },
+      "summary": {
+        "en": "La Polilla Negra's Watson Bay safehouse hides a tuned off-road truck in the garage under the house, plus a rifle, a safe and a watch.",
+        "es": "El piso franco de La Polilla Negra en Watson Bay esconde una camioneta todoterreno preparada en el garaje bajo la casa, además de un rifle, una caja fuerte y un reloj.",
+        "pt-BR": "O esconderijo da La Polilla Negra em Watson Bay guarda uma picape off-road preparada na garagem sob a casa, além de um rifle, um cofre e um relógio.",
+        "de": "Das Versteck von La Polilla Negra in Watson Bay verbirgt in der Garage unter dem Haus einen getunten Offroad-Truck, dazu ein Gewehr, einen Safe und eine Uhr.",
+        "it": "Il covo de La Polilla Negra a Watson Bay nasconde nel garage sotto la casa un fuoristrada elaborato, più un fucile, una cassaforte e un orologio.",
+        "fr": "La planque de La Polilla Negra à Watson Bay cache dans le garage sous la maison un tout-terrain préparé, plus un fusil, un coffre et une montre.",
+        "ru": "Убежище La Polilla Negra в Watson Bay прячет в гараже под домом прокачанный внедорожный пикап, а ещё винтовку, сейф и часы.",
+        "ja": "Watson BayにあるLa Polilla Negraの隠れ家では、家の下のガレージにチューンされたオフロードトラックがあり、ライフル、金庫、腕時計もあります。",
+        "ko": "Watson Bay의 La Polilla Negra 은신처 집 아래 차고에 튜닝된 오프로드 트럭이 있고, 소총, 금고, 시계도 있어요."
+      },
+      "location": {
+        "en": "Watson Bay Safehouse on the northeast side of Watson Bay, Mariana County: take Baypoint Road toward the water, then the short spur north.",
+        "es": "El piso franco de Watson Bay, en el lado noreste de Watson Bay, Mariana County: toma Baypoint Road hacia el agua y luego el desvío corto hacia el norte.",
+        "pt-BR": "O esconderijo de Watson Bay, no lado nordeste de Watson Bay, Mariana County: pegue a Baypoint Road em direção à água e depois o desvio curto para o norte.",
+        "de": "Das Watson-Bay-Versteck an der Nordostseite von Watson Bay, Mariana County: Nimm die Baypoint Road Richtung Wasser, dann den kurzen Abzweig nach Norden.",
+        "it": "Il covo di Watson Bay sul lato nord-est di Watson Bay, Mariana County: prendi Baypoint Road verso l'acqua, poi la breve diramazione a nord.",
+        "fr": "La planque de Watson Bay, côté nord-est de Watson Bay, Mariana County : prenez Baypoint Road vers l'eau, puis le court embranchement vers le nord.",
+        "ru": "Убежище в Watson Bay на северо-восточной стороне городка, Mariana County: езжай по Baypoint Road к воде, затем по короткому ответвлению на север.",
+        "ja": "Mariana County、Watson Bay北東側の隠れ家。Baypoint Roadを水辺へ進み、北への短い分岐に入ります。",
+        "ko": "Mariana County Watson Bay 북동쪽의 은신처. Baypoint Road를 따라 물가로 가다가 북쪽 짧은 갈림길로 들어가세요."
+      },
+      "reward": {
+        "en": "Black Moth Kamacho (tuned off-road truck), a VF-G1 rifle, safe cash and a watch",
+        "es": "Black Moth Kamacho (todoterreno preparado), un rifle VF-G1, dinero de la caja fuerte y un reloj",
+        "pt-BR": "Black Moth Kamacho (picape off-road preparada), um rifle VF-G1, o dinheiro do cofre e um relógio",
+        "de": "Black Moth Kamacho (getunter Offroad-Truck), ein VF-G1-Gewehr, Geld aus dem Safe und eine Uhr",
+        "it": "Black Moth Kamacho (fuoristrada elaborato), un fucile VF-G1, i soldi della cassaforte e un orologio",
+        "fr": "Black Moth Kamacho (tout-terrain préparé), un fusil VF-G1, l'argent du coffre et une montre",
+        "ru": "Black Moth Kamacho (прокачанный внедорожник), винтовка VF-G1, деньги из сейфа и часы",
+        "ja": "Black Moth Kamacho（チューンドオフロードトラック）、VF-G1ライフル、金庫の現金、腕時計",
+        "ko": "Black Moth Kamacho(튜닝 오프로드 트럭), VF-G1 소총, 금고 현금, 시계"
+      },
+      "steps": {
+        "en": [
+          "Save manually first: this is a heavily guarded site.",
+          "Skip the main gate and climb the fence section covered by a blue tarp on the waterfront side.",
+          "Use the pool shed for cover and reach the garage under the balcony.",
+          "Grab the VF-G1 rifle, open the safe under the microwave with 1819 and take the watch if you want them.",
+          "Get in the Kamacho and open the gate with the panel on the driveway."
+        ],
+        "es": [
+          "Primero guarda manualmente: el sitio está muy vigilado.",
+          "Evita la puerta principal y trepa por el tramo de valla cubierto con una lona azul, del lado del agua.",
+          "Cúbrete tras la caseta de la piscina y llega al garaje bajo el balcón.",
+          "Si quieres, coge el rifle VF-G1, abre la caja fuerte bajo el microondas con 1819 y llévate el reloj.",
+          "Súbete a la Kamacho y abre la puerta con el panel del camino de entrada."
+        ],
+        "pt-BR": [
+          "Salve manualmente antes: o local é muito vigiado.",
+          "Evite o portão principal e escale o trecho de cerca coberto com uma lona azul, do lado da água.",
+          "Use o galpão da piscina como cobertura e chegue à garagem sob a sacada.",
+          "Se quiser, pegue o rifle VF-G1, abra o cofre embaixo do micro-ondas com 1819 e leve o relógio.",
+          "Entre na Kamacho e abra o portão pelo painel da entrada."
+        ],
+        "de": [
+          "Speichere vorher manuell: Der Ort ist schwer bewacht.",
+          "Meide das Haupttor und kletter auf der Wasserseite über den Zaunabschnitt mit der blauen Plane.",
+          "Nutz den Poolschuppen als Deckung und erreiche die Garage unter dem Balkon.",
+          "Nimm bei Bedarf das VF-G1-Gewehr, öffne den Safe unter der Mikrowelle mit 1819 und schnapp dir die Uhr.",
+          "Steig in den Kamacho und öffne das Tor mit dem Bedienfeld an der Einfahrt."
+        ],
+        "it": [
+          "Prima salva manualmente: il posto è molto sorvegliato.",
+          "Evita il cancello principale e scavalca il tratto di recinzione coperto da un telo blu, sul lato dell'acqua.",
+          "Usa il capanno della piscina come copertura e raggiungi il garage sotto il balcone.",
+          "Se vuoi, prendi il fucile VF-G1, apri la cassaforte sotto il microonde con 1819 e prendi l'orologio.",
+          "Sali sul Kamacho e apri il cancello dal pannello sul vialetto."
+        ],
+        "fr": [
+          "Sauvegardez d'abord manuellement : le site est très gardé.",
+          "Évitez le portail principal et escaladez la partie de clôture couverte d'une bâche bleue, côté eau.",
+          "Couvrez-vous derrière l'abri de piscine et rejoignez le garage sous le balcon.",
+          "Si vous voulez, prenez le fusil VF-G1, ouvrez le coffre sous le micro-ondes avec 1819 et prenez la montre.",
+          "Montez dans le Kamacho et ouvrez le portail avec le panneau de l'allée."
+        ],
+        "ru": [
+          "Сначала сохранись вручную: место хорошо охраняется.",
+          "Не лезь через главные ворота: перелезь через участок забора, закрытый синим брезентом, со стороны воды.",
+          "Прикрываясь сараем у бассейна, доберись до гаража под балконом.",
+          "При желании забери винтовку VF-G1, открой сейф под микроволновкой кодом 1819 и прихвати часы.",
+          "Садись в Kamacho и открой ворота панелью на подъездной дорожке."
+        ],
+        "ja": [
+          "警備が厳しいので、先に手動セーブしておきます。",
+          "正門は避け、水辺側の青いシートがかかったフェンス部分をよじ登ります。",
+          "プール小屋を盾にしながら、バルコニー下のガレージへ向かいます。",
+          "好みでVF-G1ライフルを取り、電子レンジの下の金庫を1819で開け、腕時計も回収します。",
+          "Kamachoに乗り込み、私道のパネルでゲートを開けます。"
+        ],
+        "ko": [
+          "경비가 삼엄하니 먼저 수동 저장하세요.",
+          "정문은 피하고 물가 쪽 파란 방수포로 덮인 울타리 부분을 넘으세요.",
+          "수영장 창고를 엄폐물로 삼아 발코니 아래 차고로 가세요.",
+          "원하면 VF-G1 소총을 챙기고, 전자레인지 밑 금고를 1819로 열고 시계도 가져가세요.",
+          "Kamacho에 타고 진입로의 제어판으로 문을 여세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 440,
+          "y": 988,
+          "r": 12
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.keengamer.com/articles/guides/gta-6-black-moth-kamacho-location-and-how-to-get-it",
+          "source": "KeenGamer",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://www.gtaboom.com/gta-6-watson-bay-safehouse-guide-b746",
+          "source": "GTA BOOM",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "KeenGamer (19.12 and 23.11 safehouse walkthrough), GTA BOOM (21.11, upd 17.12): Watson Bay Safehouse (La Polilla Negra) on the NE side of Watson Bay, Baypoint Road then the short spur north; truck in the garage under the main house; fence with a blue tarp on the waterfront side; VF-G1 rifle, safe 1819 under the microwave, watch; driveway gate panel. Registration $6,700 or Moses's free one."
+    },
+    {
+      "id": "mile-zero-rhino-tank",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Steal a Rhino tank from Mile Zero",
+        "es": "Roba un tanque Rhino en Mile Zero",
+        "pt-BR": "Roube um tanque Rhino em Mile Zero",
+        "de": "Klau einen Rhino-Panzer aus Mile Zero",
+        "it": "Ruba un carro armato Rhino a Mile Zero",
+        "fr": "Volez un tank Rhino à Mile Zero",
+        "ru": "Угони танк Rhino с Mile Zero",
+        "ja": "Mile ZeroでRhino戦車を奪え",
+        "ko": "Mile Zero에서 Rhino 탱크 훔치기"
+      },
+      "summary": {
+        "en": "The air station at the far southwest tip of the map keeps Rhino tanks behind a hangar. Break in, take one for a rampage and earn a trophy, though you can't keep it.",
+        "es": "La base aérea del extremo suroeste del mapa guarda tanques Rhino tras un hangar. Entra, coge uno para arrasar y gana un trofeo, aunque no puedes quedártelo.",
+        "pt-BR": "A base aérea na ponta sudoeste do mapa guarda tanques Rhino atrás de um hangar. Invada, pegue um para causar e ganhe um troféu, mas não dá para ficar com ele.",
+        "de": "Die Luftwaffenbasis an der äußersten Südwestspitze der Karte parkt Rhino-Panzer hinter einem Hangar. Brich ein, schnapp dir einen für eine Zerstörungstour und hol dir eine Trophäe, behalten kannst du ihn aber nicht.",
+        "it": "La base aerea all'estremità sud-ovest della mappa tiene dei carri Rhino dietro un hangar. Entra, prendine uno per fare il finimondo e ottieni un trofeo, anche se non puoi tenerlo.",
+        "fr": "La base aérienne à l'extrême sud-ouest de la carte garde des tanks Rhino derrière un hangar. Entrez, prenez-en un pour tout casser et gagnez un trophée, mais vous ne pourrez pas le garder.",
+        "ru": "Авиабаза на крайнем юго-западе карты держит танки Rhino за ангаром. Прорвись, угони один, устрой разгром и получи трофей, хотя оставить танк себе нельзя.",
+        "ja": "マップ南西端の航空基地では、格納庫の裏にRhino戦車が止まっています。侵入して1台奪い、暴れてトロフィーを獲得しましょう。ただし持ち帰れません。",
+        "ko": "지도 남서쪽 끝 공군 기지 격납고 뒤에 Rhino 탱크가 있어요. 침입해서 한 대 몰고 날뛰면 트로피를 얻지만, 가질 수는 없어요."
+      },
+      "location": {
+        "en": "Mile Zero Air Station on Goose Key, Leonida Keys, at the southwest tip of the map: the tanks are parked behind the south hangar, next to the wheeled APCs.",
+        "es": "Mile Zero Air Station en Goose Key, Leonida Keys, en el extremo suroeste del mapa: los tanques están tras el hangar sur, junto a los blindados con ruedas.",
+        "pt-BR": "Mile Zero Air Station em Goose Key, Leonida Keys, na ponta sudoeste do mapa: os tanques ficam atrás do hangar sul, ao lado dos blindados de rodas.",
+        "de": "Mile Zero Air Station auf Goose Key, Leonida Keys, an der Südwestspitze der Karte: Die Panzer stehen hinter dem Südhangar neben den Radpanzern.",
+        "it": "Mile Zero Air Station su Goose Key, Leonida Keys, all'estremità sud-ovest della mappa: i carri sono dietro l'hangar sud, accanto ai blindati su ruote.",
+        "fr": "Mile Zero Air Station sur Goose Key, Leonida Keys, à la pointe sud-ouest de la carte : les tanks sont derrière le hangar sud, à côté des blindés à roues.",
+        "ru": "Mile Zero Air Station на Goose Key, Leonida Keys, на юго-западной оконечности карты: танки стоят за южным ангаром рядом с колёсными БТР.",
+        "ja": "マップ南西端、Leonida KeysのGoose KeyにあるMile Zero Air Station。南の格納庫の裏、装輪装甲車の隣に戦車があります。",
+        "ko": "지도 남서쪽 끝, Leonida Keys Goose Key의 Mile Zero Air Station. 남쪽 격납고 뒤 바퀴 달린 장갑차 옆에 탱크가 있어요."
+      },
+      "reward": {
+        "en": "A tank rampage and the Challenging Tank trophy",
+        "es": "Una juerga en tanque y el trofeo Challenging Tank",
+        "pt-BR": "Uma farra de tanque e o troféu Challenging Tank",
+        "de": "Eine Panzer-Zerstörungstour und die Trophäe Challenging Tank",
+        "it": "Una scorribanda in carro armato e il trofeo Challenging Tank",
+        "fr": "Une virée destructrice en tank et le trophée Challenging Tank",
+        "ru": "Танковый разгром и трофей Challenging Tank",
+        "ja": "戦車での大暴れとトロフィーChallenging Tank",
+        "ko": "탱크 난동과 트로피 Challenging Tank"
+      },
+      "steps": {
+        "en": [
+          "Available from Chapter 1 as Jason. Save in a separate slot and bring body armor and a fast car.",
+          "Ram through the gate or use the stunt jump on the southeast side to clear the fence.",
+          "Head behind the south hangar and climb into the long-barreled Rhino, not one of the wheeled APCs.",
+          "Fire at targets until the Challenging Tank trophy pops.",
+          "Get away: the tank has a tracker, and the train tunnel north of Ambrosia helps you lose pursuit."
+        ],
+        "es": [
+          "Disponible desde el capítulo 1 con Jason. Guarda en otra ranura y lleva chaleco antibalas y un coche rápido.",
+          "Embiste la puerta o usa el salto acrobático del lado sureste para pasar la valla.",
+          "Ve detrás del hangar sur y súbete al Rhino de cañón largo, no a uno de los blindados con ruedas.",
+          "Dispara a objetivos hasta que salte el trofeo Challenging Tank.",
+          "Huye: el tanque tiene rastreador, y el túnel del tren al norte de Ambrosia ayuda a despistar a la persecución."
+        ],
+        "pt-BR": [
+          "Disponível desde o capítulo 1 com o Jason. Salve em outro slot e leve colete e um carro rápido.",
+          "Arrombe o portão ou use a rampa de acrobacia no lado sudeste para passar a cerca.",
+          "Vá para trás do hangar sul e entre no Rhino de cano longo, não num dos blindados de rodas.",
+          "Atire em alvos até sair o troféu Challenging Tank.",
+          "Fuja: o tanque tem rastreador, e o túnel do trem ao norte de Ambrosia ajuda a despistar a perseguição."
+        ],
+        "de": [
+          "Ab Kapitel 1 als Jason möglich. Speichere in einem eigenen Slot und nimm Schutzweste und ein schnelles Auto mit.",
+          "Ramm das Tor oder nimm den Stuntsprung an der Südostseite über den Zaun.",
+          "Geh hinter den Südhangar und steig in den Rhino mit dem langen Rohr, nicht in einen Radpanzer.",
+          "Schieß auf Ziele, bis die Trophäe Challenging Tank aufploppt.",
+          "Hau ab: Der Panzer hat einen Tracker, und der Bahntunnel nördlich von Ambrosia hilft, Verfolger abzuschütteln."
+        ],
+        "it": [
+          "Disponibile dal capitolo 1 con Jason. Salva in uno slot a parte e porta giubbotto antiproiettile e un'auto veloce.",
+          "Sfonda il cancello o usa il salto acrobatico sul lato sud-est per superare la recinzione.",
+          "Vai dietro l'hangar sud e sali sul Rhino dalla canna lunga, non su uno dei blindati su ruote.",
+          "Spara ai bersagli finché non sblocchi il trofeo Challenging Tank.",
+          "Scappa: il carro ha un localizzatore, e il tunnel ferroviario a nord di Ambrosia aiuta a seminare gli inseguitori."
+        ],
+        "fr": [
+          "Possible dès le chapitre 1 avec Jason. Sauvegardez sur un emplacement à part et prenez un gilet pare-balles et une voiture rapide.",
+          "Défoncez le portail ou utilisez le saut acrobatique côté sud-est pour franchir la clôture.",
+          "Passez derrière le hangar sud et montez dans le Rhino à long canon, pas dans un blindé à roues.",
+          "Tirez sur des cibles jusqu'à obtenir le trophée Challenging Tank.",
+          "Fuyez : le tank a un traceur, et le tunnel ferroviaire au nord d'Ambrosia aide à semer les poursuivants."
+        ],
+        "ru": [
+          "Доступно с главы 1 за Джейсона. Сохранись в отдельный слот, возьми бронежилет и быструю машину.",
+          "Протарань ворота или перепрыгни забор с трамплина на юго-восточной стороне.",
+          "Зайди за южный ангар и садись в Rhino с длинным стволом, а не в колёсный БТР.",
+          "Стреляй по целям, пока не выпадет трофей Challenging Tank.",
+          "Уходи: на танке трекер, а железнодорожный тоннель к северу от Ambrosia помогает сбросить погоню."
+        ],
+        "ja": [
+          "第1章からJasonで可能です。別スロットにセーブし、防弾ベストと速い車を用意しましょう。",
+          "ゲートに突っ込むか、南東側のスタントジャンプでフェンスを越えます。",
+          "南の格納庫の裏へ行き、装輪装甲車ではなく砲身の長いRhinoに乗り込みます。",
+          "トロフィーChallenging Tankが出るまで標的を撃ちまくります。",
+          "脱出しましょう。戦車には追跡装置があり、Ambrosiaの北の鉄道トンネルを使うと追っ手をまきやすいです。"
+        ],
+        "ko": [
+          "1장부터 Jason으로 가능해요. 별도 슬롯에 저장하고 방탄복과 빠른 차를 챙기세요.",
+          "정문을 들이받거나 남동쪽 스턴트 점프로 울타리를 넘으세요.",
+          "남쪽 격납고 뒤로 가서 바퀴 달린 장갑차가 아닌 포신이 긴 Rhino에 타세요.",
+          "트로피 Challenging Tank가 뜰 때까지 표적을 쏘세요.",
+          "도망치세요. 탱크에 추적기가 있고, Ambrosia 북쪽 철도 터널이 추격을 따돌리는 데 좋아요."
+        ]
+      },
+      "map": [
+        {
+          "x": 262,
+          "y": 1246,
+          "r": 14
+        }
+      ],
+      "free": true,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-tank-fast-in-gta-6",
+          "source": "games.gg",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta.tech4gamers.com/gta-6/guides/get-a-tank",
+          "source": "Tech4Gamers",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "sequence"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://vgnw.net/guides/gta-6/tank-location",
+          "source": "VGNW",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "games.gg (18.11, upd 24.11), VGNW (27.11), Tech4Gamers (24.11): Mile Zero Air Station, Goose Key, tanks behind the south hangar next to wheeled APCs; Chapter 1 as Jason (VGNW: after Gone Fishing); ram the gate or SE stunt jump; fire until the Challenging Tank trophy pops; tank has a tracker and can't be kept. Wanted level 3 (Tech4Gamers) vs 5-6 (games.gg). County Mariana vs Leonida Keys."
+    },
+    {
+      "id": "gold-rope-infernus",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Gold Rope Infernus at a foreclosed house",
+        "es": "El Gold Rope Infernus de una casa embargada",
+        "pt-BR": "O Gold Rope Infernus numa casa penhorada",
+        "de": "Gold Rope Infernus bei einem zwangsversteigerten Haus",
+        "it": "La Gold Rope Infernus in una casa pignorata",
+        "fr": "La Gold Rope Infernus d'une maison saisie",
+        "ru": "Gold Rope Infernus у дома, изъятого за долги",
+        "ja": "差し押さえ住宅のGold Rope Infernus",
+        "ko": "압류 주택의 Gold Rope Infernus"
+      },
+      "summary": {
+        "en": "A gold Pegassi Infernus sits by a small repossessed house near the Ambrosia speedway. You need the Key Cloner and must lose the tracker before you can register it.",
+        "es": "Un Pegassi Infernus dorado espera junto a una casita embargada cerca del circuito de Ambrosia. Necesitas el Key Cloner y librarte del rastreador antes de registrarlo.",
+        "pt-BR": "Um Pegassi Infernus dourado está ao lado de uma casinha penhorada perto do autódromo de Ambrosia. Você precisa do Key Cloner e de se livrar do rastreador antes de registrá-lo.",
+        "de": "Ein goldener Pegassi Infernus steht bei einem kleinen gepfändeten Haus nahe der Rennstrecke von Ambrosia. Du brauchst den Key Cloner und musst den Tracker loswerden, bevor du ihn registrieren kannst.",
+        "it": "Una Pegassi Infernus dorata è vicino a una casetta pignorata accanto al circuito di Ambrosia. Serve il Key Cloner e devi liberarti del localizzatore prima di registrarla.",
+        "fr": "Une Pegassi Infernus dorée attend près d'une petite maison saisie à côté du circuit d'Ambrosia. Il faut le Key Cloner et se débarrasser du traceur avant de l'enregistrer.",
+        "ru": "Золотой Pegassi Infernus стоит у маленького изъятого дома возле автодрома Ambrosia. Понадобится Key Cloner, а трекер придётся сбросить до регистрации.",
+        "ja": "Ambrosiaのサーキット近くの差し押さえられた小さな家に、金色のPegassi Infernusがあります。Key Clonerが必要で、登録前に追跡装置をどうにかする必要があります。",
+        "ko": "Ambrosia 서킷 근처 압류된 작은 집 옆에 금색 Pegassi Infernus가 있어요. Key Cloner가 필요하고, 등록 전에 추적기를 처리해야 해요."
+      },
+      "location": {
+        "en": "Kelly County: a small foreclosed house in the residential area southeast of Ambrosia Speedway, north of Ambrosia. The car is in the garage area beside the porch.",
+        "es": "Kelly County: una casita embargada en la zona residencial al sureste del Ambrosia Speedway, al norte de Ambrosia. El coche está en el garaje junto al porche.",
+        "pt-BR": "Kelly County: uma casinha penhorada na área residencial a sudeste do Ambrosia Speedway, ao norte de Ambrosia. O carro fica na garagem ao lado da varanda.",
+        "de": "Kelly County: ein kleines gepfändetes Haus im Wohngebiet südöstlich des Ambrosia Speedway, nördlich von Ambrosia. Das Auto steht im Garagenbereich neben der Veranda.",
+        "it": "Kelly County: una casetta pignorata nella zona residenziale a sud-est dell'Ambrosia Speedway, a nord di Ambrosia. L'auto è nel garage accanto al portico.",
+        "fr": "Kelly County : une petite maison saisie dans le quartier résidentiel au sud-est de l'Ambrosia Speedway, au nord d'Ambrosia. La voiture est dans le garage à côté du porche.",
+        "ru": "Kelly County: маленький изъятый дом в жилом квартале к юго-востоку от Ambrosia Speedway, севернее Ambrosia. Машина в гараже рядом с крыльцом.",
+        "ja": "Kelly County。Ambrosia Speedwayの南東、Ambrosiaの北の住宅街にある差し押さえられた小さな家。車はポーチ横のガレージにあります。",
+        "ko": "Kelly County. Ambrosia Speedway 남동쪽, Ambrosia 북쪽 주택가의 압류된 작은 집이에요. 차는 현관 옆 차고에 있어요."
+      },
+      "reward": {
+        "en": "Pegassi Gold Rope Infernus (gold supercar)",
+        "es": "Pegassi Gold Rope Infernus (superdeportivo dorado)",
+        "pt-BR": "Pegassi Gold Rope Infernus (supercarro dourado)",
+        "de": "Pegassi Gold Rope Infernus (goldener Supersportwagen)",
+        "it": "Pegassi Gold Rope Infernus (supercar dorata)",
+        "fr": "Pegassi Gold Rope Infernus (supercar dorée)",
+        "ru": "Pegassi Gold Rope Infernus (золотой суперкар)",
+        "ja": "Pegassi Gold Rope Infernus（金色のスーパーカー）",
+        "ko": "Pegassi Gold Rope Infernus(금색 슈퍼카)"
+      },
+      "steps": {
+        "en": [
+          "From Chapter 3, once you have the Key Cloner, drive to the residential streets southeast of the Ambrosia Speedway.",
+          "Find the small foreclosed house and the gold Infernus in the garage area beside the porch.",
+          "Clone the key and drive off, then lose the police.",
+          "Register it at a Pay 'n' Spray after the Advanced Tracker unlock."
+        ],
+        "es": [
+          "Desde el capítulo 3, con el Key Cloner, ve a las calles residenciales al sureste del Ambrosia Speedway.",
+          "Busca la casita embargada y el Infernus dorado en el garaje junto al porche.",
+          "Clona la llave, llévatelo y despista a la policía.",
+          "Regístralo en un Pay 'n' Spray tras desbloquear el Advanced Tracker."
+        ],
+        "pt-BR": [
+          "A partir do capítulo 3, com o Key Cloner, vá às ruas residenciais a sudeste do Ambrosia Speedway.",
+          "Encontre a casinha penhorada e o Infernus dourado na garagem ao lado da varanda.",
+          "Clone a chave, saia com ele e despiste a polícia.",
+          "Registre num Pay 'n' Spray depois de liberar o Advanced Tracker."
+        ],
+        "de": [
+          "Fahr ab Kapitel 3 mit dem Key Cloner in die Wohnstraßen südöstlich des Ambrosia Speedway.",
+          "Such das kleine gepfändete Haus und den goldenen Infernus im Garagenbereich neben der Veranda.",
+          "Klon den Schlüssel, fahr los und häng die Polizei ab.",
+          "Registrier ihn nach der Advanced-Tracker-Freischaltung bei einem Pay 'n' Spray."
+        ],
+        "it": [
+          "Dal capitolo 3, col Key Cloner, vai nelle strade residenziali a sud-est dell'Ambrosia Speedway.",
+          "Trova la casetta pignorata e la Infernus dorata nel garage accanto al portico.",
+          "Clona la chiave, portala via e semina la polizia.",
+          "Registrala a un Pay 'n' Spray dopo aver sbloccato l'Advanced Tracker."
+        ],
+        "fr": [
+          "À partir du chapitre 3, avec le Key Cloner, allez dans les rues résidentielles au sud-est de l'Ambrosia Speedway.",
+          "Trouvez la petite maison saisie et l'Infernus dorée dans le garage à côté du porche.",
+          "Clonez la clé, partez avec et semez la police.",
+          "Enregistrez-la dans un Pay 'n' Spray après le déblocage de l'Advanced Tracker."
+        ],
+        "ru": [
+          "С главы 3, получив Key Cloner, езжай в жилые кварталы к юго-востоку от Ambrosia Speedway.",
+          "Найди маленький изъятый дом и золотой Infernus в гараже у крыльца.",
+          "Клонируй ключ, уезжай и сбрось полицию.",
+          "Зарегистрируй машину в Pay 'n' Spray после открытия Advanced Tracker."
+        ],
+        "ja": [
+          "第3章以降、Key Clonerを入手したらAmbrosia Speedwayの南東の住宅街へ向かいます。",
+          "差し押さえられた小さな家と、ポーチ横のガレージにある金色のInfernusを見つけます。",
+          "鍵を複製して走り去り、警察をまきます。",
+          "Advanced Trackerの解放後、Pay 'n' Sprayで登録します。"
+        ],
+        "ko": [
+          "3장 이후 Key Cloner를 얻으면 Ambrosia Speedway 남동쪽 주택가로 가세요.",
+          "압류된 작은 집과 현관 옆 차고의 금색 Infernus를 찾으세요.",
+          "키를 복제해 몰고 나간 뒤 경찰을 따돌리세요.",
+          "Advanced Tracker를 해금한 뒤 Pay 'n' Spray에서 등록하세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 552,
+          "y": 438,
+          "r": 18
+        }
+      ],
+      "free": false,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them",
+          "source": "KeenGamer",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations",
+          "source": "AllThingsHow",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "KeenGamer golden cars (05.12): Pegassi Gold Rope Infernus at a small foreclosed house in the residential area SE of Ambrosia Speedway, north of Ambrosia; garage area beside the porch; Key Cloner + Advanced Tracker; registration $34,750. AllThingsHow only says 'outside a house in Ambrosia'. One detailed source, so yellow."
+    },
+    {
+      "id": "gilded-dubsta-starfish",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Gilded Dubsta in a Starfish Island mansion",
+        "es": "El Gilded Dubsta de una mansión de Starfish Island",
+        "pt-BR": "O Gilded Dubsta numa mansão de Starfish Island",
+        "de": "Gilded Dubsta in einer Villa auf Starfish Island",
+        "it": "La Gilded Dubsta in una villa di Starfish Island",
+        "fr": "Le Gilded Dubsta d'une villa de Starfish Island",
+        "ru": "Gilded Dubsta в особняке на Starfish Island",
+        "ja": "Starfish Islandの邸宅のGilded Dubsta",
+        "ko": "Starfish Island 저택의 Gilded Dubsta"
+      },
+      "summary": {
+        "en": "A gold-plated Benefactor Dubsta SUV is parked next to a boat trailer in a Starfish Island mansion garage. Clone the key and take it.",
+        "es": "Un SUV Benefactor Dubsta bañado en oro está aparcado junto a un remolque con barco en el garaje de una mansión de Starfish Island. Clona la llave y llévatelo.",
+        "pt-BR": "Um SUV Benefactor Dubsta banhado a ouro está ao lado de uma carreta com barco na garagem de uma mansão em Starfish Island. Clone a chave e leve.",
+        "de": "Ein vergoldeter Benefactor Dubsta steht neben einem Bootsanhänger in der Garage einer Villa auf Starfish Island. Klon den Schlüssel und nimm ihn mit.",
+        "it": "Un SUV Benefactor Dubsta placcato oro è parcheggiato accanto a un carrello con barca nel garage di una villa di Starfish Island. Clona la chiave e prendilo.",
+        "fr": "Un SUV Benefactor Dubsta plaqué or est garé près d'une remorque à bateau dans le garage d'une villa de Starfish Island. Clonez la clé et prenez-le.",
+        "ru": "Позолоченный Benefactor Dubsta стоит рядом с прицепом с лодкой в гараже особняка на Starfish Island. Клонируй ключ и забирай.",
+        "ja": "Starfish Islandの邸宅のガレージに、ボートトレーラーと並んで金メッキのBenefactor Dubstaがあります。鍵を複製して持ち去りましょう。",
+        "ko": "Starfish Island 저택 차고에 보트 트레일러 옆으로 금도금 Benefactor Dubsta가 있어요. 키를 복제해 가져가세요."
+      },
+      "location": {
+        "en": "A mansion with double garage doors on western Starfish Island, Vice City.",
+        "es": "Una mansión con garaje de doble puerta en el oeste de Starfish Island, Vice City.",
+        "pt-BR": "Uma mansão com garagem de porta dupla no oeste de Starfish Island, Vice City.",
+        "de": "Eine Villa mit Doppelgaragentor im Westen von Starfish Island, Vice City.",
+        "it": "Una villa con garage a doppia porta nella parte ovest di Starfish Island, Vice City.",
+        "fr": "Une villa à double porte de garage à l'ouest de Starfish Island, Vice City.",
+        "ru": "Особняк с двойными гаражными воротами на западе Starfish Island, Vice City.",
+        "ja": "Vice City、Starfish Island西部の両開きガレージがある邸宅。",
+        "ko": "Vice City Starfish Island 서쪽의 이중 차고문이 있는 저택."
+      },
+      "reward": {
+        "en": "Benefactor Gilded Dubsta (gold SUV)",
+        "es": "Benefactor Gilded Dubsta (SUV dorado)",
+        "pt-BR": "Benefactor Gilded Dubsta (SUV dourado)",
+        "de": "Benefactor Gilded Dubsta (goldener SUV)",
+        "it": "Benefactor Gilded Dubsta (SUV dorato)",
+        "fr": "Benefactor Gilded Dubsta (SUV doré)",
+        "ru": "Benefactor Gilded Dubsta (золотой внедорожник)",
+        "ja": "Benefactor Gilded Dubsta（金色のSUV）",
+        "ko": "Benefactor Gilded Dubsta(금색 SUV)"
+      },
+      "steps": {
+        "en": [
+          "From Chapter 3, with the Key Cloner, head to western Starfish Island.",
+          "Find the mansion with double garage doors: the gold Dubsta sits next to a boat on a trailer. Watch for guards.",
+          "Clone the key, drive out and shake off the tracker and police.",
+          "Register it at a Pay 'n' Spray."
+        ],
+        "es": [
+          "Desde el capítulo 3, con el Key Cloner, ve al oeste de Starfish Island.",
+          "Busca la mansión con garaje de doble puerta: el Dubsta dorado está junto a un barco en un remolque. Ojo con los guardias.",
+          "Clona la llave, sal con él y quítate de encima el rastreador y la policía.",
+          "Regístralo en un Pay 'n' Spray."
+        ],
+        "pt-BR": [
+          "A partir do capítulo 3, com o Key Cloner, vá ao oeste de Starfish Island.",
+          "Encontre a mansão com garagem de porta dupla: o Dubsta dourado está ao lado de um barco numa carreta. Cuidado com os guardas.",
+          "Clone a chave, saia com ele e se livre do rastreador e da polícia.",
+          "Registre num Pay 'n' Spray."
+        ],
+        "de": [
+          "Fahr ab Kapitel 3 mit dem Key Cloner in den Westen von Starfish Island.",
+          "Such die Villa mit Doppelgaragentor: Der goldene Dubsta steht neben einem Boot auf einem Anhänger. Achte auf Wachen.",
+          "Klon den Schlüssel, fahr raus und häng Tracker und Polizei ab.",
+          "Registrier ihn bei einem Pay 'n' Spray."
+        ],
+        "it": [
+          "Dal capitolo 3, col Key Cloner, vai nella parte ovest di Starfish Island.",
+          "Trova la villa con il garage a doppia porta: la Dubsta dorata è accanto a una barca su carrello. Attento alle guardie.",
+          "Clona la chiave, esci e liberati di localizzatore e polizia.",
+          "Registrala a un Pay 'n' Spray."
+        ],
+        "fr": [
+          "À partir du chapitre 3, avec le Key Cloner, allez à l'ouest de Starfish Island.",
+          "Trouvez la villa à double porte de garage : le Dubsta doré est à côté d'un bateau sur remorque. Attention aux gardes.",
+          "Clonez la clé, sortez et débarrassez-vous du traceur et de la police.",
+          "Enregistrez-le dans un Pay 'n' Spray."
+        ],
+        "ru": [
+          "С главы 3, имея Key Cloner, езжай на запад Starfish Island.",
+          "Найди особняк с двойными гаражными воротами: золотой Dubsta стоит рядом с лодкой на прицепе. Берегись охраны.",
+          "Клонируй ключ, выезжай и сбрось трекер и полицию.",
+          "Зарегистрируй машину в Pay 'n' Spray."
+        ],
+        "ja": [
+          "第3章以降、Key Clonerを持ってStarfish Island西部へ向かいます。",
+          "両開きガレージのある邸宅を探します。金色のDubstaがボートトレーラーの横にあります。見張りに注意しましょう。",
+          "鍵を複製して乗り出し、追跡装置と警察を振り切ります。",
+          "Pay 'n' Sprayで登録します。"
+        ],
+        "ko": [
+          "3장 이후 Key Cloner를 챙겨 Starfish Island 서쪽으로 가세요.",
+          "이중 차고문이 있는 저택을 찾으세요. 금색 Dubsta가 보트 트레일러 옆에 있어요. 경비를 조심하세요.",
+          "키를 복제해 몰고 나가 추적기와 경찰을 따돌리세요.",
+          "Pay 'n' Spray에서 등록하세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 798,
+          "y": 718,
+          "r": 10
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them",
+          "source": "KeenGamer",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "unlock"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gtaculture.com/guides/gta-6-rare-cars-locations",
+          "source": "GTA Culture",
+          "source_type": "fansite",
+          "date": "2026-12-20",
+          "claims": [
+            "exists"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "KeenGamer golden cars (05.12) + GTA Culture rare cars: Benefactor Gilded Dubsta at a mansion on western Starfish Island with double garage doors, next to a boat on a trailer; Key Cloner, standard tracker, possible guards; registration $20,750."
+    },
+    {
+      "id": "ghosts-exposed-parkland",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "Ghosts Exposed Parkland: a Ghostbusters tribute",
+        "es": "Ghosts Exposed Parkland: un homenaje a Cazafantasmas",
+        "pt-BR": "Ghosts Exposed Parkland: uma homenagem a Os Caça-Fantasmas",
+        "de": "Ghosts Exposed Parkland: eine Ghostbusters-Hommage",
+        "it": "Ghosts Exposed Parkland: un omaggio a Ghostbusters",
+        "fr": "Ghosts Exposed Parkland : un hommage à SOS Fantômes",
+        "ru": "Ghosts Exposed Parkland: дань «Охотникам за привидениями»",
+        "ja": "Ghosts Exposed Parkland：ゴーストバスターズへのオマージュ",
+        "ko": "Ghosts Exposed Parkland: 고스트버스터즈 오마주"
+      },
+      "summary": {
+        "en": "A ghost-hunting station wagon in the style of the Ghostbusters car sits outside a Capri house decked out for Halloween. It's unlocked and yours to take.",
+        "es": "Una ranchera cazafantasmas al estilo del coche de Cazafantasmas está aparcada frente a una casa de Capri decorada para Halloween. Está abierta y puedes llevártela.",
+        "pt-BR": "Uma perua caça-fantasmas no estilo do carro de Os Caça-Fantasmas fica na frente de uma casa em Capri decorada para o Halloween. Está destrancada e é sua.",
+        "de": "Ein Geisterjäger-Kombi im Stil des Ghostbusters-Autos steht vor einem Halloween-geschmückten Haus in Capri. Er ist offen und gehört dir.",
+        "it": "Una station wagon acchiappafantasmi in stile Ghostbusters è parcheggiata davanti a una casa di Capri addobbata per Halloween. È aperta e puoi prenderla.",
+        "fr": "Un break chasseur de fantômes façon SOS Fantômes est garé devant une maison de Capri décorée pour Halloween. Il est ouvert, à vous de le prendre.",
+        "ru": "Универсал охотников за привидениями в стиле машины из фильма стоит у дома в Capri, украшенного к Хэллоуину. Он не заперт — забирай.",
+        "ja": "ハロウィン仕様に飾られたCapriの家の前に、ゴーストバスターズの車風のステーションワゴンがあります。鍵はかかっていません。",
+        "ko": "할로윈 장식이 가득한 Capri 집 앞에 고스트버스터즈 차를 닮은 스테이션왜건이 있어요. 잠겨 있지 않아 가져갈 수 있어요."
+      },
+      "location": {
+        "en": "The east side of Capri, Mariana County: the driveway of a house heavily decorated for Halloween.",
+        "es": "El lado este de Capri, Mariana County: el camino de entrada de una casa muy decorada para Halloween.",
+        "pt-BR": "O lado leste de Capri, Mariana County: a entrada de uma casa toda decorada para o Halloween.",
+        "de": "Die Ostseite von Capri, Mariana County: die Einfahrt eines stark für Halloween geschmückten Hauses.",
+        "it": "Il lato est di Capri, Mariana County: il vialetto di una casa addobbata in pieno stile Halloween.",
+        "fr": "Le côté est de Capri, Mariana County : l'allée d'une maison très décorée pour Halloween.",
+        "ru": "Восточная часть Capri, Mariana County: подъездная дорожка дома, щедро украшенного к Хэллоуину.",
+        "ja": "Mariana County、Capriの東側。ハロウィンの飾り付けが盛大な家の私道。",
+        "ko": "Mariana County Capri 동쪽. 할로윈 장식이 잔뜩 된 집의 진입로예요."
+      },
+      "reward": {
+        "en": "Ghosts Exposed Parkland (Ghostbusters-style car) and a WAiNK scan for 100%",
+        "es": "Ghosts Exposed Parkland (coche estilo Cazafantasmas) y un escaneo de WAiNK para el 100%",
+        "pt-BR": "Ghosts Exposed Parkland (carro estilo Caça-Fantasmas) e um scan do WAiNK para os 100%",
+        "de": "Ghosts Exposed Parkland (Auto im Ghostbusters-Stil) und ein WAiNK-Scan für 100 %",
+        "it": "Ghosts Exposed Parkland (auto stile Ghostbusters) e una scansione WAiNK per il 100%",
+        "fr": "Ghosts Exposed Parkland (voiture façon SOS Fantômes) et un scan WAiNK pour les 100 %",
+        "ru": "Ghosts Exposed Parkland (машина в стиле «Охотников за привидениями») и скан WAiNK для 100%",
+        "ja": "Ghosts Exposed Parkland（ゴーストバスターズ風の車）と100%用のWAiNKスキャン",
+        "ko": "Ghosts Exposed Parkland(고스트버스터즈 스타일 차)와 100%용 WAiNK 스캔"
+      },
+      "steps": {
+        "en": [
+          "Drive around the east side of Capri and look for a house covered in Halloween decorations.",
+          "Scan the house exterior with WAiNK: it counts toward 100% completion.",
+          "Get into the Parkland in the driveway and register it at a workshop."
+        ],
+        "es": [
+          "Recorre el lado este de Capri y busca una casa cubierta de adornos de Halloween.",
+          "Escanea la fachada con WAiNK: cuenta para el 100%.",
+          "Súbete al Parkland del camino de entrada y regístralo en un taller."
+        ],
+        "pt-BR": [
+          "Rode pelo lado leste de Capri e procure uma casa coberta de enfeites de Halloween.",
+          "Escaneie a fachada com o WAiNK: conta para os 100%.",
+          "Entre no Parkland da entrada e registre numa oficina."
+        ],
+        "de": [
+          "Fahr die Ostseite von Capri ab und such ein Haus voller Halloween-Deko.",
+          "Scanne die Fassade mit WAiNK: Das zählt für 100 %.",
+          "Steig in den Parkland in der Einfahrt und registrier ihn in einer Werkstatt."
+        ],
+        "it": [
+          "Gira per il lato est di Capri e cerca una casa piena di decorazioni di Halloween.",
+          "Scansiona l'esterno con WAiNK: conta per il 100%.",
+          "Sali sulla Parkland nel vialetto e registrala in un'officina."
+        ],
+        "fr": [
+          "Parcourez le côté est de Capri et cherchez une maison couverte de décorations d'Halloween.",
+          "Scannez la façade avec WAiNK : elle compte pour les 100 %.",
+          "Montez dans la Parkland de l'allée et enregistrez-la dans un garage."
+        ],
+        "ru": [
+          "Проедь по восточной части Capri и найди дом, увешанный украшениями к Хэллоуину.",
+          "Отсканируй фасад через WAiNK: это идёт в зачёт 100%.",
+          "Садись в Parkland на подъездной дорожке и зарегистрируй его в мастерской."
+        ],
+        "ja": [
+          "Capriの東側を走り、ハロウィンの飾りだらけの家を探します。",
+          "家の外観をWAiNKでスキャンします。100%達成の対象です。",
+          "私道のParklandに乗り込み、ガレージで登録します。"
+        ],
+        "ko": [
+          "Capri 동쪽을 돌며 할로윈 장식으로 뒤덮인 집을 찾으세요.",
+          "집 외관을 WAiNK로 스캔하세요. 100% 달성에 포함돼요.",
+          "진입로의 Parkland에 타고 정비소에서 등록하세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 292,
+          "y": 738,
+          "r": 18
+        }
+      ],
+      "free": true,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://www.thegamer.com/grand-theft-auto-6-ghostbusters-christine-car-location-where-to-find-gta-guide",
+          "source": "TheGamer",
+          "source_type": "outlet",
+          "date": "2026-12-20",
+          "claims": [
+            "exists",
+            "unlock"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "notes": "TheGamer (14.12) only: Ghosts Exposed Parkland (Ghostbusters nod) in the driveway of a house heavily decorated for Halloween on the east side of Capri; unlocked; registration $10,500; scan the house exterior with WAiNK for 100%. One source, so yellow."
     }
   ]
 }

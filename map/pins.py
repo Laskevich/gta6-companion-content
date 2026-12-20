@@ -145,7 +145,7 @@ PINS = {
     "lustrous-toros": [dict(x=816, y=668, r=12, mu=True)],
     "strangers-freaks-trophy": [
         dict(x=785, y=1300, r=30, n="1"), dict(x=300, y=490, r=16, n="2", mu=True),
-        dict(x=630, y=757, r=18, n="3", mu=True), dict(x=675, y=415, r=22, n="4", mu=True),
+        dict(x=630, y=757, r=18, n="3", mu=True), dict(x=700, y=450, r=28, n="4", mu=True),
     ],
     "ultimate-edition-rewards": [
         dict(x=590, y=1160, r=12, n="1", mu=True), dict(x=574, y=1188, r=18, n="1", mu=True),
@@ -163,6 +163,22 @@ PINS = {
     "cockroach-xtreme-sunrise-motel": [dict(x=688, y=842, r=10, mu=True)],
     "la-polilla-negra-kz59": [dict(x=336, y=918, r=14, mu=True)],
     "couch-potato-mustang": [dict(x=296, y=487, r=12, mu=True)],
+    "pilot-pete-hangar-safe": [dict(x=700, y=450, r=28, mu=True)],
+    "guardia-brothers-hideouts": [dict(x=632, y=703, r=8, n="1", mu=True), dict(x=652, y=746, r=8, n="2", mu=True), dict(x=673, y=730, r=8, n="3", mu=True)],
+    "kalaga-meteorite-camp": [dict(x=525, y=300, r=22, mu=True)],
+    "capri-question-mark-hedge": [dict(x=273, y=737, r=26, mu=True)],
+    "mandys-backyard-secret": [dict(x=588, y=1150, r=12, mu=True)],
+    "psychic-rita-grayson": [dict(x=366, y=290, r=12, mu=True)],
+    "russo-brainwashing-program": [dict(x=380, y=890, r=16, mu=True)],
+    "freddie-hurricane-bunker": [dict(x=632, y=392, r=22, mu=True)],
+    "black-eagle-warehouse-safe": [dict(x=586, y=692, r=10, mu=True)],
+    "sos-sendbeer-island": [dict(x=395, y=1010, r=24, mu=True)],
+    "pink-gin-tulip-janjaks": [dict(x=684, y=652, r=10, mu=True)],
+    "black-moth-kamacho": [dict(x=440, y=988, r=12, mu=True)],
+    "mile-zero-rhino-tank": [dict(x=262, y=1246, r=14, mu=True)],
+    "gold-rope-infernus": [dict(x=552, y=438, r=18, mu=True)],
+    "gilded-dubsta-starfish": [dict(x=798, y=718, r=10, mu=True)],
+    "ghosts-exposed-parkland": [dict(x=292, y=738, r=18, mu=True)],
 }
 
 

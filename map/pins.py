@@ -179,6 +179,13 @@ PINS = {
     "gold-rope-infernus": [dict(x=552, y=438, r=18, mu=True)],
     "gilded-dubsta-starfish": [dict(x=798, y=718, r=10, mu=True)],
     "ghosts-exposed-parkland": [dict(x=292, y=738, r=18, mu=True)],
+    "burg-underwater-labs": [
+        dict(x=213, y=1240, r=16, n="1", mu=True), dict(x=832, y=330, r=20, n="2", mu=True),
+        dict(x=185, y=535, r=18, n="3", mu=True), dict(x=258, y=1197, r=16, n="4", mu=True),
+        dict(x=617, y=1185, r=16, n="5", mu=True),
+    ],
+    "andrew-node-thrax": [dict(x=880, y=705, r=30, n="1", mu=True), dict(x=806, y=730, r=10, n="2", mu=True)],
+    "firebug-dominator-la-cascara": [dict(x=280, y=482, r=12, mu=True)],
 }
 
 

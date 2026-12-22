@@ -186,6 +186,36 @@ PINS = {
     ],
     "andrew-node-thrax": [dict(x=880, y=705, r=30, n="1", mu=True), dict(x=806, y=730, r=10, n="2", mu=True)],
     "firebug-dominator-la-cascara": [dict(x=280, y=482, r=12, mu=True)],
+    "capri-cops-by-invitation-only": [dict(x=273, y=737, r=14, mu=True)],
+    "furry-chase-furverts": [
+        dict(x=718, y=690, r=14, n="1", mu=True), dict(x=715, y=745, r=14, n="2", mu=True),
+        dict(x=808, y=711, r=9, n="3", mu=True),
+    ],
+    "kinetic-anarchist-murica-dominators": [
+        dict(x=657, y=699, r=14, n="1", mu=True), dict(x=592, y=697, r=16, n="2", mu=True),
+        dict(x=537, y=412, r=14, n="3", mu=True),
+    ],
+    "capri-pentagram-demon": [dict(x=290, y=720, r=14, mu=True)],
+    "washington-beach-ufo-snipers": [dict(x=870, y=588, r=18, mu=True)],
+    "spiderweb-coquette-party-house": [dict(x=604, y=1132, r=12, mu=True)],
+    "key-lento-talking-parrot": [dict(x=580, y=1186, r=16, mu=True)],
+    "scared-shit-coveralls": [dict(x=695, y=690, r=14, mu=True)],
+    "christmas-house-rudolph-tao": [dict(x=570, y=1168, r=14, mu=True)],
+    "interdimensional-youga-van": [dict(x=432, y=326, r=24, mu=True)],
+    "leviathan-skeleton": [dict(x=318, y=965, r=26, mu=True)],
+    "dumpster-lawyer-k17": [dict(x=755, y=657, r=14, n="1", mu=True), dict(x=718, y=705, r=14, n="2", mu=True)],
+    "hollow-earth-andrew": [dict(x=426, y=574, r=20, n="1", mu=True), dict(x=860, y=640, r=12, n="2", mu=True)],
+    "birds-arent-real-shrine": [dict(x=200, y=1200, r=16, mu=True)],
+    "tall-grass-voice": [dict(x=655, y=505, r=20, mu=True)],
+    "vr-gamer-house": [dict(x=596, y=1138, r=18, mu=True)],
+    "jimmy-drunken-sailor-speargun": [dict(x=578, y=1162, r=20, mu=True)],
+    "naked-gene-luxury-watch": [dict(x=887, y=729, r=22, mu=True)],
+    "sahara-crash-lawsuit": [dict(x=668, y=545, r=16, n="1", mu=True), dict(x=592, y=697, r=18, n="2", mu=True)],
+    "thousand-dollar-strangers": [
+        dict(x=892, y=700, r=24, n="1", mu=True), dict(x=456, y=581, r=28, n="2", mu=True),
+        dict(x=690, y=958, r=20, n="3", mu=True),
+    ],
+    "bud-satellite-crash": [dict(x=330, y=530, r=30, n="1", mu=True), dict(x=545, y=455, r=26, n="2", mu=True)],
 }
 
 

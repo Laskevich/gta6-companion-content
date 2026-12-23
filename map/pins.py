@@ -258,6 +258,13 @@ PINS = {
     "mount-hailes-club-safe": [dict(x=672, y=358, r=12, mu=True)],
     "carter-mining-boathouse-safe": [dict(x=472, y=158, r=16, mu=True)],
     "bugstars-burrito-capri": [dict(x=292, y=750, r=14, mu=True)],
+    "gang-hideout-safe-codes": [
+        dict(x=646, y=525, r=14, n="1", mu=True), dict(x=670, y=518, r=18, n="2", mu=True),
+        dict(x=684, y=652, r=10, n="3", mu=True), dict(x=696, y=642, r=12, n="4", mu=True),
+        dict(x=596, y=712, r=9, n="5", mu=True), dict(x=790, y=745, r=12, n="6", mu=True),
+        dict(x=565, y=962, r=20, n="7", mu=True), dict(x=427, y=997, r=16, n="8", mu=True),
+        dict(x=382, y=962, r=22, n="9", mu=True), dict(x=503, y=1078, r=22, n="10", mu=True),
+    ],
 }
 
 

@@ -216,6 +216,48 @@ PINS = {
         dict(x=690, y=958, r=20, n="3", mu=True),
     ],
     "bud-satellite-crash": [dict(x=330, y=530, r=30, n="1", mu=True), dict(x=545, y=455, r=26, n="2", mu=True)],
+    "mill-station-experimental-drug": [dict(x=425, y=962, r=20, mu=True)],
+    "frampton-bunker-3612": [dict(x=645, y=163, r=20, mu=True)],
+    "backyard-wrestling-gentrifier": [dict(x=556, y=984, r=12, mu=True)],
+    "iguana-shooting-contest": [dict(x=350, y=495, r=30, n="1", mu=True), dict(x=467, y=688, r=24, n="2", mu=True)],
+    "exploding-beached-whale": [dict(x=240, y=660, r=26, mu=True)],
+    "swamp-witch-cottonmouth": [dict(x=530, y=1080, r=22, mu=True)],
+    "corsair-key-stilt-house-stash": [dict(x=716, y=1025, r=20, mu=True)],
+    "polar-bear-truck": [
+        dict(x=632, y=738, r=18, n="1", mu=True), dict(x=622, y=790, r=18, n="2", mu=True),
+        dict(x=756, y=437, r=22, n="3", mu=True),
+    ],
+    "kingpin-bowling-trophy": [dict(x=292, y=505, r=12, mu=True)],
+    "brooks-boatworks-clunker": [dict(x=287, y=464, r=12, mu=True)],
+    "meerwunder-shipwreck": [dict(x=385, y=197, r=26, mu=True)],
+    "sandbars-hovercraft-wreck": [dict(x=115, y=559, r=26, mu=True)],
+    "deserted-home-safe": [dict(x=440, y=612, r=22, mu=True)],
+    "messages-in-bottles": [dict(x=572, y=1100, r=45, mu=True)],
+    "phils-ammu-nation": [dict(x=615, y=898, r=18, mu=True)],
+    "jasons-rainy-day-fund": [dict(x=586, y=1156, r=14, mu=True)],
+    "moreau-river-guns": [dict(x=558, y=189, r=20, n="1", mu=True), dict(x=535, y=174, r=20, n="2", mu=True)],
+    "shipping-container-guns": [
+        dict(x=824, y=772, r=9, n="1", mu=True), dict(x=836, y=766, r=9, n="2", mu=True),
+        dict(x=698, y=288, r=16, n="3", mu=True),
+    ],
+    "sunken-unique-weapons": [
+        dict(x=512, y=138, r=20, n="1", mu=True), dict(x=287, y=868, r=18, n="2", mu=True),
+        dict(x=262, y=918, r=26, n="3", mu=True),
+    ],
+    "north-leonida-lost-guns": [
+        dict(x=440, y=182, r=20, n="1", mu=True), dict(x=382, y=398, r=24, n="2", mu=True),
+        dict(x=566, y=288, r=24, n="3", mu=True),
+    ],
+    "buntosaurus-candy-suxxx-bats": [
+        dict(x=434, y=486, r=18, n="1", mu=True), dict(x=676, y=933, r=14, n="2", mu=True),
+        dict(x=377, y=878, r=26, n="3", mu=True),
+    ],
+    "motel-room-115-low-point": [dict(x=558, y=388, r=18, n="1", mu=True), dict(x=664, y=743, r=12, n="2", mu=True)],
+    "belville-laundromat-safe": [dict(x=648, y=532, r=12, mu=True)],
+    "gabriella-bancrofts-bracelet": [dict(x=385, y=1055, r=30, mu=True)],
+    "mount-hailes-club-safe": [dict(x=672, y=358, r=12, mu=True)],
+    "carter-mining-boathouse-safe": [dict(x=472, y=158, r=16, mu=True)],
+    "bugstars-burrito-capri": [dict(x=292, y=750, r=14, mu=True)],
 }
 
 

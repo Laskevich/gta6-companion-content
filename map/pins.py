@@ -265,6 +265,68 @@ PINS = {
         dict(x=565, y=962, r=20, n="7", mu=True), dict(x=427, y=997, r=16, n="8", mu=True),
         dict(x=382, y=962, r=22, n="9", mu=True), dict(x=503, y=1078, r=22, n="10", mu=True),
     ],
+    "capri-fountain-of-youth": [dict(x=270, y=752, r=14, mu=True)],
+    "consume-neon-signs": [dict(x=720, y=684, r=24, mu=True)],
+    "wizards-ruin-arcade": [dict(x=838, y=922, r=30, mu=True)],
+    "leviathan-night-roar": [
+        dict(x=452, y=1076, r=16, n="1", mu=True), dict(x=446, y=1272, r=16, n="2", mu=True),
+        dict(x=262, y=1206, r=18, n="3", mu=True), dict(x=400, y=1028, r=24, n="4", mu=True),
+        dict(x=190, y=770, r=26, n="5", mu=True), dict(x=348, y=936, r=20, n="6", mu=True),
+        dict(x=318, y=965, r=26, n="★", mu=True),
+    ],
+    "royal-bay-marina-safe": [dict(x=430, y=1000, r=16, mu=True)],
+    "sals-chino-jdgmnt": [
+        dict(x=302, y=492, r=16, n="1", mu=True), dict(x=292, y=505, r=12, n="2", mu=True),
+        dict(x=314, y=560, r=24, n="3", mu=True),
+    ],
+    "fairy-lane-gnome-village": [dict(x=354, y=304, r=22, mu=True)],
+    "operation-circuit-box": [dict(x=686, y=837, r=20, n="1", mu=True), dict(x=887, y=729, r=16, n="2", mu=True)],
+    "candy-cane-lure-candy-fish": [dict(x=542, y=500, r=16, n="1", mu=True), dict(x=628, y=440, r=30, n="2", mu=True)],
+    "kalaga-flag-fireworks": [dict(x=498, y=296, r=28, mu=True)],
+    "flx-pwrd-blista": [dict(x=774, y=420, r=16, mu=True)],
+    "gentrifier-comet-salton": [dict(x=790, y=1220, r=18, n="1"), dict(x=624, y=798, r=16, n="2", mu=True)],
+    "secret-gang-panther": [dict(x=664, y=190, r=20, mu=True)],
+    "musical-road-i297": [dict(x=664, y=322, r=28, mu=True)],
+    "vespucci-gta-themes-keyboard": [dict(x=793, y=670, r=9, mu=True)],
+    "kyle-tootsie-reunion": [dict(x=456, y=581, r=28, n="1", mu=True), dict(x=425, y=616, r=22, n="2", mu=True)],
+    "cargo-ship-scoop-loot": [dict(x=249, y=517, r=12, n="1", mu=True), dict(x=222, y=455, r=32, n="2", mu=True)],
+    "final-chapter-hideout-guns": [
+        dict(x=670, y=518, r=18, n="1", mu=True), dict(x=646, y=525, r=14, n="2", mu=True),
+        dict(x=556, y=484, r=16, n="3", mu=True), dict(x=564, y=494, r=18, n="4", mu=True),
+    ],
+    "vice-city-gang-guns": [
+        dict(x=1011, y=861, r=20, n="1"), dict(x=948, y=872, r=16, n="2"),
+        dict(x=648, y=708, r=14, n="3", mu=True), dict(x=622, y=917, r=22, n="4", mu=True),
+    ],
+    "small-crew-hideout-guns": [
+        dict(x=400, y=890, r=38, n="1", mu=True), dict(x=596, y=712, r=9, n="2", mu=True),
+        dict(x=790, y=745, r=12, n="3", mu=True), dict(x=887, y=732, r=20, n="4", mu=True),
+        dict(x=794, y=676, r=9, n="5", mu=True),
+    ],
+    "kolt-m7-kingfishers-guns": [
+        dict(x=296, y=512, r=16, n="1", mu=True), dict(x=290, y=472, r=16, n="2", mu=True),
+        dict(x=662, y=242, r=20, n="3", mu=True), dict(x=565, y=962, r=20, n="4", mu=True),
+        dict(x=503, y=1078, r=22, n="5", mu=True),
+    ],
+    "starfish-vespucci-rare-cars": [
+        dict(x=799, y=727, r=8, n="1", mu=True), dict(x=804, y=731, r=8, n="2", mu=True),
+        dict(x=787, y=678, r=8, n="3", mu=True), dict(x=797, y=672, r=8, n="4", mu=True),
+        dict(x=800, y=684, r=8, n="5", mu=True),
+    ],
+    "five-more-rare-cars": [
+        dict(x=838, y=766, r=10, n="1", mu=True), dict(x=718, y=687, r=16, n="2", mu=True),
+        dict(x=556, y=484, r=16, n="3", mu=True), dict(x=670, y=301, r=20, n="4", mu=True),
+        dict(x=596, y=712, r=9, n="5", mu=True),
+    ],
+    "three-pop-culture-nods": [
+        dict(x=520, y=740, r=45, n="1"), dict(x=465, y=700, r=26, n="2", mu=True),
+        dict(x=600, y=240, r=42, n="3", mu=True),
+    ],
+    "four-odd-places": [
+        dict(x=280, y=488, r=16, n="1", mu=True), dict(x=508, y=308, r=24, n="2", mu=True),
+        dict(x=415, y=312, r=28, n="3", mu=True), dict(x=436, y=1050, r=18, n="4", mu=True),
+    ],
+    "safe-word-cindy-call": [dict(x=676, y=933, r=14, mu=True)],
 }
 
 

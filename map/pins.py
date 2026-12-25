@@ -327,6 +327,13 @@ PINS = {
         dict(x=415, y=312, r=28, n="3", mu=True), dict(x=436, y=1050, r=18, n="4", mu=True),
     ],
     "safe-word-cindy-call": [dict(x=676, y=933, r=14, mu=True)],
+    "pegassi-sky-garage": [dict(x=744, y=834, r=9, mu=True)],
+    "little-cuba-blue-house": [dict(x=664, y=743, r=16, mu=True)],
+    "hog-house-farm-phone": [dict(x=300, y=632, r=28, mu=True)],
+    "one-eyed-willie-mystery-paint": [dict(x=550, y=513, r=12, mu=True)],
+    "missed-meditation-lesson": [dict(x=330, y=495, r=28, mu=True)],
+    "two-strange-garages": [dict(x=252, y=722, r=22, n="1", mu=True), dict(x=575, y=1182, r=26, n="2", mu=True)],
+    "burnished-alvino-starfish": [dict(x=806, y=718, r=10, mu=True)],
 }
 
 

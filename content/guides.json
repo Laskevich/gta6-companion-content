@@ -34203,6 +34203,934 @@
       "added": "2026-12-24",
       "last_checked": "2026-12-24",
       "notes": "Read 24.12: gta6map.city only (cites one YouTube video). Mission variant; no reward. Spoiler is kept to the mission itself."
+    },
+    {
+      "id": "pegassi-sky-garage",
+      "kind": "reward",
+      "mode": "story",
+      "title": {
+        "en": "Giorgio's Sky Garage",
+        "es": "El Sky Garage de Giorgio",
+        "pt-BR": "A Sky Garage de Giorgio",
+        "de": "Giorgios Sky Garage",
+        "it": "Lo Sky Garage di Giorgio",
+        "fr": "Le Sky Garage de Giorgio",
+        "ru": "Sky Garage Джорджо",
+        "ja": "GiorgioのSky Garage",
+        "ko": "Giorgio의 Sky Garage"
+      },
+      "summary": {
+        "en": "Two floors of supercars on turntables sit high above the city, and you can drive one out.",
+        "es": "Dos plantas de superdeportivos sobre plataformas giratorias, en lo alto de la ciudad. Y puedes llevarte uno.",
+        "pt-BR": "Dois andares de supercarros em plataformas giratórias, no alto da cidade. E você pode sair com um.",
+        "de": "Zwei Etagen voller Supersportler auf Drehtellern, hoch über der Stadt. Und einen kannst du mitnehmen.",
+        "it": "Due piani di supercar su piattaforme girevoli, in alto sopra la città. E puoi portarne via una.",
+        "fr": "Deux étages de supercars sur plateaux tournants, au-dessus de la ville. Et vous pouvez en prendre une.",
+        "ru": "Два этажа суперкаров на вращающихся платформах высоко над городом. И один из них можно угнать.",
+        "ja": "街を見下ろす2フロアに、回転台に載ったスーパーカーがずらり。乗って帰ることもできます。",
+        "ko": "도시 높은 곳 두 개 층에 회전대 위 슈퍼카가 가득해요. 한 대 몰고 나올 수도 있어요."
+      },
+      "location": {
+        "en": "Pegassi Residences, Tequesta Retreat, Vice City: above the parking garage, reached by the penthouse elevator.",
+        "es": "Pegassi Residences, Tequesta Retreat, Vice City: sobre el aparcamiento, en el ascensor del ático.",
+        "pt-BR": "Pegassi Residences, Tequesta Retreat, Vice City: acima do estacionamento, pelo elevador da cobertura.",
+        "de": "Pegassi Residences, Tequesta Retreat, Vice City: über dem Parkhaus, erreichbar mit dem Penthouse-Aufzug.",
+        "it": "Pegassi Residences, Tequesta Retreat, Vice City: sopra il parcheggio, con l'ascensore dell'attico.",
+        "fr": "Pegassi Residences, Tequesta Retreat, Vice City : au-dessus du parking, par l'ascenseur du penthouse.",
+        "ru": "Pegassi Residences, Tequesta Retreat, Vice City: над парковкой, вход через лифт пентхауса.",
+        "ja": "Vice City、Tequesta RetreatのPegassi Residences。駐車場の上の階で、ペントハウスのエレベーターから行けます。",
+        "ko": "Vice City Tequesta Retreat의 Pegassi Residences. 주차장 위층이며 펜트하우스 엘리베이터로 가요."
+      },
+      "reward": {
+        "en": "A supercar of your choice",
+        "es": "Un superdeportivo a elegir",
+        "pt-BR": "Um supercarro à sua escolha",
+        "de": "Ein Supersportler deiner Wahl",
+        "it": "Una supercar a scelta",
+        "fr": "Une supercar au choix",
+        "ru": "Суперкар на выбор",
+        "ja": "好きなスーパーカー1台",
+        "ko": "원하는 슈퍼카 한 대"
+      },
+      "steps": {
+        "en": [
+          "Reach Chapter 5, when the penthouse opens.",
+          "In the penthouse elevator, choose one of the two Sky Garage floors.",
+          "Look at the cars on both levels. To take one, use the Key Cloner.",
+          "Sit in the driver's seat, wait for your partner to get in and drive out."
+        ],
+        "es": [
+          "Llega al capítulo 5, cuando se abre el ático.",
+          "En el ascensor del ático, elige una de las dos plantas de Sky Garage.",
+          "Mira los coches de ambos niveles. Para llevarte uno, usa el Key Cloner.",
+          "Siéntate al volante, espera a que suba tu pareja y sal."
+        ],
+        "pt-BR": [
+          "Chegue ao capítulo 5, quando a cobertura abre.",
+          "No elevador da cobertura, escolha um dos dois andares Sky Garage.",
+          "Veja os carros dos dois níveis. Para levar um, use o Key Cloner.",
+          "Sente ao volante, espere seu parceiro entrar e saia."
+        ],
+        "de": [
+          "Erreiche Kapitel 5, dann öffnet das Penthouse.",
+          "Wähle im Penthouse-Aufzug eine der beiden Sky-Garage-Etagen.",
+          "Sieh dir die Autos auf beiden Ebenen an. Zum Mitnehmen brauchst du den Key Cloner.",
+          "Setz dich ans Steuer, warte auf deinen Partner und fahr hinaus."
+        ],
+        "it": [
+          "Arriva al capitolo 5, quando apre l'attico.",
+          "Nell'ascensore dell'attico scegli uno dei due piani Sky Garage.",
+          "Guarda le auto su entrambi i livelli. Per prenderne una usa il Key Cloner.",
+          "Mettiti al volante, aspetta che salga il tuo partner ed esci."
+        ],
+        "fr": [
+          "Atteignez le chapitre 5, quand le penthouse ouvre.",
+          "Dans l'ascenseur du penthouse, choisissez l'un des deux étages Sky Garage.",
+          "Admirez les voitures des deux niveaux. Pour en prendre une, utilisez le Key Cloner.",
+          "Prenez le volant, attendez votre partenaire et sortez."
+        ],
+        "ru": [
+          "Дойди до 5-й главы, когда откроется пентхаус.",
+          "В лифте пентхауса выбери один из двух этажей Sky Garage.",
+          "Осмотри машины на обоих уровнях. Чтобы забрать одну, нужен Key Cloner.",
+          "Сядь за руль, дождись напарника и выезжай."
+        ],
+        "ja": [
+          "ペントハウスが開くチャプター5まで進めます。",
+          "ペントハウスのエレベーターで、2つあるSky Garageの階のどちらかを選びます。",
+          "両方の階の車を見ましょう。持ち出すにはKey Clonerを使います。",
+          "運転席に座り、相棒が乗るのを待って走り出します。"
+        ],
+        "ko": [
+          "펜트하우스가 열리는 챕터 5까지 진행하세요.",
+          "펜트하우스 엘리베이터에서 Sky Garage 두 층 중 하나를 고르세요.",
+          "두 층의 차를 구경하세요. 가져가려면 Key Cloner를 쓰세요.",
+          "운전석에 앉아 파트너가 타길 기다렸다가 나가세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 744,
+          "y": 834,
+          "r": 9
+        }
+      ],
+      "free": false,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://gta6map.city/secrets/pegassi-residences-sky-garage/",
+          "source": "GTA 6 Map City",
+          "source_type": "fansite",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "notes": "Read 24.12: gta6map.city only (cites three YouTube clips). Early helicopter trick may depend on the version, so it is left out."
+    },
+    {
+      "id": "little-cuba-blue-house",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "Cash in the toilet tank",
+        "es": "Dinero en la cisterna",
+        "pt-BR": "Dinheiro na caixa da descarga",
+        "de": "Geld im Spülkasten",
+        "it": "Contanti nella cassetta del water",
+        "fr": "Du cash dans la chasse d'eau",
+        "ru": "Деньги в сливном бачке",
+        "ja": "トイレタンクの中の現金",
+        "ko": "변기 물탱크 속 현금"
+      },
+      "summary": {
+        "en": "An ordinary blue house in Little Cuba hides money in the oldest hiding place there is, plus a collectible card.",
+        "es": "Una casa azul normal de Little Cuba esconde dinero en el sitio más viejo del mundo, y además una carta.",
+        "pt-BR": "Uma casa azul comum em Little Cuba esconde dinheiro no lugar mais manjado do mundo, além de uma carta.",
+        "de": "Ein ganz normales blaues Haus in Little Cuba birgt Geld im ältesten Versteck der Welt, dazu eine Sammelkarte.",
+        "it": "Una normale casa blu di Little Cuba nasconde soldi nel nascondiglio più vecchio del mondo, più una carta.",
+        "fr": "Une banale maison bleue de Little Cuba cache de l'argent dans la plus vieille planque du monde, et une carte.",
+        "ru": "В обычном синем доме в Little Cuba деньги лежат в самом старом тайнике на свете. Там же есть карточка.",
+        "ja": "Little Cubaの普通の青い家に、昔ながらの隠し場所の現金とコレクションカードがあります。",
+        "ko": "Little Cuba의 평범한 파란 집에 가장 고전적인 비밀 장소의 현금과 수집 카드가 있어요."
+      },
+      "location": {
+        "en": "Little Cuba, Vice City, near the Spire Theatre: the blue house on the block west of the souvenir shop.",
+        "es": "Little Cuba, Vice City, cerca del Spire Theatre: la casa azul de la manzana al oeste de la tienda de recuerdos.",
+        "pt-BR": "Little Cuba, Vice City, perto do Spire Theatre: a casa azul no quarteirão a oeste da loja de suvenires.",
+        "de": "Little Cuba, Vice City, nahe dem Spire Theatre: das blaue Haus im Block westlich vom Souvenirladen.",
+        "it": "Little Cuba, Vice City, vicino allo Spire Theatre: la casa blu nell'isolato a ovest del negozio di souvenir.",
+        "fr": "Little Cuba, Vice City, près du Spire Theatre : la maison bleue du pâté de maisons à l'ouest de la boutique de souvenirs.",
+        "ru": "Little Cuba, Vice City, рядом со Spire Theatre: синий дом в квартале западнее сувенирной лавки.",
+        "ja": "Vice CityのLittle Cuba、Spire Theatreの近く。土産物店の西の区画にある青い家です。",
+        "ko": "Vice City Little Cuba, Spire Theatre 근처. 기념품 가게 서쪽 블록의 파란 집이에요."
+      },
+      "reward": {
+        "en": "Cash and the Charlie Spears card",
+        "es": "Dinero y la carta Charlie Spears",
+        "pt-BR": "Dinheiro e a carta Charlie Spears",
+        "de": "Bargeld und die Karte Charlie Spears",
+        "it": "Contanti e la carta Charlie Spears",
+        "fr": "De l'argent et la carte Charlie Spears",
+        "ru": "Деньги и карточка Charlie Spears",
+        "ja": "現金とCharlie Spearsのカード",
+        "ko": "현금과 Charlie Spears 카드"
+      },
+      "steps": {
+        "en": [
+          "Climb the fence and go into the blue house.",
+          "Take the Charlie Spears card on your way in.",
+          "Check the bedrooms for money.",
+          "Lift the lid of the toilet tank in the bathroom. It is sometimes empty."
+        ],
+        "es": [
+          "Salta la valla y entra en la casa azul.",
+          "Coge la carta Charlie Spears al entrar.",
+          "Registra los dormitorios.",
+          "Levanta la tapa de la cisterna del baño. A veces está vacía."
+        ],
+        "pt-BR": [
+          "Pule a cerca e entre na casa azul.",
+          "Pegue a carta Charlie Spears na entrada.",
+          "Procure dinheiro nos quartos.",
+          "Levante a tampa da caixa da descarga no banheiro. Às vezes está vazia."
+        ],
+        "de": [
+          "Klettere über den Zaun und geh ins blaue Haus.",
+          "Nimm gleich beim Hineingehen die Karte Charlie Spears mit.",
+          "Durchsuche die Schlafzimmer nach Geld.",
+          "Heb im Bad den Deckel des Spülkastens an. Manchmal ist er leer."
+        ],
+        "it": [
+          "Scavalca la recinzione ed entra nella casa blu.",
+          "Prendi la carta Charlie Spears mentre entri.",
+          "Cerca soldi nelle camere.",
+          "Solleva il coperchio della cassetta in bagno. A volte è vuota."
+        ],
+        "fr": [
+          "Escaladez la clôture et entrez dans la maison bleue.",
+          "Prenez la carte Charlie Spears en entrant.",
+          "Fouillez les chambres.",
+          "Soulevez le couvercle de la chasse d'eau. Elle est parfois vide."
+        ],
+        "ru": [
+          "Перелезь через забор и зайди в синий дом.",
+          "На входе забери карточку Charlie Spears.",
+          "Проверь спальни: там бывают деньги.",
+          "В ванной подними крышку бачка. Иногда он пустой."
+        ],
+        "ja": [
+          "フェンスを越えて青い家に入ります。",
+          "入ったところでCharlie Spearsのカードを取ります。",
+          "寝室にお金がないか調べます。",
+          "バスルームのトイレタンクのふたを開けます。空のこともあります。"
+        ],
+        "ko": [
+          "울타리를 넘어 파란 집으로 들어가세요.",
+          "들어가면서 Charlie Spears 카드를 챙기세요.",
+          "침실에 돈이 있는지 살펴보세요.",
+          "욕실 변기 물탱크 뚜껑을 여세요. 비어 있을 때도 있어요."
+        ]
+      },
+      "map": [
+        {
+          "x": 664,
+          "y": 743,
+          "r": 16
+        }
+      ],
+      "free": false,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://gta6map.city/secrets/little-cuba-blue-house-cistern/",
+          "source": "GTA 6 Map City",
+          "source_type": "fansite",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "notes": "Read 24.12: gta6map.city only (two YouTube clips). Amount of cash not given; the tank can be empty."
+    },
+    {
+      "id": "hog-house-farm-phone",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "The farmer's wife and the phone",
+        "es": "La granjera y el teléfono",
+        "pt-BR": "A fazendeira e o celular",
+        "de": "Die Farmersfrau und das Handy",
+        "it": "La contadina e il telefono",
+        "fr": "La fermière et le téléphone",
+        "ru": "Фермерша и телефон мужа",
+        "ja": "農家の妻と夫のスマホ",
+        "ko": "농부의 아내와 남편의 휴대폰"
+      },
+      "summary": {
+        "en": "A woman drives her tractor in circles all day. The phone in her house explains why. Lucia only.",
+        "es": "Una mujer da vueltas todo el día con su tractor. El teléfono de su casa explica por qué. Solo con Lucia.",
+        "pt-BR": "Uma mulher dá voltas de trator o dia todo. O celular na casa explica o motivo. Só com Lucia.",
+        "de": "Eine Frau fährt den ganzen Tag mit dem Traktor im Kreis. Das Handy in ihrem Haus erklärt, warum. Nur mit Lucia.",
+        "it": "Una donna gira tutto il giorno in trattore. Il telefono in casa sua spiega il perché. Solo con Lucia.",
+        "fr": "Une femme tourne en rond toute la journée sur son tracteur. Le téléphone chez elle explique pourquoi. Avec Lucia seulement.",
+        "ru": "Женщина целый день ездит на тракторе кругами. Телефон в её доме объясняет почему. Только за Лусию.",
+        "ja": "一日中トラクターで同じ場所を回る女性。その理由は家にあるスマホでわかります。Lucia専用です。",
+        "ko": "한 여자가 하루 종일 트랙터로 빙빙 돌아요. 집 안의 휴대폰이 이유를 알려 줘요. Lucia 전용이에요."
+      },
+      "location": {
+        "en": "A farm near Gellhorn Raceway, South Kelly County. From the Hog House bar drive toward Capri, take the second right, then left at the farm crossroads.",
+        "es": "Una granja cerca de Gellhorn Raceway, South Kelly County. Desde el bar Hog House hacia Capri, segunda a la derecha y luego izquierda en el cruce.",
+        "pt-BR": "Uma fazenda perto do Gellhorn Raceway, South Kelly County. Do bar Hog House rumo a Capri, segunda à direita e depois esquerda no cruzamento.",
+        "de": "Eine Farm beim Gellhorn Raceway, South Kelly County. Von der Bar Hog House Richtung Capri, zweite rechts, an der Farmkreuzung links.",
+        "it": "Una fattoria vicino al Gellhorn Raceway, South Kelly County. Dal bar Hog House verso Capri, seconda a destra, poi a sinistra all'incrocio.",
+        "fr": "Une ferme près du Gellhorn Raceway, South Kelly County. Du bar Hog House vers Capri, deuxième à droite puis à gauche au carrefour.",
+        "ru": "Ферма у Gellhorn Raceway, South Kelly County. От бара Hog House в сторону Capri, второй поворот направо, на перекрёстке у фермы налево.",
+        "ja": "South Kelly County、Gellhorn Raceway近くの農場。Hog HouseバーからCapri方面へ、2つ目を右、農場の十字路を左です。",
+        "ko": "South Kelly County Gellhorn Raceway 근처 농장. Hog House 바에서 Capri 쪽으로 가다 두 번째에서 우회전, 농장 사거리에서 좌회전하세요."
+      },
+      "reward": {
+        "en": "No item: a small hidden story",
+        "es": "Sin objeto: una pequeña historia oculta",
+        "pt-BR": "Sem item: uma pequena história escondida",
+        "de": "Kein Gegenstand: eine kleine versteckte Geschichte",
+        "it": "Nessun oggetto: una piccola storia nascosta",
+        "fr": "Pas d'objet : une petite histoire cachée",
+        "ru": "Без предмета: маленькая скрытая история",
+        "ja": "アイテムなし：小さな隠しストーリー",
+        "ko": "아이템 없음: 작은 숨은 이야기"
+      },
+      "steps": {
+        "en": [
+          "Play as Lucia and talk to the woman on the green tractor.",
+          "Take the steps by the tree and walk around the house to the yellow door.",
+          "Go inside through the white door and find the phone by the fireplace.",
+          "Look through the photos.",
+          "Go back to the tractor and tell her."
+        ],
+        "es": [
+          "Juega con Lucia y habla con la mujer del tractor verde.",
+          "Sube los escalones junto al árbol y rodea la casa hasta la puerta amarilla.",
+          "Entra por la puerta blanca y busca el teléfono junto a la chimenea.",
+          "Mira las fotos.",
+          "Vuelve al tractor y cuéntaselo."
+        ],
+        "pt-BR": [
+          "Jogue com Lucia e fale com a mulher do trator verde.",
+          "Suba os degraus perto da árvore e contorne a casa até a porta amarela.",
+          "Entre pela porta branca e ache o celular perto da lareira.",
+          "Veja as fotos.",
+          "Volte ao trator e conte a ela."
+        ],
+        "de": [
+          "Spiel als Lucia und sprich mit der Frau auf dem grünen Traktor.",
+          "Nimm die Stufen beim Baum und geh ums Haus zur gelben Tür.",
+          "Geh durch die weiße Tür hinein und such das Handy am Kamin.",
+          "Sieh dir die Fotos an.",
+          "Geh zurück zum Traktor und erzähl es ihr."
+        ],
+        "it": [
+          "Gioca con Lucia e parla con la donna sul trattore verde.",
+          "Sali i gradini vicino all'albero e gira intorno alla casa fino alla porta gialla.",
+          "Entra dalla porta bianca e trova il telefono accanto al camino.",
+          "Guarda le foto.",
+          "Torna al trattore e raccontale tutto."
+        ],
+        "fr": [
+          "Jouez Lucia et parlez à la femme au tracteur vert.",
+          "Prenez les marches près de l'arbre et contournez la maison jusqu'à la porte jaune.",
+          "Entrez par la porte blanche et trouvez le téléphone près de la cheminée.",
+          "Regardez les photos.",
+          "Retournez au tracteur et racontez-lui."
+        ],
+        "ru": [
+          "Играй за Лусию и поговори с женщиной на зелёном тракторе.",
+          "Поднимись по ступенькам у дерева и обойди дом к жёлтой двери.",
+          "Зайди через белую дверь и найди телефон у камина.",
+          "Просмотри фотографии.",
+          "Вернись к трактору и расскажи ей."
+        ],
+        "ja": [
+          "Luciaで緑のトラクターの女性に話しかけます。",
+          "木のそばの階段を上がり、家を回って黄色いドアへ。",
+          "白いドアから中に入り、暖炉のそばのスマホを見つけます。",
+          "写真を見ます。",
+          "トラクターに戻って伝えましょう。"
+        ],
+        "ko": [
+          "Lucia로 초록 트랙터를 탄 여자에게 말을 거세요.",
+          "나무 옆 계단을 올라 집을 돌아 노란 문으로 가세요.",
+          "흰 문으로 들어가 벽난로 옆 휴대폰을 찾으세요.",
+          "사진을 보세요.",
+          "트랙터로 돌아가 알려 주세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 300,
+          "y": 632,
+          "r": 28
+        }
+      ],
+      "free": false,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://gta6map.city/secrets/hog-house-farm-cats/",
+          "source": "GTA 6 Map City",
+          "source_type": "fansite",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "notes": "Read 24.12: gta6map.city only (two YouTube clips). What the photos show is not stated on the page, so the text does not say."
+    },
+    {
+      "id": "one-eyed-willie-mystery-paint",
+      "kind": "secret",
+      "mode": "story",
+      "title": {
+        "en": "The alien mural van",
+        "es": "La furgoneta con mural alienígena",
+        "pt-BR": "A van com mural alienígena",
+        "de": "Der Van mit dem Alien-Gemälde",
+        "it": "Il van col murale alieno",
+        "fr": "Le van à la fresque extraterrestre",
+        "ru": "Фургон с инопланетной росписью",
+        "ja": "エイリアン壁画のバン",
+        "ko": "외계인 벽화 밴"
+      },
+      "summary": {
+        "en": "One paint job in the game covers a van in a full alien scene, but only on the right model. Ultimate Edition.",
+        "es": "Una pintura del juego cubre una furgoneta con una escena alienígena completa, pero solo en el modelo correcto. Ultimate Edition.",
+        "pt-BR": "Uma pintura do jogo cobre a van com uma cena alienígena completa, mas só no modelo certo. Ultimate Edition.",
+        "de": "Eine Lackierung überzieht einen Van mit einer ganzen Alien-Szene, aber nur beim richtigen Modell. Ultimate Edition.",
+        "it": "Una verniciatura copre un van con un'intera scena aliena, ma solo sul modello giusto. Ultimate Edition.",
+        "fr": "Une peinture couvre un van d'une scène extraterrestre entière, mais seulement sur le bon modèle. Ultimate Edition.",
+        "ru": "Одна покраска покрывает фургон целой сценой с пришельцами, но только на нужной модели. Ultimate Edition.",
+        "ja": "バン全体に宇宙人の絵が描かれる特別な塗装があります。対応車種は1つだけ。Ultimate Edition用です。",
+        "ko": "밴 전체를 외계인 그림으로 덮는 도색이 있어요. 맞는 차종에만 돼요. Ultimate Edition 전용이에요."
+      },
+      "location": {
+        "en": "The van: Allied Crystal yard, Ambrosia. The paint: One-Eyed Willie's Auto Shop.",
+        "es": "La furgoneta: patio de Allied Crystal, Ambrosia. La pintura: One-Eyed Willie's Auto Shop.",
+        "pt-BR": "A van: pátio da Allied Crystal, Ambrosia. A pintura: One-Eyed Willie's Auto Shop.",
+        "de": "Der Van: Hof von Allied Crystal, Ambrosia. Die Lackierung: One-Eyed Willie's Auto Shop.",
+        "it": "Il van: piazzale di Allied Crystal, Ambrosia. La vernice: One-Eyed Willie's Auto Shop.",
+        "fr": "Le van : cour d'Allied Crystal, Ambrosia. La peinture : One-Eyed Willie's Auto Shop.",
+        "ru": "Фургон: двор Allied Crystal, Ambrosia. Покраска: One-Eyed Willie's Auto Shop.",
+        "ja": "バンはAmbrosiaのAllied Crystalの敷地、塗装はOne-Eyed Willie's Auto Shopです。",
+        "ko": "밴은 Ambrosia의 Allied Crystal 마당, 도색은 One-Eyed Willie's Auto Shop이에요."
+      },
+      "reward": {
+        "en": "A unique alien paint job",
+        "es": "Una pintura alienígena única",
+        "pt-BR": "Uma pintura alienígena única",
+        "de": "Eine einzigartige Alien-Lackierung",
+        "it": "Una verniciatura aliena unica",
+        "fr": "Une peinture extraterrestre unique",
+        "ru": "Уникальная инопланетная покраска",
+        "ja": "ユニークなエイリアン塗装",
+        "ko": "고유한 외계인 도색"
+      },
+      "steps": {
+        "en": [
+          "Take a Bravado Sojourn from the Allied Crystal yard.",
+          "Drive it to One-Eyed Willie's Auto Shop.",
+          "Open Willie's Creations and buy Mystery Paint.",
+          "Walk around the van to see the whole picture."
+        ],
+        "es": [
+          "Llévate una Bravado Sojourn del patio de Allied Crystal.",
+          "Condúcela a One-Eyed Willie's Auto Shop.",
+          "Abre Willie's Creations y compra Mystery Paint.",
+          "Rodea la furgoneta para ver la escena completa."
+        ],
+        "pt-BR": [
+          "Pegue uma Bravado Sojourn no pátio da Allied Crystal.",
+          "Leve-a à One-Eyed Willie's Auto Shop.",
+          "Abra Willie's Creations e compre Mystery Paint.",
+          "Dê a volta na van para ver a cena inteira."
+        ],
+        "de": [
+          "Hol dir einen Bravado Sojourn vom Hof von Allied Crystal.",
+          "Fahr ihn zu One-Eyed Willie's Auto Shop.",
+          "Öffne Willie's Creations und kauf Mystery Paint.",
+          "Geh um den Van herum, um das ganze Bild zu sehen."
+        ],
+        "it": [
+          "Prendi un Bravado Sojourn dal piazzale di Allied Crystal.",
+          "Portalo da One-Eyed Willie's Auto Shop.",
+          "Apri Willie's Creations e compra Mystery Paint.",
+          "Gira intorno al van per vedere tutta la scena."
+        ],
+        "fr": [
+          "Prenez un Bravado Sojourn dans la cour d'Allied Crystal.",
+          "Conduisez-le chez One-Eyed Willie's Auto Shop.",
+          "Ouvrez Willie's Creations et achetez Mystery Paint.",
+          "Faites le tour du van pour voir toute la scène."
+        ],
+        "ru": [
+          "Возьми Bravado Sojourn во дворе Allied Crystal.",
+          "Отгони его в One-Eyed Willie's Auto Shop.",
+          "Открой Willie's Creations и купи Mystery Paint.",
+          "Обойди фургон, чтобы увидеть всю картину."
+        ],
+        "ja": [
+          "Allied Crystalの敷地でBravado Sojournを手に入れます。",
+          "One-Eyed Willie's Auto Shopへ運転します。",
+          "Willie's CreationsでMystery Paintを買います。",
+          "バンの周りを歩いて絵の全体を見ましょう。"
+        ],
+        "ko": [
+          "Allied Crystal 마당에서 Bravado Sojourn을 가져오세요.",
+          "One-Eyed Willie's Auto Shop으로 몰고 가세요.",
+          "Willie's Creations를 열고 Mystery Paint를 사세요.",
+          "밴 주위를 돌며 그림 전체를 보세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 550,
+          "y": 513,
+          "r": 12
+        }
+      ],
+      "free": false,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://gta6map.city/secrets/one-eyed-willie-mystery-van/",
+          "source": "GTA 6 Map City",
+          "source_type": "fansite",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "notes": "Read 24.12: gta6map.city only (one YouTube clip). The page says Ultimate Edition is required; exact shop location not given, so the pin is the yard with the van."
+    },
+    {
+      "id": "missed-meditation-lesson",
+      "kind": "tip",
+      "mode": "story",
+      "title": {
+        "en": "Missed the first meditation?",
+        "es": "¿Te perdiste la primera meditación?",
+        "pt-BR": "Perdeu a primeira meditação?",
+        "de": "Erste Meditation verpasst?",
+        "it": "Hai perso la prima meditazione?",
+        "fr": "Première méditation manquée ?",
+        "ru": "Пропустил первую медитацию?",
+        "ja": "最初の瞑想を逃した？",
+        "ko": "첫 명상을 놓쳤나요?"
+      },
+      "summary": {
+        "en": "The balcony lesson in Chapter 1 is easy to miss, but the game gives you a second chance. All 18 still count.",
+        "es": "La lección del balcón del capítulo 1 se pasa fácil, pero el juego da otra oportunidad. Las 18 siguen contando.",
+        "pt-BR": "A aula da varanda no capítulo 1 é fácil de perder, mas o jogo dá outra chance. As 18 continuam valendo.",
+        "de": "Die Balkonlektion in Kapitel 1 verpasst man leicht, aber es gibt eine zweite Chance. Alle 18 zählen weiter.",
+        "it": "La lezione sul balcone del capitolo 1 si perde facilmente, ma c'è una seconda occasione. Il totale resta 18.",
+        "fr": "La leçon du balcon au chapitre 1 se rate facilement, mais le jeu offre une seconde chance. Le total reste 18.",
+        "ru": "Урок на балконе в 1-й главе легко пропустить, но игра даёт второй шанс. Все 18 по-прежнему можно закрыть.",
+        "ja": "チャプター1のバルコニーでのレッスンは逃しやすいですが、やり直せます。18か所すべて達成できます。",
+        "ko": "챕터 1 발코니 수업은 놓치기 쉽지만 두 번째 기회가 있어요. 18개 모두 채울 수 있어요."
+      },
+      "location": {
+        "en": "The meditation spot east of Port Gellhorn, Kelly County.",
+        "es": "El punto de meditación al este de Port Gellhorn, Kelly County.",
+        "pt-BR": "O ponto de meditação a leste de Port Gellhorn, Kelly County.",
+        "de": "Der Meditationsort östlich von Port Gellhorn, Kelly County.",
+        "it": "Il punto di meditazione a est di Port Gellhorn, Kelly County.",
+        "fr": "Le lieu de méditation à l'est de Port Gellhorn, Kelly County.",
+        "ru": "Место для медитации восточнее Port Gellhorn, Kelly County.",
+        "ja": "Kelly County、Port Gellhorn東の瞑想スポット。",
+        "ko": "Kelly County Port Gellhorn 동쪽의 명상 장소."
+      },
+      "reward": {
+        "en": "Credit for the first of 18 meditations",
+        "es": "Cuenta como la primera de 18 meditaciones",
+        "pt-BR": "Conta como a primeira de 18 meditações",
+        "de": "Zählt als erste von 18 Meditationen",
+        "it": "Vale come prima di 18 meditazioni",
+        "fr": "Compte comme la première des 18 méditations",
+        "ru": "Зачёт первой из 18 медитаций",
+        "ja": "18か所のうち最初の瞑想を達成",
+        "ko": "18개 중 첫 명상 완료 인정"
+      },
+      "steps": {
+        "en": [
+          "Play until Chapter 2.",
+          "Come to the spot with both Jason and Lucia.",
+          "Choose to meditate together. It replaces the lesson at Jason's house."
+        ],
+        "es": [
+          "Juega hasta el capítulo 2.",
+          "Ve al lugar con Jason y Lucia.",
+          "Elige meditar juntos. Sustituye a la lección en casa de Jason."
+        ],
+        "pt-BR": [
+          "Jogue até o capítulo 2.",
+          "Vá ao local com Jason e Lucia.",
+          "Escolha meditar juntos. Substitui a aula na casa de Jason."
+        ],
+        "de": [
+          "Spiel bis Kapitel 2.",
+          "Komm mit Jason und Lucia zu dem Ort.",
+          "Wähle die gemeinsame Meditation. Sie ersetzt die Lektion bei Jason."
+        ],
+        "it": [
+          "Gioca fino al capitolo 2.",
+          "Vai sul posto con Jason e Lucia.",
+          "Scegli di meditare insieme. Sostituisce la lezione a casa di Jason."
+        ],
+        "fr": [
+          "Jouez jusqu'au chapitre 2.",
+          "Venez avec Jason et Lucia.",
+          "Choisissez de méditer ensemble. Cela remplace la leçon chez Jason."
+        ],
+        "ru": [
+          "Дойди до 2-й главы.",
+          "Приезжай на место с Джейсоном и Лусией.",
+          "Выбери совместную медитацию. Она заменит урок в доме Джейсона."
+        ],
+        "ja": [
+          "チャプター2まで進めます。",
+          "JasonとLuciaの2人で訪れます。",
+          "一緒に瞑想を選びます。Jasonの家でのレッスンの代わりになります。"
+        ],
+        "ko": [
+          "챕터 2까지 진행하세요.",
+          "Jason과 Lucia 둘이 함께 가세요.",
+          "함께 명상하기를 고르세요. Jason 집에서의 수업을 대신해요."
+        ]
+      },
+      "map": [
+        {
+          "x": 330,
+          "y": 495,
+          "r": 28
+        }
+      ],
+      "free": false,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://gta6map.city/secrets/meditation-port-gellhorn-lesson/",
+          "source": "GTA 6 Map City",
+          "source_type": "fansite",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "notes": "Read 24.12: gta6map.city only (one YouTube clip); page marks the spot as exact but gives only 'east of Port Gellhorn' in text, hence the area pin."
+    },
+    {
+      "id": "two-strange-garages",
+      "kind": "easter_egg",
+      "mode": "story",
+      "title": {
+        "en": "Two garages with no cars",
+        "es": "Dos garajes sin coches",
+        "pt-BR": "Duas garagens sem carros",
+        "de": "Zwei Garagen ohne Autos",
+        "it": "Due garage senza auto",
+        "fr": "Deux garages sans voitures",
+        "ru": "Два гаража без машин",
+        "ja": "車のない2つのガレージ",
+        "ko": "차 없는 차고 두 곳"
+      },
+      "summary": {
+        "en": "Open these doors expecting a car and you will find something much cozier.",
+        "es": "Abre estas puertas esperando un coche y hallarás algo mucho más acogedor.",
+        "pt-BR": "Abra estas portas esperando um carro e encontre algo bem mais aconchegante.",
+        "de": "Wer hier ein Auto erwartet, findet etwas viel Gemütlicheres.",
+        "it": "Apri queste porte aspettandoti un'auto e troverai qualcosa di molto più accogliente.",
+        "fr": "Ouvrez ces portes en pensant trouver une voiture : c'est bien plus douillet.",
+        "ru": "Открываешь ворота и ждёшь машину, а там кое-что поуютнее.",
+        "ja": "車があると思って扉を開けると、もっと居心地のいいものが待っています。",
+        "ko": "차가 있을 줄 알고 문을 열면 훨씬 아늑한 게 나와요."
+      },
+      "location": {
+        "en": "1) Capri, by Capri Sound: house with a boat trailer and a basketball hoop. 2) Key Lento, south side of the road near the waterfront: white two-storey house with two garage doors.",
+        "es": "1) Capri, junto a Capri Sound: casa con un barco en remolque y una canasta. 2) Key Lento, lado sur de la calle cerca del agua: casa blanca de dos plantas con dos garajes.",
+        "pt-BR": "1) Capri, junto a Capri Sound: casa com barco no reboque e cesta de basquete. 2) Key Lento, lado sul da rua perto da água: casa branca de dois andares com duas garagens.",
+        "de": "1) Capri, am Capri Sound: Haus mit Bootsanhänger und Basketballkorb. 2) Key Lento, Südseite der Straße nahe dem Wasser: weißes zweistöckiges Haus mit zwei Garagentoren.",
+        "it": "1) Capri, sul Capri Sound: casa con barca sul rimorchio e canestro. 2) Key Lento, lato sud della strada vicino all'acqua: casa bianca a due piani con due garage.",
+        "fr": "1) Capri, au bord de Capri Sound : maison avec bateau sur remorque et panier de basket. 2) Key Lento, côté sud de la route près de l'eau : maison blanche à étage avec deux garages.",
+        "ru": "1) Capri, у Capri Sound: дом с лодкой на прицепе и баскетбольным кольцом. 2) Key Lento, южная сторона дороги у воды: белый двухэтажный дом с двумя гаражами.",
+        "ja": "1）Capri、Capri Sound沿い：トレーラーのボートとバスケットゴールがある家。2）Key Lento、水辺近くの道の南側：ガレージが2つある白い2階建て。",
+        "ko": "1) Capri, Capri Sound 옆: 트레일러 보트와 농구 골대가 있는 집. 2) Key Lento, 물가 근처 길 남쪽: 차고 문이 둘인 흰 2층집."
+      },
+      "reward": {
+        "en": "No items: cats and a pink armchair",
+        "es": "Sin objetos: gatos y un sillón rosa",
+        "pt-BR": "Sem itens: gatos e uma poltrona rosa",
+        "de": "Keine Gegenstände: Katzen und ein rosa Sessel",
+        "it": "Nessun oggetto: gatti e una poltrona rosa",
+        "fr": "Pas d'objets : des chats et un fauteuil rose",
+        "ru": "Без предметов: кошки и розовое кресло",
+        "ja": "アイテムなし：猫たちとピンクの椅子",
+        "ko": "아이템 없음: 고양이와 분홍 안락의자"
+      },
+      "steps": {
+        "en": [
+          "Capri: follow the driveway past the boat and wait by the white garage door until it lifts. The room is full of cats.",
+          "Key Lento: stand at the closed garage door and use the prompt. Behind it is a tiny living room with a pink armchair."
+        ],
+        "es": [
+          "Capri: sigue la entrada pasando el barco y espera junto a la puerta blanca hasta que suba. Está lleno de gatos.",
+          "Key Lento: ponte ante la puerta cerrada y usa el botón. Detrás hay una salita con un sillón rosa."
+        ],
+        "pt-BR": [
+          "Capri: siga pela entrada, passe o barco e espere a porta branca subir. Está cheio de gatos.",
+          "Key Lento: pare diante da porta fechada e use o comando. Atrás há uma salinha com poltrona rosa."
+        ],
+        "de": [
+          "Capri: Geh die Auffahrt am Boot vorbei und warte, bis das weiße Tor hochfährt. Drinnen ist alles voller Katzen.",
+          "Key Lento: Stell dich ans geschlossene Tor und drück die angezeigte Taste. Dahinter ist ein winziges Wohnzimmer mit rosa Sessel."
+        ],
+        "it": [
+          "Capri: segui il vialetto oltre la barca e aspetta che la porta bianca si alzi. È pieno di gatti.",
+          "Key Lento: mettiti davanti alla porta chiusa e usa il comando. Dietro c'è un salottino con una poltrona rosa."
+        ],
+        "fr": [
+          "Capri : remontez l'allée après le bateau et attendez que la porte blanche se lève. C'est plein de chats.",
+          "Key Lento : placez-vous devant la porte fermée et utilisez l'invite. Derrière, un mini-salon avec un fauteuil rose."
+        ],
+        "ru": [
+          "Capri: пройди по дорожке мимо лодки и подожди у белых ворот, пока они поднимутся. Внутри полно кошек.",
+          "Key Lento: встань у закрытых ворот и нажми подсказку. За ними крошечная гостиная с розовым креслом."
+        ],
+        "ja": [
+          "Capri：ボートを過ぎて私道を進み、白いガレージの扉が上がるのを待ちます。中は猫だらけです。",
+          "Key Lento：閉まった扉の前で操作表示を使います。中はピンクの椅子がある小さなリビングです。"
+        ],
+        "ko": [
+          "Capri: 보트를 지나 진입로를 따라가 흰 차고 문이 올라가길 기다리세요. 안에 고양이가 가득해요.",
+          "Key Lento: 닫힌 차고 문 앞에서 표시된 버튼을 누르세요. 분홍 안락의자가 있는 작은 거실이 나와요."
+        ]
+      },
+      "map": [
+        {
+          "x": 252,
+          "y": 722,
+          "r": 22,
+          "n": "1"
+        },
+        {
+          "x": 575,
+          "y": 1182,
+          "r": 26,
+          "n": "2"
+        }
+      ],
+      "free": true,
+      "status": "yellow",
+      "evidence": [
+        {
+          "url": "https://gta6map.city/secrets/capri-garage-four-cats/",
+          "source": "GTA 6 Map City",
+          "source_type": "fansite",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gta6map.city/secrets/key-lento-flamingo-lounge/",
+          "source": "GTA 6 Map City",
+          "source_type": "fansite",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "notes": "Read 24.12: gta6map.city only, each page cites one YouTube clip. Addresses not given, only descriptions, so area pins."
+    },
+    {
+      "id": "burnished-alvino-starfish",
+      "kind": "reward",
+      "mode": "story",
+      "title": {
+        "en": "Burnished Alvino, the fastest bike",
+        "es": "Burnished Alvino, la moto más rápida",
+        "pt-BR": "Burnished Alvino, a moto mais rápida",
+        "de": "Burnished Alvino, das schnellste Motorrad",
+        "it": "Burnished Alvino, la moto più veloce",
+        "fr": "Burnished Alvino, la moto la plus rapide",
+        "ru": "Burnished Alvino — самый быстрый мотоцикл",
+        "ja": "最速バイクBurnished Alvino",
+        "ko": "가장 빠른 바이크 Burnished Alvino"
+      },
+      "summary": {
+        "en": "The quickest motorcycle in Leonida is not in a shop. It is parked in a rich man's garage.",
+        "es": "La moto más veloz de Leonida no está en una tienda, sino en el garaje de un ricachón.",
+        "pt-BR": "A moto mais veloz de Leonida não está numa loja, e sim na garagem de um ricaço.",
+        "de": "Das flotteste Motorrad in Leonida steht nicht im Laden, sondern in der Garage eines Reichen.",
+        "it": "La moto più rapida di Leonida non è in un negozio, ma nel garage di un riccone.",
+        "fr": "La moto la plus vive de Leonida n'est pas en magasin, mais dans le garage d'un riche.",
+        "ru": "Самый быстрый байк Leonida стоит не в магазине, а в гараже богача.",
+        "ja": "Leonida最速のバイクは店ではなく、富豪のガレージにあります。",
+        "ko": "Leonida에서 가장 빠른 바이크는 가게가 아니라 부자의 차고에 있어요."
+      },
+      "location": {
+        "en": "A mansion garage in the central part of Starfish Island, Vice City.",
+        "es": "El garaje de una mansión en el centro de Starfish Island, Vice City.",
+        "pt-BR": "A garagem de uma mansão no centro de Starfish Island, Vice City.",
+        "de": "Die Garage einer Villa in der Mitte von Starfish Island, Vice City.",
+        "it": "Il garage di una villa al centro di Starfish Island, Vice City.",
+        "fr": "Le garage d'un manoir au centre de Starfish Island, Vice City.",
+        "ru": "Гараж особняка в центральной части Starfish Island, Vice City.",
+        "ja": "Vice City、Starfish Island中央部の豪邸のガレージ。",
+        "ko": "Vice City Starfish Island 가운데 저택의 차고."
+      },
+      "reward": {
+        "en": "Burnished Alvino, a unique race bike",
+        "es": "Burnished Alvino, una moto de carreras única",
+        "pt-BR": "Burnished Alvino, uma moto de corrida única",
+        "de": "Burnished Alvino, ein einzigartiges Rennmotorrad",
+        "it": "Burnished Alvino, una moto da corsa unica",
+        "fr": "Burnished Alvino, une moto de course unique",
+        "ru": "Burnished Alvino — уникальный гоночный байк",
+        "ja": "Burnished Alvino（ユニークなレースバイク）",
+        "ko": "Burnished Alvino(고유 레이스 바이크)"
+      },
+      "steps": {
+        "en": [
+          "Go to the middle of Starfish Island and check the mansion garages.",
+          "If the bike is not there, save and reload or come back later.",
+          "Take it, lose any police and register it at a Pay 'n' Spray to keep it."
+        ],
+        "es": [
+          "Ve al centro de Starfish Island y mira los garajes de las mansiones.",
+          "Si la moto no está, guarda y recarga o vuelve más tarde.",
+          "Llévatela, despista a la policía y regístrala en un Pay 'n' Spray."
+        ],
+        "pt-BR": [
+          "Vá ao centro de Starfish Island e olhe as garagens das mansões.",
+          "Se a moto não estiver lá, salve e recarregue ou volte depois.",
+          "Leve-a, despiste a polícia e registre num Pay 'n' Spray."
+        ],
+        "de": [
+          "Fahr in die Mitte von Starfish Island und schau in die Villengaragen.",
+          "Ist das Motorrad nicht da, speichere und lade neu oder komm später wieder.",
+          "Nimm es, häng die Polizei ab und registriere es bei Pay 'n' Spray."
+        ],
+        "it": [
+          "Vai al centro di Starfish Island e controlla i garage delle ville.",
+          "Se la moto non c'è, salva e ricarica o torna più tardi.",
+          "Prendila, semina la polizia e registrala da Pay 'n' Spray."
+        ],
+        "fr": [
+          "Allez au centre de Starfish Island et regardez les garages des manoirs.",
+          "Si la moto n'y est pas, sauvegardez et rechargez, ou revenez plus tard.",
+          "Prenez-la, semez la police et enregistrez-la dans un Pay 'n' Spray."
+        ],
+        "ru": [
+          "Приезжай в центр Starfish Island и проверь гаражи особняков.",
+          "Если байка нет, сохранись и загрузись или вернись позже.",
+          "Забери его, оторвись от полиции и зарегистрируй в Pay 'n' Spray."
+        ],
+        "ja": [
+          "Starfish Islandの中央へ行き、豪邸のガレージを調べます。",
+          "バイクがなければセーブしてロードし直すか、後で戻りましょう。",
+          "乗って警察を振り切り、Pay 'n' Sprayで登録すれば自分のものです。"
+        ],
+        "ko": [
+          "Starfish Island 가운데로 가서 저택 차고를 살펴보세요.",
+          "바이크가 없으면 저장 후 다시 불러오거나 나중에 오세요.",
+          "타고 나와 경찰을 따돌린 뒤 Pay 'n' Spray에서 등록하세요."
+        ]
+      },
+      "map": [
+        {
+          "x": 806,
+          "y": 718,
+          "r": 10
+        }
+      ],
+      "free": false,
+      "status": "green",
+      "evidence": [
+        {
+          "url": "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+          "source": "AllThings.How",
+          "source_type": "outlet",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        },
+        {
+          "url": "https://gtaplaybook.com/gta6/answers/standout-vehicles/",
+          "source": "GTA Playbook",
+          "source_type": "fansite",
+          "date": "2026-12-24",
+          "claims": [
+            "exists",
+            "unlock",
+            "effect"
+          ],
+          "stance": "supports"
+        }
+      ],
+      "game_patch": null,
+      "added": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "notes": "Read 24.12: GTA Playbook (mansion garage, fastest bike 7.6) and allthings.how (garage, Starfish Island). GameSpot and GTABase seen in search snippets only: central island; not always there."
     }
   ]
 }

@@ -448,6 +448,133 @@ PINS = {
     ],
     "tenebrae-lux-secret-ending": [dict(x=586, y=1156, r=10, mu=True)],
     "ocean-beach-cheetah-reload": [dict(x=886, y=735, r=26, mu=True)],
+    "fleeca-ocean-beach-vault-trick": [
+        dict(x=880, y=755, r=18, mu=True),
+    ],
+    "rockridge-floating-gun": [
+        dict(x=657, y=699, r=22, mu=True),
+    ],
+    "eddie-acosta-rooftop-escape": [
+        dict(x=888, y=618, r=14, n="1", mu=True),
+        dict(x=764, y=671, r=20, n="2", mu=True),
+    ],
+    "rauls-pistol-sunglasses-car": [
+        dict(x=745, y=638, r=16, n="1", mu=True),
+        dict(x=884, y=778, r=16, n="2", mu=True),
+    ],
+    "spider-hat-rectangle-specs": [
+        dict(x=292, y=505, r=16, n="1", mu=True),
+        dict(x=738, y=623, r=18, n="2", mu=True),
+    ],
+    "zorb-ball-dawson-dam": [
+        dict(x=545, y=308, r=26, mu=True),
+    ],
+    "legendary-gun-silencer-trick": [
+        dict(x=615, y=898, r=18, mu=True),
+    ],
+    "sinfrontera-bank-truck-trick": [
+        dict(x=686, y=837, r=24, mu=True),
+    ],
+    "mini-golf-clothes-and-focus": [
+        dict(x=467, y=692, r=26, n="1", mu=True),
+        dict(x=752, y=484, r=16, n="2", mu=True),
+        dict(x=434, y=486, r=18, n="3", mu=True),
+    ],
+    "cal-fishing-blazin-phoenix": [
+        dict(x=555, y=1118, r=30, n="1", mu=True),
+        dict(x=575, y=1245, r=30, n="2", mu=True),
+        dict(x=467, y=668, r=24, n="3", mu=True),
+        dict(x=762, y=922, r=26, n="4", mu=True),
+        dict(x=930, y=735, r=28, n="5", mu=True),
+        dict(x=575, y=1180, r=24, n="★", mu=True),
+    ],
+    "diablo-roofing-ahol-blista": [
+        dict(x=614, y=766, r=14, mu=True),
+    ],
+    "two-garages-with-a-car": [
+        dict(x=592, y=697, r=24, n="1", mu=True),
+        dict(x=565, y=969, r=20, n="2", mu=True),
+    ],
+    "moreau-fire-pit-garage": [
+        dict(x=530, y=180, r=18, mu=True),
+    ],
+    "fumigated-house-red-hot-hustler": [
+        dict(x=282, y=715, r=22, n="1", mu=True),
+        dict(x=250, y=745, r=20, n="2", mu=True),
+    ],
+    "c0-b8-rocket-wreckage": [
+        dict(x=352, y=210, r=22, n="1", mu=True),
+        dict(x=388, y=205, r=24, n="2", mu=True),
+        dict(x=468, y=222, r=26, n="3", mu=True),
+    ],
+    "two-dead-submarines": [
+        dict(x=395, y=1022, r=30, n="1", mu=True),
+        dict(x=622, y=1205, r=32, n="2", mu=True),
+    ],
+    "free-scuba-gear-spots": [
+        dict(x=596, y=1160, r=18, n="1", mu=True),
+        dict(x=765, y=652, r=16, n="2", mu=True),
+        dict(x=428, y=1000, r=16, n="3", mu=True),
+        dict(x=284, y=496, r=16, n="4", mu=True),
+        dict(x=236, y=702, r=16, n="5", mu=True),
+        dict(x=440, y=587, r=14, n="6", mu=True),
+    ],
+    "style-magazines-jason-hair": [
+        dict(x=598, y=1138, r=16, n="1", mu=True),
+        dict(x=615, y=898, r=14, n="2", mu=True),
+        dict(x=755, y=657, r=14, n="3", mu=True),
+        dict(x=745, y=906, r=20, n="4", mu=True),
+        dict(x=592, y=700, r=20, n="5", mu=True),
+        dict(x=887, y=690, r=20, n="6", mu=True),
+        dict(x=282, y=486, r=16, n="7", mu=True),
+    ],
+    "style-magazines-lucia-hair": [
+        dict(x=246, y=738, r=16, n="1", mu=True),
+        dict(x=556, y=984, r=14, n="2", mu=True),
+        dict(x=695, y=652, r=16, n="3", mu=True),
+        dict(x=748, y=603, r=14, n="4", mu=True),
+        dict(x=892, y=645, r=20, n="5", mu=True),
+        dict(x=888, y=715, r=18, n="6", mu=True),
+        dict(x=291, y=495, r=14, n="7", mu=True),
+    ],
+    "style-magazines-jason-beards": [
+        dict(x=590, y=1148, r=14, n="1", mu=True),
+        dict(x=432, y=995, r=18, n="2", mu=True),
+        dict(x=420, y=1004, r=20, n="3", mu=True),
+        dict(x=688, y=832, r=18, n="4", mu=True),
+        dict(x=585, y=702, r=20, n="5", mu=True),
+        dict(x=742, y=594, r=14, n="6", mu=True),
+    ],
+    "style-magazines-lucia-makeup": [
+        dict(x=446, y=1272, r=18, n="1", mu=True),
+        dict(x=570, y=1168, r=14, n="2", mu=True),
+        dict(x=566, y=970, r=16, n="3", mu=True),
+        dict(x=630, y=718, r=22, n="4", mu=True),
+        dict(x=738, y=623, r=14, n="5", mu=True),
+        dict(x=870, y=728, r=22, n="6", mu=True),
+        dict(x=668, y=545, r=20, n="7", mu=True),
+        dict(x=314, y=502, r=18, n="8", mu=True),
+    ],
+    "shooting-ranges-gold-focus": [
+        dict(x=588, y=692, r=10, n="1", mu=True),
+        dict(x=340, y=455, r=32, n="2", mu=True),
+    ],
+    "kyle-giant-strawberry": [
+        dict(x=446, y=468, r=22, mu=True),
+    ],
+    "emerald-springs-supermarket-lab": [
+        dict(x=456, y=578, r=26, mu=True),
+    ],
+    "macalister-gold-mine-blood-trail": [
+        dict(x=456, y=213, r=14, mu=True),
+    ],
+    "river-trainwreck-red-car": [
+        dict(x=485, y=222, r=32, mu=True),
+    ],
+    "scam-office-safe-second-center": [
+        dict(x=557, y=472, r=20, n="1", mu=True),
+        dict(x=768, y=482, r=22, n="2", mu=True),
+    ],
 }
 
 
